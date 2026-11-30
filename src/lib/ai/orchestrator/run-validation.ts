@@ -161,6 +161,7 @@ export async function runValidationOrchestrator(
         category: q.category,
         maxResults: 4,
         searchDepth,
+        signal,
       })
     )
   );
@@ -220,6 +221,7 @@ export async function runValidationOrchestrator(
         )}`,
         schema: MarketAgentOutputSchema,
         modelOverride,
+        signal,
       });
       const full: MarketAnalysis = {
         ...result,
@@ -244,6 +246,7 @@ export async function runValidationOrchestrator(
         )}`,
         schema: CompetitorAgentOutputSchema,
         modelOverride,
+        signal,
       });
       const full: CompetitorAnalysis = {
         ...result,
@@ -268,6 +271,7 @@ export async function runValidationOrchestrator(
         )}`,
         schema: CustomerAgentOutputSchema,
         modelOverride,
+        signal,
       });
       const full: CustomerResearch = {
         ...result,
@@ -319,6 +323,7 @@ export async function runValidationOrchestrator(
         userPrompt: `Startup Profile:\n${startupContext}\n\nPrior Findings:\n${stage2Digest}`,
         schema: FinancialAgentOutputSchema,
         modelOverride,
+        signal,
       });
       const scenarios = generateAllScenarios(result.baseAssumptions);
       const full: FinancialAnalysis = {
@@ -347,6 +352,7 @@ export async function runValidationOrchestrator(
         userPrompt: `Startup Profile:\n${startupContext}\n\nPrior Findings:\n${stage2Digest}`,
         schema: TechnicalAgentOutputSchema,
         modelOverride,
+        signal,
       });
       updateAgent(
         "technical",
@@ -370,6 +376,7 @@ export async function runValidationOrchestrator(
         userPrompt: `Startup Profile:\n${startupContext}\n\nPrior Findings:\n${stage2Digest}`,
         schema: RiskAgentOutputSchema,
         modelOverride,
+        signal,
       });
 
       const risks = result.risks.map((r) => {
@@ -468,6 +475,7 @@ export async function runValidationOrchestrator(
       userPrompt: `Startup Profile:\n${startupContext}\n\nCombined Agent Findings:\n${fullFindingsDigest}`,
       schema: CommitteeAgentOutputSchema,
       modelOverride,
+      signal,
     });
     updateAgent("committee", "completed", `Committee Verdict: ${committee.verdict}`, "success");
   } catch (err) {
@@ -493,6 +501,7 @@ export async function runValidationOrchestrator(
       )}`,
       schema: FinalReportOutputSchema,
       modelOverride,
+      signal,
     });
     report = {
       ...rawReport,

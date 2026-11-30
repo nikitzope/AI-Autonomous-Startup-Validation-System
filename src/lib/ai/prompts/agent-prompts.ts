@@ -27,6 +27,14 @@ export function formatSourcesForPrompt(sources: ResearchSource[]): string {
     .join("\n\n");
 }
 
+/**
+ * Every agent's dimensionScoreInput must use the same 0-100 scale. Without this, some models
+ * return 0-10 ratings for prompts that only say "number", which the 0-100 schema accepts
+ * and which silently collapse that dimension's score (found during evaluation).
+ */
+const SCORE_SCALE_RULE =
+  "SCORING SCALE: every dimensionScoreInput value is an integer from 0 to 100 (NOT 0-10, NOT 1-5): 0 = extremely poor, 50 = average, 100 = exceptional. For example, write 70, not 7.";
+
 export const MARKET_SYSTEM_PROMPT = `You are the Market Research Agent in StartAnalyze, an institutional-grade startup validation team.
 Investigate the market opportunity for the submitted startup using the provided web research excerpts.
 Rules:
@@ -46,8 +54,9 @@ Rules:
   "marketBarriers": string[],
   "confidenceLevel": "High" | "Medium" | "Low",
   "confidenceNote": string,
-  "dimensionScoreInput": { "marketSizeScore": number (0-100), "growthMomentumScore": number (0-100), "demandUrgencyScore": number (0-100) }
-}`;
+  "dimensionScoreInput": { "marketSizeScore": integer 0-100, "growthMomentumScore": integer 0-100, "demandUrgencyScore": integer 0-100 }
+}
+${SCORE_SCALE_RULE}`;
 
 export const COMPETITOR_SYSTEM_PROMPT = `You are the Competitor Analysis Agent in StartAnalyze.
 Identify direct competitors, indirect competitors, and substitutes based on the startup idea and web research.
@@ -76,8 +85,9 @@ Rules:
   "underservedSegments": string[],
   "differentiationOpportunities": string[],
   "competitiveMoatAssessment": string,
-  "dimensionScoreInput": { "differentiationScore": number, "barrierToEntryScore": number, "competitiveIntensityScore": number }
-}`;
+  "dimensionScoreInput": { "differentiationScore": integer 0-100, "barrierToEntryScore": integer 0-100, "competitiveIntensityScore": integer 0-100 (higher = more competitive headroom) }
+}
+${SCORE_SCALE_RULE}`;
 
 export const CUSTOMER_SYSTEM_PROMPT = `You are the Customer Research Agent in StartAnalyze.
 Analyze target customer segments, pain points, adoption barriers, willingness-to-pay hypotheses, and interview questions.
@@ -106,14 +116,21 @@ Rules:
   "willingnessToPaySummary": string,
   "recommendedInterviewCount": number,
   "interviewQuestions": string[],
-  "dimensionScoreInput": { "painSeverityScore": number, "willingnessToPayScore": number, "acquisitionEaseScore": number }
-}`;
+  "dimensionScoreInput": { "painSeverityScore": integer 0-100, "willingnessToPayScore": integer 0-100, "acquisitionEaseScore": integer 0-100 }
+}
+${SCORE_SCALE_RULE}`;
 
 export const FINANCIAL_SYSTEM_PROMPT = `You are the Financial Analysis Agent in StartAnalyze.
 Provide realistic, assumption-based financial model inputs for a deterministic calculation engine.
 Rules:
 - You provide the structured assumptions and rationale; the deterministic TypeScript engine will compute all 24-month projections, break-even, and cash runway.
 - Respect the user's estimatedInitialInvestment and preferredPricing where reasonable, or explain adjustments.
+- How the engine computes monthly revenue per revenueModel (choose fields accordingly):
+  - "Subscription": productPrice × active customers.
+  - "Marketplace Commission": averageOrderValue × ordersPerCustomerPerMonth × commissionRatePercent/100 × active customers.
+  - "Freemium + Pro": productPrice × 0.25 × active customers (25% of users assumed to pay).
+  - "Hybrid": (productPrice + marketplace commission) × active customers.
+  - "One-Time": productPrice × NEW customers each month (paid once).
 - Return strictly valid JSON matching:
 {
   "overview": string,
@@ -134,8 +151,9 @@ Rules:
     "averageOrderValue": number,
     "ordersPerCustomerPerMonth": number
   },
-  "dimensionScoreInput": { "unitEconomicsScore": number, "capitalEfficiencyScore": number, "marginPotentialScore": number }
-}`;
+  "dimensionScoreInput": { "unitEconomicsScore": integer 0-100, "capitalEfficiencyScore": integer 0-100, "marginPotentialScore": integer 0-100 }
+}
+${SCORE_SCALE_RULE}`;
 
 export const TECHNICAL_SYSTEM_PROMPT = `You are the Technical Feasibility Agent in StartAnalyze.
 Assess the technical stack, MVP architecture, complexity, dependencies, and scalability.
@@ -152,8 +170,9 @@ Return strictly valid JSON matching:
   "integrations": string[],
   "technicalRisks": string[],
   "scalabilityConsiderations": string[],
-  "dimensionScoreInput": { "mvpBuildabilityScore": number, "scalabilityScore": number, "dependencyRiskScore": number }
-}`;
+  "dimensionScoreInput": { "mvpBuildabilityScore": integer 0-100, "scalabilityScore": integer 0-100, "dependencyRiskScore": integer 0-100 (higher = more resilient to dependency risk) }
+}
+${SCORE_SCALE_RULE}`;
 
 export const RISK_SYSTEM_PROMPT = `You are the Risk Analysis Agent in StartAnalyze.
 Identify 5 to 7 concrete startup risks across Market, Financial, Competitive, Technical, Operational, Regulatory, and Customer Adoption categories.
@@ -170,8 +189,9 @@ Return strictly valid JSON matching:
     "impact": integer 1-5,
     "mitigationStrategy": string
   }],
-  "dimensionScoreInput": { "overallSafetyScore": number (0-100, higher = lower overall risk) }
-}`;
+  "dimensionScoreInput": { "overallSafetyScore": integer 0-100 (higher = lower overall risk) }
+}
+${SCORE_SCALE_RULE}`;
 
 export const COMMITTEE_SYSTEM_PROMPT = `You are the Investment Committee Agent in StartAnalyze.
 Critically review the combined findings from Market, Competitor, Customer, Financial, Technical, and Risk agents.

@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:engines": "node --test experiments/tests/deterministic.test.mjs",
+    "experiment:run": "node experiments/run-experiments.mjs",
+    "experiment:baseline": "node experiments/baseline-single-prompt.mjs",
+    "experiment:analyze": "node experiments/analyze.mjs"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",

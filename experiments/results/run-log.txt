@@ -1,0 +1,6 @@
+[1/12] foodtech-surplus run 1: running... 115s, status=completed, score=64, failed=[]
+[2/12] edtech-vernacular run 1: running... 130s, status=completed, score=65, failed=[]
+[3/12] fintech-kirana-credit run 1: running... 151s, status=completed, score=66, failed=[]
+[4/12] healthtech-elder run 1: running... 138s, status=completed, score=67, failed=[]
+[5/12] agritech-soil run 1: running... ERROR terminated
+[6/12] saas-clinic run 1: running... 

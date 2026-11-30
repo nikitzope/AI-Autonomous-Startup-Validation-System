@@ -212,14 +212,15 @@ export function generateValidationPdf(session: ValidationSession): void {
     const { conservative, base, optimistic } = session.financial.scenarios;
     autoTable(doc, {
       startY: y,
-      head: [["Scenario", "M1 Revenue", "M12 Revenue", "Year 1 Revenue", "Break-Even", "Runway"]],
+      head: [["Scenario", "M1 Revenue", "M12 Revenue", "Year 1 Revenue", "Monthly Break-Even", "Payback", "Cash Runs Out"]],
       body: [conservative, base, optimistic].map((sc) => [
         sc.scenario,
         formatCurrency(sc.monthlyRevenueM1),
         formatCurrency(sc.monthlyRevenueM12),
         formatCurrency(sc.annualRevenueYear1),
         sc.breakEvenMonth ? `Month ${sc.breakEvenMonth}` : ">24 mos",
-        sc.cashRunwayMonths ? `${sc.cashRunwayMonths} mos` : "Self-sustaining",
+        sc.paybackMonth ? `Month ${sc.paybackMonth}` : ">24 mos",
+        sc.cashRunwayMonths ? `Month ${sc.cashRunwayMonths}` : "Lasts 24+ mos",
       ]),
       styles: { fontSize: 8, cellPadding: 4 },
       headStyles: { fillColor: [30, 30, 26], textColor: [243, 240, 232] },

@@ -3,6 +3,10 @@ import { StartupInputSchema } from "@/lib/ai/schemas/agent-schemas";
 import { isLlmConfigured } from "@/lib/ai/groq";
 import { runValidationOrchestrator } from "@/lib/ai/orchestrator/run-validation";
 
+// A full run makes ~9 AI calls in 5 stages and streams for several minutes.
+// Without this, serverless hosts (e.g. Vercel) cut the stream off at their default limit.
+export const maxDuration = 300;
+
 export async function POST(request: Request) {
   try {
     const body = await request.json().catch(() => null);
@@ -55,6 +59,16 @@ export async function POST(request: Request) {
           }
         };
 
+        // SSE comment heartbeat: during long rate-limit waits no events are sent, and clients,
+        // proxies and Node's fetch drop connections that stay idle for minutes.
+        const heartbeat = setInterval(() => {
+          try {
+            controller.enqueue(encoder.encode(": keepalive\n\n"));
+          } catch {
+            clearInterval(heartbeat);
+          }
+        }, 15000);
+
         try {
           await runValidationOrchestrator({
             input: parsedInput.data,
@@ -74,6 +88,7 @@ export async function POST(request: Request) {
                 : "Orchestrator execution failed.",
           });
         } finally {
+          clearInterval(heartbeat);
           try {
             controller.close();
           } catch {

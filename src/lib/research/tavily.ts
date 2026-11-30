@@ -6,6 +6,8 @@ export interface TavilySearchOptions {
   category: ResearchSource["queryCategory"];
   maxResults?: number;
   searchDepth?: "basic" | "advanced";
+  /** Aborts the search (e.g. when the user cancels the validation). */
+  signal?: AbortSignal;
 }
 
 interface TavilyResultItem {
@@ -55,8 +57,10 @@ export async function searchTavily(
     };
   }
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 15000);
+  const timeoutSignal = AbortSignal.timeout(15000);
+  const requestSignal = options.signal
+    ? AbortSignal.any([options.signal, timeoutSignal])
+    : timeoutSignal;
 
   try {
     const response = await fetch("https://api.tavily.com/search", {
@@ -71,7 +75,7 @@ export async function searchTavily(
         max_results: Math.min(8, Math.max(1, options.maxResults ?? 4)),
         include_answer: false,
       }),
-      signal: controller.signal,
+      signal: requestSignal,
     });
 
     if (!response.ok) {
@@ -103,8 +107,6 @@ export async function searchTavily(
     const message =
       err instanceof Error ? err.message : "Unknown Tavily network error";
     return { sources: [], error: message };
-  } finally {
-    clearTimeout(timeout);
   }
 }
 

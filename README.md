@@ -1,153 +1,197 @@
 # StartAnalyze
 
-> **AI Autonomous Startup Validation & Intelligence System**  
-> An institutional-grade multi-agent platform that conducts autonomous market research, competitor discovery, financial modeling, risk analysis, and investment committee evaluation.
+**AI Autonomous Startup Validation & Intelligence System**
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.4-11110F?style=flat&logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat&logo=tailwindcss)](https://tailwindcss.com/)
-[![Gemini API](https://img.shields.io/badge/Google_Gemini-3.5_Flash-D99A45?style=flat&logo=google)](https://aistudio.google.com/)
-[![Tavily Search](https://img.shields.io/badge/Tavily_Search-Live_Evidence-8EAD83?style=flat)](https://tavily.com/)
+StartAnalyze checks whether a startup idea is worth pursuing. You describe your idea, and a team of AI "agents" researches the market, competitors, customers, finances, technology and risks, then produces a score out of 100 and a full report.
 
----
+**Live demo:** https://startanalyze-ai-validation.netlify.app
+(Click **"Explore Demo Mode"** on the dashboard to see a complete sample analysis.)
 
-## Executive Summary
-
-StartAnalyze acts as a virtual startup research, consulting, and investment committee team. Given any business concept and target market, the system orchestrates 8 specialized AI agents with live web evidence to produce a deterministic feasibility score, financial scenarios, and an executive validation report.
-
-- **Theme:** Obsidian & Warm Amber (`#11110F` / `#D99A45`) — Institutional analytics aesthetic.
-- **Architecture:** 100% Database-Free (client-side `localStorage` persistence with JSON/PDF export).
-- **Core AI Providers:** Google Gemini (`gemini-3.5-flash` with 1M TPM quota) and Groq API.
-- **Web Intelligence:** Tavily Search API for verified citations, sources, and real-time market data.
+> New to the project? Read **[PROJECT_EXPLANATION.md](PROJECT_EXPLANATION.md)** for a plain-language walkthrough.
 
 ---
 
-## 8-Agent Autonomous Pipeline
+## Features
 
-```
-[User Submission] 
-       │
-       ▼
-[Stage 1: Web Research] ───────► Tavily Search API (Market, Competitors, Customer Data)
-       │
-       ▼
-[Stage 2: Opportunity]   ───────► Market Agent (TAM/SAM/SOM) + Competitor Agent + Customer Agent
-       │
-       ▼
-[Stage 3: Feasibility]   ───────► Financial Agent (Scenarios) + Technical Agent + Risk Agent (5x5 Heatmap)
-       │
-       ▼
-[Stage 4: Deliberation]  ───────► Investment Committee Agent (Challenges assumptions & issues verdict)
-       │
-       ▼
-[Stage 5: Consolidation] ───────► Deterministic Scoring Engine (0-100) + Final Report & PDF Export
-```
+- **9-step AI pipeline:** web research plus 8 AI agents (market, competitors, customers, financial, technical, risk, investment committee, final report).
+- **Live web evidence:** real search results from Tavily, with source links shown in the report.
+- **Validation score (0–100):** calculated by a fixed formula in code, not invented by the AI.
+- **Financial simulator:** sliders for costs, pricing, growth and churn, with 24-month projections in three scenarios (conservative, base, optimistic).
+- **Risk heatmap:** 5×5 probability × impact grid across 7 risk categories.
+- **Reports:** SWOT analysis, 30-day action plan, 90-day roadmap, validation experiments, and PDF export.
+- **History:** save, rename, duplicate, delete, and import/export sessions as JSON.
+- **Demo mode:** a complete pre-made example that works without any API keys.
+- **No database needed:** everything is saved in the browser's `localStorage`.
 
-| Agent | Purpose | Primary Output |
-| :--- | :--- | :--- |
-| **1. Web Researcher** | Real-time web evidence gathering | Verified source URLs, domain excerpts, search dates |
-| **2. Market Research** | Opportunity & market sizing | TAM, SAM, SOM (with methodology), CAGR, demand signals |
-| **3. Competitor Analysis** | Landscape & differentiation | Direct/indirect matrix, verified pricing, 2D positioning map |
-| **4. Customer Research** | Target segment profiling | 3 detailed hypothetical personas, pain points, WTP, interview guide |
-| **5. Financial Analysis** | Mathematical feasibility | 24-month Conservative, Base, and Optimistic projections |
-| **6. Technical Feasibility** | Build effort & architecture | Stack recommendation, 1–10 complexity score, MVP timeline |
-| **7. Risk Assessment** | Exposure & safety scoring | 5×5 Probability × Impact heatmap across 7 risk categories |
-| **8. Investment Committee** | Critical evaluation | Verdict (*Strong Potential*, *Promising*, *High Risk*), arguments |
+## Tech stack
 
----
+| Part | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router), React 19, TypeScript |
+| Styling | Tailwind CSS v4 |
+| Charts | Recharts |
+| AI models | Google Gemini (default) or Groq |
+| Web search | Tavily Search API |
+| Data validation | Zod |
+| PDF export | jsPDF + jspdf-autotable |
+| Hosting | Netlify |
 
-## Deterministic Scoring Engine
+## Getting started
 
-Unlike generative bots that fabricate a score, StartAnalyze implements a **pure deterministic TypeScript scoring engine**:
+### Requirements
 
-$$\text{Validation Score} = \sum (\text{Dimension Score} \times \text{Weight})$$
+- Node.js 20.9 or newer
+- npm
 
-| Dimension | Weight | Criteria Measured |
-| :--- | :---: | :--- |
-| **Market Opportunity** | **25%** | TAM/SAM size, sector growth momentum, demand urgency |
-| **Competitive Advantage** | **20%** | Differentiation depth, barrier to entry, competitive headroom |
-| **Customer Demand** | **20%** | Pain severity, willingness-to-pay validation, customer acquisition ease |
-| **Financial Feasibility** | **15%** | Unit economics, capital efficiency, margin potential, break-even month |
-| **Technical Feasibility** | **10%** | MVP buildability, stack scalability, external dependency resilience |
-| **Risk Profile (Safety)** | **10%** | Average severity, count of critical hazards, mitigation robustness |
-
----
-
-## Key Modules & Features
-
-- **Interactive Financial Simulator:** Sliders for initial capital, CAC, OPEX, churn, and price, with real-time recalculation of gross margins, break-even customer count, and cash runway.
-- **Live Agent Monitor:** Server-Sent Events (SSE) streaming real-time stage updates, execution timers, and per-agent activity logs.
-- **Export & Reports:** Multi-tab executive report with 4-quadrant SWOT matrix, 30-day action plan, 90-day roadmap, and one-click PDF download (`jsPDF`).
-- **My Startups History:** Search, filter, duplicate, rename, delete, and import/export sessions as JSON.
-- **Zero-Setup Demo Mode:** Includes a complete pre-generated validation for *KhaanaSave: AI-Powered Food Waste Marketplace in Indore, India* (clearly labeled `DEMO DATA`).
-
----
-
-## Quick Start
-
-### 1. Installation
+### 1. Install
 
 ```bash
-git clone <repo-url>
-cd StartAnalyze
+git clone https://github.com/nikitzope/AI-Autonomous-Startup-Validation-System.git
+cd AI-Autonomous-Startup-Validation-System
 npm install
 ```
 
-### 2. Configure Environment
+### 2. Add API keys (optional; demo mode works without them)
 
-Create `.env.local` in the project root:
+Copy `.env.local.example` to `.env.local` and fill in your keys:
 
 ```env
-# Google Gemini API (Recommended: 1M TPM quota, zero rate limits)
-GEMINI_API_KEY=your_gemini_api_key_here
+LLM_PROVIDER=gemini                 # or "groq"
+GEMINI_API_KEY=your_gemini_key      # from https://aistudio.google.com
 GEMINI_MODEL=gemini-3.5-flash
-LLM_PROVIDER=gemini
-
-# Tavily Web Search API (Live web evidence)
-TAVILY_API_KEY=your_tavily_api_key_here
+GROQ_API_KEY=your_groq_key          # only needed if LLM_PROVIDER=groq
+GROQ_MODEL=openai/gpt-oss-120b
+TAVILY_API_KEY=your_tavily_key      # from https://tavily.com
 ```
 
-*(Note: Groq API with `openai/gpt-oss-120b` or `llama-3.3-70b-versatile` is also supported as an alternate LLM provider).*
+The keys are only used on the server and are never sent to the browser.
 
-### 3. Launch Development Server
+### 3. Run
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open http://localhost:3000.
 
----
+### Other commands
 
-## How to Test
+| Command | What it does |
+|---|---|
+| `npm run build` | Production build |
+| `npm start` | Run the production build |
+| `npm run lint` | Check the code with ESLint |
 
-| Mode | What to Do | What Happens |
-| :--- | :--- | :--- |
-| **Demo Mode (No Keys)** | Click **"Explore Demo Mode"** on the Dashboard | Loads the complete pre-evaluated Indore pilot session across all dashboards, charts, and PDF generator. |
-| **API Diagnostic** | Go to **Settings** (`/settings`) & click **"Test Live Connections"** | Tests server-to-server connectivity with Gemini and Tavily without exposing keys to the browser. |
-| **Live Autonomous Validation** | Go to **New Validation** (`/validation`) & click **"Start Autonomous Validation"** | Streams the live 5-stage orchestration pipeline, gathering web research and compiling the validation score. |
+## How to use it
 
----
+| Goal | Steps |
+|---|---|
+| See a full example | Dashboard → **Explore Demo Mode** |
+| Check your API keys | **API Configuration** (`/settings`) → **Test Live Connections** |
+| Validate your own idea | **New Validation** (`/validation`) → fill the form → **Start Autonomous Validation** |
+| Try "what if" numbers | **Financial Simulator** (`/financials`) → move the sliders |
+| Download the report | **Reports & Insights** (`/reports`) → export PDF |
 
-## Project Structure
+## How the pipeline works
+
+```
+Your idea
+   │
+   ▼
+Stage 1  Web research ........ Tavily searches: market, competitors, customers
+Stage 2  Research agents ..... Market · Competitor · Customer   (run in parallel)
+Stage 3  Feasibility agents .. Financial · Technical · Risk     (run in parallel)
+Stage 4  Score + committee ... Formula-based score, then an AI "investor panel" verdict
+Stage 5  Final report ........ SWOT, 30-day plan, 90-day roadmap, experiments
+   │
+   ▼
+Saved in your browser → shown on all dashboard pages
+```
+
+Progress is streamed live to the **Agent Activity** page. If one agent fails, the others continue, and that part of the score falls back to a neutral 50.
+
+## Validation score
+
+```
+Score = Market×25% + Competitive×20% + Customer×20% + Financial×15% + Technical×10% + Risk×10%
+```
+
+| Score | Rating |
+|---|---|
+| 80–100 | Strong Potential |
+| 65–79 | Promising |
+| 50–64 | Needs Further Validation |
+| 0–49 | High Risk |
+
+Each agent gives 0–100 ratings for its own area (for example market size, growth and demand), and code combines them with the fixed weights above. The score is a decision-support guide, not a prediction of success.
+
+## Financial model
+
+All projections are calculated in code ([src/lib/financial/calculations.ts](src/lib/financial/calculations.ts)). The AI only suggests the starting assumptions.
+
+| Revenue model | Monthly revenue |
+|---|---|
+| Subscription | price × active customers |
+| Marketplace Commission | order value × orders per customer × commission % × active customers |
+| Freemium + Pro | price × 25% (assumed paying share) × active customers |
+| Hybrid | (price + marketplace commission) × active customers |
+| One-Time | price × **new** customers that month |
+
+Key results:
+- **Monthly break-even:** the first month with revenue ≥ costs.
+- **Investment payback:** the first month in which total profits have recovered the initial investment.
+- **Cash runway:** the month the money runs out, or "Lasts 24+ months".
+
+## Project structure
 
 ```
 src/
-├── app/                  # Next.js App Router (Dashboard, Validation, Agents, Reports, APIs)
-├── components/           # Institutional dark UI components & state providers
+├── app/                      Pages and API routes (Next.js App Router)
+│   ├── dashboard/            Overview
+│   ├── validation/           New validation form
+│   ├── agents/               Live agent progress
+│   ├── market/ competitors/ financials/ risks/ reports/   Result pages
+│   ├── startups/             Saved sessions
+│   ├── settings/ about/
+│   └── api/
+│       ├── validate/         Runs the full pipeline (streams progress)
+│       ├── research/         Tavily search
+│       ├── financials/       Financial projections
+│       ├── score/            Score calculation
+│       └── status/           API key and connection checks
+├── components/               Layout, shared UI, and app state (app-provider.tsx)
 ├── lib/
-│   ├── ai/               # Multi-agent orchestrator, prompts, Zod schemas, LLM client
-│   ├── research/         # Tavily live search client & content sanitizer
-│   ├── financial/        # Deterministic 24-month calculation engine
-│   ├── scoring/          # Deterministic 0-100 scoring algorithm
-│   ├── storage/          # LocalStorage persistence & session management
-│   ├── export/           # High-fidelity PDF report generator (jsPDF)
-│   └── demo/             # Pre-generated Indore pilot dataset
-└── types/                # TypeScript interfaces and domain schemas
+│   ├── ai/                   AI client (groq.ts), orchestrator, prompts, Zod schemas
+│   ├── research/             Tavily client
+│   ├── financial/            Financial calculations
+│   ├── scoring/              Score formula
+│   ├── storage/              localStorage helpers
+│   ├── export/               PDF generator
+│   └── demo/                 Demo data (KhaanaSave, Indore)
+└── types/                    TypeScript types
 ```
 
----
+## Deployment (Netlify)
 
-## License
+The project includes a [netlify.toml](netlify.toml). To deploy from your computer:
 
-Built for major project demonstration and academic evaluation.
+```bash
+npx netlify-cli login
+npx netlify-cli deploy --prod --site startanalyze-ai-validation
+```
+
+Stop any running `npm run dev` before deploying on Windows, because it locks the `.next` build folder.
+
+Add the API keys under **Netlify → Site configuration → Environment variables**, then redeploy.
+
+## Known limitations
+
+- **Live validation on Netlify:** Netlify limits streaming responses to about 60 seconds, and a full validation takes several minutes, so live runs on the hosted site may be cut off. Run live validations locally (`npm run dev`), or host on a platform without this limit (for example Render).
+- **No login or rate limiting:** anyone with the link can run validations using your API keys. Add protection and set spending caps before sharing a keyed deployment widely.
+- **Browser storage only:** data stays in one browser and is limited to about 5 MB.
+- **AI-based inputs:** the score uses a fixed formula, but its inputs are AI ratings, so running the same idea twice can give slightly different results.
+- **No automated tests yet.**
+
+## Disclaimer
+
+StartAnalyze is a decision-support tool built for academic and demonstration purposes. Its scores and projections are estimates based on AI analysis and public web data. They are not financial, legal or investment advice.

@@ -1,0 +1,1 @@
+[1/12] foodtech-surplus run 1: running... 56s, status=partial, score=51, failed=[customer,market,technical,financial,risk,committee,report]

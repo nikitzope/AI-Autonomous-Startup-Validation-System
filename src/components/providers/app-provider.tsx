@@ -116,7 +116,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setPreferences(getUserPreferences());
   }, []);
 
+  // localStorage only exists in the browser, so it must be read after mount; reading it during
+  // render would make the server and client HTML differ (hydration mismatch).
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time load from browser storage after hydration
     refreshFromStorage();
     setHydrated(true);
   }, [refreshFromStorage]);
@@ -288,6 +291,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         const reader = response.body.getReader();
         const decoder = new TextDecoder();
         let buffer = "";
+        let completed = false;
 
         while (true) {
           const { done, value } = await reader.read();
@@ -305,69 +309,74 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             const jsonStr = dataLine.slice(6).trim();
             if (!jsonStr) continue;
 
+            type StreamEvent = {
+              type: string;
+              session?: ValidationSession;
+              agentId?: AgentId;
+              state?: AgentExecutionState;
+              stage?: number;
+              label?: string;
+              message?: string;
+            };
+            let event: StreamEvent;
             try {
-              const event = JSON.parse(jsonStr) as {
-                type: string;
-                session?: ValidationSession;
-                agentId?: AgentId;
-                state?: AgentExecutionState;
-                stage?: number;
-                label?: string;
-                message?: string;
-              };
+              event = JSON.parse(jsonStr) as StreamEvent;
+            } catch {
+              // Skip a malformed chunk; it must not hide real errors sent by the server.
+              continue;
+            }
 
-              if (event.type === "init" && event.session) {
-                setLiveValidation((prev) => ({
-                  ...prev,
-                  session: event.session!,
-                  agentStates: event.session!.agentStates,
-                }));
-              } else if (event.type === "stage_change") {
-                setLiveValidation((prev) => ({
-                  ...prev,
-                  currentStage: event.stage ?? prev.currentStage,
-                  stageLabel: event.label ?? prev.stageLabel,
-                }));
-              } else if (event.type === "agent_update" && event.agentId && event.state) {
-                setLiveValidation((prev) => ({
-                  ...prev,
-                  agentStates: prev.agentStates.map((a) =>
-                    a.id === event.agentId ? event.state! : a
-                  ),
-                }));
-              } else if (event.type === "complete" && event.session) {
-                saveSession(event.session);
-                logActivity({
-                  type: "validation_completed",
-                  title: "Validation Completed",
-                  description: `${event.session.input.startupName || event.session.input.startupIdea} scored ${event.session.score?.overallScore ?? "-"}/100.`,
-                  sessionId: event.session.id,
-                });
-                refreshFromStorage();
-                setLiveValidation((prev) => ({
-                  ...prev,
-                  isRunning: false,
-                  currentStage: 5,
-                  stageLabel: "Completed",
-                  session: event.session!,
-                  agentStates: event.session!.agentStates,
-                }));
-                pushToast({
-                  title: "Autonomous Validation Complete",
-                  description: `Score: ${event.session.score?.overallScore ?? 0}/100 (${event.session.score?.classification ?? ""})`,
-                  tone: "success",
-                });
-              } else if (event.type === "error") {
-                throw new Error(event.message || "Validation stream error");
-              }
-            } catch (parseErr) {
-              if (parseErr instanceof Error && parseErr.message !== "Unexpected end of JSON input") {
-                if (parseErr.message.includes("Validation") || parseErr.message.includes("GROQ")) {
-                  throw parseErr;
-                }
-              }
+            if (event.type === "init" && event.session) {
+              setLiveValidation((prev) => ({
+                ...prev,
+                session: event.session!,
+                agentStates: event.session!.agentStates,
+              }));
+            } else if (event.type === "stage_change") {
+              setLiveValidation((prev) => ({
+                ...prev,
+                currentStage: event.stage ?? prev.currentStage,
+                stageLabel: event.label ?? prev.stageLabel,
+              }));
+            } else if (event.type === "agent_update" && event.agentId && event.state) {
+              setLiveValidation((prev) => ({
+                ...prev,
+                agentStates: prev.agentStates.map((a) =>
+                  a.id === event.agentId ? event.state! : a
+                ),
+              }));
+            } else if (event.type === "complete" && event.session) {
+              completed = true;
+              saveSession(event.session);
+              logActivity({
+                type: "validation_completed",
+                title: "Validation Completed",
+                description: `${event.session.input.startupName || event.session.input.startupIdea} scored ${event.session.score?.overallScore ?? "-"}/100.`,
+                sessionId: event.session.id,
+              });
+              refreshFromStorage();
+              setLiveValidation((prev) => ({
+                ...prev,
+                isRunning: false,
+                currentStage: 5,
+                stageLabel: "Completed",
+                session: event.session!,
+                agentStates: event.session!.agentStates,
+              }));
+              pushToast({
+                title: "Autonomous Validation Complete",
+                description: `Score: ${event.session.score?.overallScore ?? 0}/100 (${event.session.score?.classification ?? ""})`,
+                tone: "success",
+              });
+            } else if (event.type === "error") {
+              // Any server-side error ends the run and is shown to the user.
+              throw new Error(event.message || "Validation stream error");
             }
           }
+        }
+
+        if (!completed) {
+          throw new Error("Connection to the server closed before the validation finished.");
         }
       } catch (err) {
         if ((err as Error)?.name === "AbortError") {

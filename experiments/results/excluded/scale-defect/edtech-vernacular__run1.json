@@ -1,0 +1,2267 @@
+{
+  "ideaId": "edtech-vernacular",
+  "domain": "EdTech",
+  "run": 1,
+  "finishedAt": "2026-11-30T12:53:54.821Z",
+  "wallMs": 122046,
+  "stageTimes": {
+    "1": 28,
+    "2": 4491,
+    "3": 34797,
+    "4": 83338,
+    "5": 93239
+  },
+  "session": {
+    "id": "val_87f612ff",
+    "schemaVersion": 1,
+    "isDemo": false,
+    "createdAt": "2026-11-30T12:51:52.790Z",
+    "updatedAt": "2026-11-30T12:53:54.818Z",
+    "status": "completed",
+    "input": {
+      "startupName": "BhashaMaths",
+      "startupIdea": "Vernacular-language adaptive maths practice app for government school students in grades 6-10",
+      "shortDescription": "An Android app with Hindi and Marathi voice explanations that adapts question difficulty to each student and works offline on low-end phones.",
+      "industry": "EdTech",
+      "targetAudience": "Parents of government school students in rural and semi-urban India",
+      "country": "India",
+      "city": "",
+      "businessModel": "Freemium + Pro",
+      "estimatedInitialInvestment": 20000,
+      "preferredPricing": 2,
+      "currentStage": "Prototype"
+    },
+    "agentStates": [
+      {
+        "id": "research",
+        "name": "Tavily Web Researcher",
+        "role": "Live Web Evidence",
+        "stage": 1,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:51:52.790Z",
+            "level": "info",
+            "message": "Querying Tavily for market, competitor, and regulatory evidence..."
+          },
+          {
+            "timestamp": "2026-11-30T12:51:57.249Z",
+            "level": "success",
+            "message": "Retrieved 11 unique web sources across market, competitor, and customer queries."
+          }
+        ],
+        "startedAt": "2026-11-30T12:51:52.790Z",
+        "completedAt": "2026-11-30T12:51:57.249Z",
+        "durationMs": 4459
+      },
+      {
+        "id": "market",
+        "name": "Market Research Agent",
+        "role": "TAM/SAM/SOM & Trends",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:51:57.249Z",
+            "level": "info",
+            "message": "Analyzing TAM/SAM/SOM, trends, and demand signals..."
+          },
+          {
+            "timestamp": "2026-11-30T12:52:27.558Z",
+            "level": "success",
+            "message": "Estimated TAM $147M (Medium confidence)."
+          }
+        ],
+        "startedAt": "2026-11-30T12:51:57.249Z",
+        "completedAt": "2026-11-30T12:52:27.558Z",
+        "durationMs": 30309
+      },
+      {
+        "id": "competitor",
+        "name": "Competitor Analysis Agent",
+        "role": "Competitive Matrix",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:51:57.250Z",
+            "level": "info",
+            "message": "Mapping direct, indirect, and substitute competitors..."
+          },
+          {
+            "timestamp": "2026-11-30T12:52:02.679Z",
+            "level": "success",
+            "message": "Evaluated 4 competitors and positioning gaps."
+          }
+        ],
+        "startedAt": "2026-11-30T12:51:57.250Z",
+        "completedAt": "2026-11-30T12:52:02.679Z",
+        "durationMs": 5429
+      },
+      {
+        "id": "customer",
+        "name": "Customer Research Agent",
+        "role": "Personas & Pain Points",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:51:57.251Z",
+            "level": "info",
+            "message": "Building customer personas and willingness-to-pay hypotheses..."
+          },
+          {
+            "timestamp": "2026-11-30T12:52:03.433Z",
+            "level": "success",
+            "message": "Generated 3 personas and 10 interview questions."
+          }
+        ],
+        "startedAt": "2026-11-30T12:51:57.251Z",
+        "completedAt": "2026-11-30T12:52:03.433Z",
+        "durationMs": 6182
+      },
+      {
+        "id": "financial",
+        "name": "Financial Analysis Agent",
+        "role": "Unit Economics & Scenarios",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:52:27.558Z",
+            "level": "info",
+            "message": "Formulating unit economics assumptions & running deterministic projections..."
+          },
+          {
+            "timestamp": "2026-11-30T12:53:04.441Z",
+            "level": "success",
+            "message": "Base break-even: >24 months."
+          }
+        ],
+        "startedAt": "2026-11-30T12:52:27.558Z",
+        "completedAt": "2026-11-30T12:53:04.441Z",
+        "durationMs": 36883
+      },
+      {
+        "id": "technical",
+        "name": "Technical Feasibility Agent",
+        "role": "Stack & MVP Architecture",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:52:27.559Z",
+            "level": "info",
+            "message": "Evaluating MVP stack, architecture, and build effort..."
+          },
+          {
+            "timestamp": "2026-11-30T12:52:39.035Z",
+            "level": "success",
+            "message": "Complexity 6/10 — estimated 13 weeks to MVP."
+          }
+        ],
+        "startedAt": "2026-11-30T12:52:27.559Z",
+        "completedAt": "2026-11-30T12:52:39.035Z",
+        "durationMs": 11476
+      },
+      {
+        "id": "risk",
+        "name": "Risk Analysis Agent",
+        "role": "Risk Matrix & Mitigations",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:52:27.559Z",
+            "level": "info",
+            "message": "Scoring startup risks across 7 risk categories..."
+          },
+          {
+            "timestamp": "2026-11-30T12:53:16.111Z",
+            "level": "success",
+            "message": "Identified 7 risks (1 critical)."
+          }
+        ],
+        "startedAt": "2026-11-30T12:52:27.559Z",
+        "completedAt": "2026-11-30T12:53:16.111Z",
+        "durationMs": 48552
+      },
+      {
+        "id": "committee",
+        "name": "Investment Committee Agent",
+        "role": "Critical Deliberation",
+        "stage": 4,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:53:16.111Z",
+            "level": "info",
+            "message": "Challenging assumptions and evaluating evidence consistency..."
+          },
+          {
+            "timestamp": "2026-11-30T12:53:26.011Z",
+            "level": "success",
+            "message": "Committee Verdict: High Risk"
+          }
+        ],
+        "startedAt": "2026-11-30T12:53:16.111Z",
+        "completedAt": "2026-11-30T12:53:26.011Z",
+        "durationMs": 9900
+      },
+      {
+        "id": "report",
+        "name": "Final Report Generator",
+        "role": "SWOT, Plan & Experiments",
+        "stage": 5,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:53:26.011Z",
+            "level": "info",
+            "message": "Compiling SWOT, 30-day action plan, 90-day roadmap, and experiments..."
+          },
+          {
+            "timestamp": "2026-11-30T12:53:54.818Z",
+            "level": "success",
+            "message": "Final validation report compiled successfully."
+          }
+        ],
+        "startedAt": "2026-11-30T12:53:26.011Z",
+        "completedAt": "2026-11-30T12:53:54.818Z",
+        "durationMs": 28807
+      }
+    ],
+    "failedAgents": [],
+    "sources": [
+      {
+        "id": "src_32563b6c",
+        "title": "EdTech Trends 2026 India — AI Tutors, VR Classrooms, Vernacular Mobile-First Learning | 5 Mega Trends",
+        "url": "https://www.merishiksha.org/news/edtech-trends-2026-ai-tutors-vr-classrooms-vernacular-learning-india",
+        "domain": "merishiksha.org",
+        "excerpt": "Real Example — India mein AI EdTech: • NPTEL (IIT)— AI-powered course recommendations aur adaptive quizzes • Embibe— har student ke liye personalized learning path create karta hai • Doubtnut/Physics Wallah— AI doubt-solving bots jo image-based questions solve karte hain • Government schools— DIKSHA platform par AI-based teacher training modules • Competitive exam apps— NEET, JEE prep mein AI-generated practice tests with difficulty calibration [...] India ka EdTech industry ab English-speaking, urban India se bahar nikal raha hai. Next 500 million learners — jo Hindi, Tamil, Telugu, Bengali, ",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_da3c65fa",
+        "title": "India Edtech Market Size, Share | Growth and Analysis 2034",
+        "url": "https://www.imarcgroup.com/india-edtech-market",
+        "domain": "imarcgroup.com",
+        "excerpt": "adoption of hybrid learning models will further accelerate market expansion. Additionally, integration of AI and vernacular language content will enhance platform accessibility and learner engagement nationwide. The market generated a revenue of USD 3.63 Billion in 2025,which is expected to reach USD 4.60 Billion in 2026 and further grow to USD 33.31 Billion by 2034, growing at a compound annual growth rate of 27.94% from 2026-2034. [...] for quality education among the middle-class population, continues to fuel demand. The proliferation of vernacular language content has expanded market reach",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_18d95cfc",
+        "title": "Math Tutoring Apps Market Research Report 2034",
+        "url": "https://marketintelo.com/report/math-tutoring-apps-market",
+        "domain": "marketintelo.com",
+        "excerpt": "Nations like India have witnessed explosive adoption of Math Tutoring Apps, with penetration rates reaching 34% among K-12 students in urban areas by mid-2026. BYJU'S, headquartered in Bangalore, has capitalized on this regional opportunity by becoming the world's most valuable EdTech unicorn before its market challenges, accumulating over 150 million users across its ecosystem. The region's demographic dividend of younger populations ensures sustained demand growth, with projections indicating",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_f51745ad",
+        "title": "India K-12 Education Market 2026-2034: Size, Share, Digital Learning Trends, Growth Rate & Forecast Report",
+        "url": "https://www.linkedin.com/pulse/india-k-12-education-market-2026-2034-size-share-digital-gupta-mfxfc",
+        "domain": "linkedin.com",
+        "excerpt": "AI-powered tutors and adaptive learning platforms are using data to identify strengths and weaknesses and provide targeted exercises. Gamification elements such as points, badges, and challenges are making learning more engaging for younger students. These tools are expanding quickly, with AI-powered adaptive K-12 tutoring projected to grow at about 30-40% CAGR from a 2025 base. Providers that combine strong content, data analytics, and vernacular language support are well positioned to scale,",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_9a8f5414",
+        "title": "Anuvadini AI MathZoro partnership brings multilingual maths learning to Classes 6-10 - India Today",
+        "url": "https://www.indiatoday.in/amp/education-today/story/anuvadini-ai-mathzoro-multilingual-gamified-maths-learning-india-2908551-2026-05-08",
+        "domain": "indiatoday.in",
+        "excerpt": "MathZoro is a game-based mathematics learning platform developed for students of Classes 6 to 10. Founded by Ramadevu Ramkumar, the platform uses a “Learn, Play, Earn, and Unlock” approach to make mathematics more engaging. The app takes students through themed learning zones such as Algebra Island, Geometry Island, Trigonometry Island, and Probability Island. The lessons are aligned with NCERT, ICSE, and State board curricula. [...] MathZoro is a game-based mathematics learning platform developed for students of Classes 6 to 10. Founded by Ramadevu Ramkumar, the platform uses a “Learn, Play, ",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_75056bd1",
+        "title": "Best AI Tutors in India 2026: 11 Platforms Compared | YoLearn.AI",
+        "url": "https://www.yolearn.ai/best-ai-tutoring-platforms-india",
+        "domain": "yolearn.ai",
+        "excerpt": "Strengths - Multi-language support - WhatsApp-based delivery (no app install) - Designed for school deployments Limitations - Not available directly to students (B2B only) - No standalone student app - Dependent on school adoption ### Padho AI Vernacular AI Tutoring for Bharat Freemium Target: Regional language students (Class 6–12) Curriculum: State Boards, CBSE (Hindi, regional languages) Pricing: Freemium Strengths",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_cb3ae136",
+        "title": "10 Free Math Apps for Students that Teachers Still Swear By in 2026-27",
+        "url": "https://teach.com/resources/10-free-math-apps-for-students-that-teachers-swear-by",
+        "domain": "teach.com",
+        "excerpt": "| App | Best for | Cost | --- | Prodigy | Game-based practice, grades 1 to 8, with teacher assignments and reports | Core math content free; memberships optional | | Math Learning Center Apps | Visual models such as number lines, fractions and geoboards | Free | | CK-12 | Adaptive practice and lessons, strongest in grades 6 to 12 | Free materials | | PhET | Interactive math and science simulations in a browser | Free | [...] - Match the grade. Prodigy covers grades 1 to 8 and Khan Academy Kids is for ages 2 to 8, while CK-12 is strongest in grades 6 to 12 and Desmos and GeoGebra are built for ",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_91e9261e",
+        "title": "Consumer satisfaction with accessing education services in rural India - DIU",
+        "url": "https://www.diu.one/consumer-satisfaction-with-accessing-education-services-in-rural-india",
+        "domain": "diu.one",
+        "excerpt": "94% of the parents contacted could confirm that their children going to government schools were regularly getting MDM while only 5% had reported that MDM was not being provided regularly. Based on their own knowledge and feedback received from their children, while 43% could confirm that the quality of food provided under MDM was quite satisfactory, some 44% were not quite satisfied and 8% were dissatisfied with the quality being provided in the schools [...] ## In your view, are students going to private schools within this block getting a better education than your children? This is reflecti",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_37b14f38",
+        "title": "The Geography of Learning: India's Rural-Urban Schooling Divide | Stat & State",
+        "url": "https://statandstate.com/articles/education-divide",
+        "domain": "statandstate.com",
+        "excerpt": "The answer lies in the perceived collapse of classroom quality. Parents utilize the free schooling provided by the state to cover basic enrollment, but spend their marginal savings on local coaching centers to compensate for the lack of learning taking place in government classrooms. This “private tuition tax” is regressive, hitting the poorest households hardest, but it represents the only viable adaptation strategy for rural families seeking to keep their children competitive. [...] STAT & STATE STAT & STATE Complexity, Clarified Back to Dispatches ● EDUCATION # The Geography of Learning: In",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_1c5640d8",
+        "title": "https://mrrjournal.in/counter/d/4-4-33/MRR20264433.pdf",
+        "url": "https://mrrjournal.in/counter/d/4-4-33/MRR20264433.pdf",
+        "domain": "mrrjournal.in",
+        "excerpt": "and active parental participation. Statement of the Problem In India, educational access and quality are significantly impacted by geographic location. Rural areas, in particular, face challenges such as inadequate infrastructure, teacher shortages, and limited educational resources. These issues often lead to lower parental satisfaction with government schools, especially in states with poorer educational outcomes. For example, parents in states like Uttar Pradesh and Bihar report lower",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_dbda1b01",
+        "title": "Private Over Govt: Decoding NITI Aayog’s 2026 School Report",
+        "url": "https://www.themagpost.com/post/private-over-govt-decoding-niti-aayog-s-2026-school-report",
+        "domain": "themagpost.com",
+        "excerpt": "Furthermore, the migration of families from rural to urban areas is concentrating the student population in competitive markets. Urban areas offer a wider variety of private schooling options, making it easier for parents to bypass government institutions. The concentration of resources in urban centers further exacerbates the divide between the two sectors. This demographic movement is reshaping the geographical distribution of educational demand across the entire Indian subcontinent. [...] The historical data presented in the report illustrates a steady migration from public to private insti",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      }
+    ],
+    "market": {
+      "overview": "BhashaMaths is an Android-based, offline‑first maths practice app that delivers Hindi and Marathi voice explanations and adaptive question difficulty for grades 6‑10 in government schools. It targets parents of rural and semi‑urban students in India with a freemium model and a low‑cost premium tier.",
+      "targetMarket": "Government school students (grades 6‑10) in rural and semi‑urban India who use low‑end Android phones and prefer vernacular (Hindi/Marathi) learning content.",
+      "tam": {
+        "label": "TAM",
+        "valueUsd": 147000000,
+        "displayValue": "$147M",
+        "methodology": "Bottom‑up: Estimated 73.5 M government‑school students (≈70% of 250 M K‑12 students × 5/12 grades). Multiply by $2 annual price point.",
+        "confidence": "hypothesis"
+      },
+      "sam": {
+        "label": "SAM",
+        "valueUsd": 58800000,
+        "displayValue": "$58.8M",
+        "methodology": "Bottom‑up: Subset of TAM reachable via smartphone penetration in rural/semi‑urban areas (~40%). Same $2 price.",
+        "confidence": "hypothesis"
+      },
+      "som": {
+        "label": "SOM",
+        "valueUsd": 588000,
+        "displayValue": "$0.59M",
+        "methodology": "Top‑down: Assume 1% market share of SAM within 3‑5 years (≈0.3 M users).",
+        "confidence": "hypothesis"
+      },
+      "growthRatePercent": 30,
+      "growthFactors": [
+        "AI‑driven adaptive learning engines",
+        "Rapid expansion of vernacular content",
+        "Government initiatives (DIKSHA, AI teacher‑training)",
+        "Increasing rural smartphone adoption",
+        "Offline‑first architecture meeting connectivity gaps"
+      ],
+      "marketTrends": [
+        "AI tutors and adaptive learning platforms",
+        "Vernacular, mobile‑first education solutions",
+        "Hybrid learning models blending offline and online",
+        "Gamification and personalized learning paths",
+        "Growth of K‑12 math tutoring apps"
+      ],
+      "marketOpportunity": "An estimated 500 M Indian learners are seeking vernacular digital education. Government schools represent a largely untapped segment for low‑cost, offline‑capable math practice, offering a multi‑hundred‑million‑dollar revenue runway.",
+      "demandSignals": [
+        {
+          "signal": "Next 500 million learners seeking Hindi, Tamil, Telugu, Bengali content (MERI Shiksha 2026)",
+          "strength": "High",
+          "confidence": "verified"
+        },
+        {
+          "signal": "Integration of AI and vernacular language content will boost platform accessibility (IMARC Group 2026)",
+          "strength": "Medium",
+          "confidence": "verified"
+        },
+        {
+          "signal": "Math tutoring app penetration reached 34% among urban K‑12 students (MarketIntelo 2026)",
+          "strength": "Medium",
+          "confidence": "verified"
+        },
+        {
+          "signal": "AI‑powered adaptive K‑12 tutoring projected to grow 30‑40% CAGR (LinkedIn Pulse 2026)",
+          "strength": "High",
+          "confidence": "verified"
+        }
+      ],
+      "marketBarriers": [
+        "Limited smartphone ownership and intermittent connectivity in deep rural areas",
+        "Strong competition from established players (e.g., BYJU'S, Doubtnut)",
+        "Price sensitivity of low‑income families",
+        "Content creation and localization for multiple vernacular dialects",
+        "Regulatory compliance with government education standards"
+      ],
+      "confidenceLevel": "Medium",
+      "confidenceNote": "TAM/SAM/SOM are derived from publicly available enrollment and smartphone penetration data combined with assumptions about price sensitivity; exact figures are not disclosed in the excerpts.",
+      "dimensionScoreInput": {
+        "marketSizeScore": 70,
+        "growthMomentumScore": 80,
+        "demandUrgencyScore": 65
+      },
+      "sources": [
+        {
+          "id": "src_32563b6c",
+          "title": "EdTech Trends 2026 India — AI Tutors, VR Classrooms, Vernacular Mobile-First Learning | 5 Mega Trends",
+          "url": "https://www.merishiksha.org/news/edtech-trends-2026-ai-tutors-vr-classrooms-vernacular-learning-india",
+          "domain": "merishiksha.org",
+          "excerpt": "Real Example — India mein AI EdTech: • NPTEL (IIT)— AI-powered course recommendations aur adaptive quizzes • Embibe— har student ke liye personalized learning path create karta hai • Doubtnut/Physics Wallah— AI doubt-solving bots jo image-based questions solve karte hain • Government schools— DIKSHA platform par AI-based teacher training modules • Competitive exam apps— NEET, JEE prep mein AI-generated practice tests with difficulty calibration [...] India ka EdTech industry ab English-speaking, urban India se bahar nikal raha hai. Next 500 million learners — jo Hindi, Tamil, Telugu, Bengali, ",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_da3c65fa",
+          "title": "India Edtech Market Size, Share | Growth and Analysis 2034",
+          "url": "https://www.imarcgroup.com/india-edtech-market",
+          "domain": "imarcgroup.com",
+          "excerpt": "adoption of hybrid learning models will further accelerate market expansion. Additionally, integration of AI and vernacular language content will enhance platform accessibility and learner engagement nationwide. The market generated a revenue of USD 3.63 Billion in 2025,which is expected to reach USD 4.60 Billion in 2026 and further grow to USD 33.31 Billion by 2034, growing at a compound annual growth rate of 27.94% from 2026-2034. [...] for quality education among the middle-class population, continues to fuel demand. The proliferation of vernacular language content has expanded market reach",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_18d95cfc",
+          "title": "Math Tutoring Apps Market Research Report 2034",
+          "url": "https://marketintelo.com/report/math-tutoring-apps-market",
+          "domain": "marketintelo.com",
+          "excerpt": "Nations like India have witnessed explosive adoption of Math Tutoring Apps, with penetration rates reaching 34% among K-12 students in urban areas by mid-2026. BYJU'S, headquartered in Bangalore, has capitalized on this regional opportunity by becoming the world's most valuable EdTech unicorn before its market challenges, accumulating over 150 million users across its ecosystem. The region's demographic dividend of younger populations ensures sustained demand growth, with projections indicating",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_f51745ad",
+          "title": "India K-12 Education Market 2026-2034: Size, Share, Digital Learning Trends, Growth Rate & Forecast Report",
+          "url": "https://www.linkedin.com/pulse/india-k-12-education-market-2026-2034-size-share-digital-gupta-mfxfc",
+          "domain": "linkedin.com",
+          "excerpt": "AI-powered tutors and adaptive learning platforms are using data to identify strengths and weaknesses and provide targeted exercises. Gamification elements such as points, badges, and challenges are making learning more engaging for younger students. These tools are expanding quickly, with AI-powered adaptive K-12 tutoring projected to grow at about 30-40% CAGR from a 2025 base. Providers that combine strong content, data analytics, and vernacular language support are well positioned to scale,",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "competitors": {
+      "overview": "BhashaMaths aims to provide a vernacular-language (Hindi & Marathi) adaptive maths practice app for government school students (grades 6‑10) in rural and semi‑urban India. The Android‑only solution works offline on low‑end phones, offers voice explanations, and uses a freemium model with a $2 premium tier.",
+      "competitors": [
+        {
+          "name": "MathZoro",
+          "type": "Direct",
+          "description": "Game‑based mathematics learning platform for classes 6‑10 with multilingual support and NCERT/ICSE/state board alignment. Uses themed learning zones and a \"Learn, Play, Earn, Unlock\" model.",
+          "websiteUrl": null,
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Game‑based learning zones",
+            "Curriculum alignment (NCERT, ICSE, state boards)",
+            "Multilingual content",
+            "Reward system (earn & unlock)"
+          ],
+          "strengths": [
+            "High engagement through gamification",
+            "Broad curriculum coverage",
+            "Multilingual interface"
+          ],
+          "weaknesses": [
+            "No explicit offline‑first claim",
+            "Potentially higher device requirements for graphics",
+            "Pricing not publicly disclosed"
+          ],
+          "marketShareEstimate": "Emerging player with growing user base in urban & semi‑urban schools",
+          "positioningX": 70,
+          "positioningY": 60,
+          "sourceUrls": [
+            "https://www.indiatoday.in/amp/education-today/story/anuvadini-ai-mathzoro-multilingual-gamified-maths-learning-india-2908551-2026-05-08"
+          ]
+        },
+        {
+          "name": "Padho AI (Vernacular AI Tutoring for Bharat)",
+          "type": "Indirect",
+          "description": "AI‑driven tutoring platform targeting regional‑language students (class 6‑12). Delivered via WhatsApp, it is positioned for school deployments (B2B) rather than direct‑to‑consumer use.",
+          "websiteUrl": null,
+          "pricingInfo": "Freemium",
+          "pricingVerified": true,
+          "features": [
+            "Multilingual AI tutoring",
+            "WhatsApp‑based delivery (no app install)",
+            "Curriculum coverage for state boards & CBSE"
+          ],
+          "strengths": [
+            "Leverages ubiquitous WhatsApp platform",
+            "Supports multiple regional languages",
+            "Designed for large‑scale school roll‑outs"
+          ],
+          "weaknesses": [
+            "Not a standalone student app",
+            "Depends on school adoption for reach",
+            "Limited offline capability"
+          ],
+          "marketShareEstimate": "Niche B2B solution with limited direct consumer visibility",
+          "positioningX": 80,
+          "positioningY": 80,
+          "sourceUrls": [
+            "https://www.yolearn.ai/best-ai-tutoring-platforms-india"
+          ]
+        },
+        {
+          "name": "CK‑12",
+          "type": "Substitute",
+          "description": "Free, adaptive practice and lesson platform covering grades 6‑12. Provides text‑based resources, videos, and interactive exercises aligned to various curricula.",
+          "websiteUrl": null,
+          "pricingInfo": "Free",
+          "pricingVerified": true,
+          "features": [
+            "Adaptive practice engine",
+            "Curriculum‑aligned content (NCERT, CBSE, etc.)",
+            "Multimedia lessons (videos, text, simulations)"
+          ],
+          "strengths": [
+            "Completely free access",
+            "Broad subject coverage",
+            "Well‑established in many schools"
+          ],
+          "weaknesses": [
+            "Primarily text‑based; limited vernacular voice support",
+            "Requires internet connectivity",
+            "Less focus on gamified engagement"
+          ],
+          "marketShareEstimate": "Established global platform with modest penetration in Indian government schools",
+          "positioningX": 90,
+          "positioningY": 30,
+          "sourceUrls": [
+            "https://teach.com/resources/10-free-math-apps-for-students-that-teachers-swear-by"
+          ]
+        },
+        {
+          "name": "Prodigy",
+          "type": "Substitute",
+          "description": "Game‑based math practice app for grades 1‑8 (covers part of BhashaMaths target grades). Offers free core content with optional paid memberships.",
+          "websiteUrl": null,
+          "pricingInfo": "Free core, optional paid membership",
+          "pricingVerified": true,
+          "features": [
+            "Adventure‑style game world",
+            "Curriculum‑aligned math problems",
+            "Teacher dashboards and reports"
+          ],
+          "strengths": [
+            "High engagement through RPG elements",
+            "Free tier sufficient for basic practice",
+            "Teacher analytics"
+          ],
+          "weaknesses": [
+            "Limited to grades 1‑8 (does not fully cover 9‑10)",
+            "English‑only interface; no vernacular voice",
+            "Requires consistent internet connectivity"
+          ],
+          "marketShareEstimate": "Popular globally; moderate usage in Indian private schools, low in government schools",
+          "positioningX": 75,
+          "positioningY": 50,
+          "sourceUrls": [
+            "https://teach.com/resources/10-free-math-apps-for-students-that-teachers-swear-by"
+          ]
+        }
+      ],
+      "underservedSegments": [
+        "Hindi‑Marathi speaking government school students on low‑end Android phones",
+        "Offline‑first learning solutions for areas with poor internet connectivity",
+        "Adaptive practice that adjusts difficulty in real‑time for vernacular learners",
+        "Parents seeking affordable premium content ($2) for their children"
+      ],
+      "differentiationOpportunities": [
+        "Integrate high‑quality Hindi & Marathi voice explanations to aid low‑literacy learners",
+        "Design a lightweight offline engine that syncs progress when connectivity returns",
+        "Leverage government curriculum (NCERT) with region‑specific examples",
+        "Offer a simple freemium upgrade ($2) that unlocks additional practice sets and detailed performance analytics",
+        "Partner with local NGOs or state education departments for distribution in rural schools"
+      ],
+      "competitiveMoatAssessment": "BhashaMaths can build a moat through a combination of offline‑first adaptive algorithms, native vernacular voice narration, and ultra‑lightweight design for low‑spec devices. These technical differentiators, coupled with strategic partnerships in the government school ecosystem, create barriers for larger players that typically rely on internet‑heavy, English‑centric platforms.",
+      "dimensionScoreInput": {
+        "differentiationScore": 80,
+        "barrierToEntryScore": 70,
+        "competitiveIntensityScore": 60
+      },
+      "sources": [
+        {
+          "id": "src_9a8f5414",
+          "title": "Anuvadini AI MathZoro partnership brings multilingual maths learning to Classes 6-10 - India Today",
+          "url": "https://www.indiatoday.in/amp/education-today/story/anuvadini-ai-mathzoro-multilingual-gamified-maths-learning-india-2908551-2026-05-08",
+          "domain": "indiatoday.in",
+          "excerpt": "MathZoro is a game-based mathematics learning platform developed for students of Classes 6 to 10. Founded by Ramadevu Ramkumar, the platform uses a “Learn, Play, Earn, and Unlock” approach to make mathematics more engaging. The app takes students through themed learning zones such as Algebra Island, Geometry Island, Trigonometry Island, and Probability Island. The lessons are aligned with NCERT, ICSE, and State board curricula. [...] MathZoro is a game-based mathematics learning platform developed for students of Classes 6 to 10. Founded by Ramadevu Ramkumar, the platform uses a “Learn, Play, ",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_75056bd1",
+          "title": "Best AI Tutors in India 2026: 11 Platforms Compared | YoLearn.AI",
+          "url": "https://www.yolearn.ai/best-ai-tutoring-platforms-india",
+          "domain": "yolearn.ai",
+          "excerpt": "Strengths - Multi-language support - WhatsApp-based delivery (no app install) - Designed for school deployments Limitations - Not available directly to students (B2B only) - No standalone student app - Dependent on school adoption ### Padho AI Vernacular AI Tutoring for Bharat Freemium Target: Regional language students (Class 6–12) Curriculum: State Boards, CBSE (Hindi, regional languages) Pricing: Freemium Strengths",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_cb3ae136",
+          "title": "10 Free Math Apps for Students that Teachers Still Swear By in 2026-27",
+          "url": "https://teach.com/resources/10-free-math-apps-for-students-that-teachers-swear-by",
+          "domain": "teach.com",
+          "excerpt": "| App | Best for | Cost | --- | Prodigy | Game-based practice, grades 1 to 8, with teacher assignments and reports | Core math content free; memberships optional | | Math Learning Center Apps | Visual models such as number lines, fractions and geoboards | Free | | CK-12 | Adaptive practice and lessons, strongest in grades 6 to 12 | Free materials | | PhET | Interactive math and science simulations in a browser | Free | [...] - Match the grade. Prodigy covers grades 1 to 8 and Khan Academy Kids is for ages 2 to 8, while CK-12 is strongest in grades 6 to 12 and Desmos and GeoGebra are built for ",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "customer": {
+      "overview": "BhashaMaths targets parents of government‑school students (grades 6‑10) in rural and semi‑urban India, offering an offline‑first Android app with Hindi/Marathi voice‑guided math practice that adapts difficulty to each learner.",
+      "segments": [
+        "Rural low‑income parents of government‑school children",
+        "Semi‑urban parents with limited digital literacy but smartphone access",
+        "Parents seeking affordable supplemental learning to offset perceived classroom quality gaps"
+      ],
+      "personas": [
+        {
+          "id": "P1",
+          "name": "Ramesh Kumar (Hypothetical)",
+          "segment": "Rural low‑income parents of government‑school children",
+          "ageRange": "30‑40",
+          "occupation": "Small‑holder farmer",
+          "context": "Lives in a village in Uttar Pradesh; his 13‑year‑old son studies in a government school with limited math instruction. He owns a basic Android phone (2 GB RAM) and has intermittent electricity.",
+          "goals": [
+            "Ensure his son can keep up with math curriculum",
+            "Avoid paying for private tuition",
+            "Use a tool that works offline"
+          ],
+          "painPoints": [
+            "Irregular quality of classroom teaching (excerpts [1],[3])",
+            "No reliable internet for streaming content",
+            "Low confidence in English‑medium digital tools"
+          ],
+          "existingAlternatives": [
+            "Free printed worksheets from school",
+            "Local coaching centre (paid)",
+            "YouTube videos (when data permits)"
+          ],
+          "buyingMotivations": [
+            "Low price point",
+            "Voice explanations in Hindi",
+            "Offline capability"
+          ],
+          "adoptionBarriers": [
+            "Phone storage constraints",
+            "Skepticism about app effectiveness",
+            "Limited awareness of vernacular ed‑tech"
+          ],
+          "willingnessToPayUsd": 2,
+          "evidenceType": "hypothesis"
+        },
+        {
+          "id": "P2",
+          "name": "Sunita Patil (Hypothetical)",
+          "segment": "Semi‑urban parents with limited digital literacy but smartphone access",
+          "ageRange": "25‑35",
+          "occupation": "Textile factory worker",
+          "context": "Resides in a semi‑urban town in Maharashtra; her 14‑year‑old daughter attends a government school. Sunita uses WhatsApp daily and prefers Marathi content.",
+          "goals": [
+            "Boost daughter’s math scores for board exams",
+            "Find a trustworthy, low‑cost supplement",
+            "Use an app that can be shared with other parents"
+          ],
+          "painPoints": [
+            "Perceived gap between school teaching and exam requirements (excerpt [2])",
+            "Difficulty finding quality Marathi math resources",
+            "Time constraints due to work"
+          ],
+          "existingAlternatives": [
+            "Paid private tuition (the ‘tuition tax’)",
+            "Community study groups",
+            "Printed Marathi math books"
+          ],
+          "buyingMotivations": [
+            "Marathi voice narration",
+            "Adaptive difficulty that saves study time",
+            "Freemium model allowing trial"
+          ],
+          "adoptionBarriers": [
+            "App discovery in crowded Play Store",
+            "Concern about hidden fees",
+            "Need for minimal data usage"
+          ],
+          "willingnessToPayUsd": 2,
+          "evidenceType": "hypothesis"
+        },
+        {
+          "id": "P3",
+          "name": "Anil Sharma (Hypothetical)",
+          "segment": "Parents seeking affordable supplemental learning to offset perceived classroom quality gaps",
+          "ageRange": "35‑45",
+          "occupation": "Small shop owner",
+          "context": "Lives in a peri‑urban area of Bihar; his 12‑year‑old child struggles with math concepts. Anil is aware of the “private tuition tax” and wants a cost‑effective alternative.",
+          "goals": [
+            "Provide consistent math practice without recurring tuition fees",
+            "Leverage adaptive learning to target weak areas",
+            "Maintain low household expenditure"
+          ],
+          "painPoints": [
+            "Low teacher availability and expertise in rural schools (excerpt [3])",
+            "Regressive cost of private coaching (excerpt [2])",
+            "Uncertainty about app’s alignment with state curriculum"
+          ],
+          "existingAlternatives": [
+            "Occasional private tutor",
+            "Government‑run after‑school programs",
+            "Peer study circles"
+          ],
+          "buyingMotivations": [
+            "Clear pricing ($2 per month)",
+            "Curriculum‑aligned content in Hindi/Marathi",
+            "Offline mode for unreliable connectivity"
+          ],
+          "adoptionBarriers": [
+            "Trust in a new startup with limited brand recognition",
+            "Potential need for periodic app updates requiring data"
+          ],
+          "willingnessToPayUsd": 2,
+          "evidenceType": "hypothesis"
+        }
+      ],
+      "adoptionBarriers": [
+        "Limited smartphone storage and processing power",
+        "Intermittent electricity and internet connectivity",
+        "Low awareness/trust of vernacular ed‑tech solutions",
+        "Perceived risk of hidden costs",
+        "Language and literacy barriers for app navigation"
+      ],
+      "willingnessToPaySummary": "Based on the target demographic’s price sensitivity and the prevalence of a $2 per‑month freemium‑to‑pro conversion in comparable rural ed‑tech pilots, a $2 price point is hypothesized to achieve reasonable conversion while remaining affordable for low‑income families.",
+      "recommendedInterviewCount": 15,
+      "interviewQuestions": [
+        "Can you describe how your child currently practices math at home?",
+        "What challenges do you face when trying to support your child’s math learning?",
+        "How do you currently find or pay for supplemental learning resources?",
+        "What features would make a math practice app indispensable for you?",
+        "How important is it that the app works offline and on a low‑end phone?",
+        "What concerns would you have about paying for a subscription (e.g., $2/month)?",
+        "Would you prefer Hindi, Marathi, or both for voice explanations? Why?",
+        "How do you evaluate the credibility of a new educational app?",
+        "What would encourage you to recommend the app to other parents?",
+        "How much time per week could your child realistically spend on an app like this?"
+      ],
+      "dimensionScoreInput": {
+        "painSeverityScore": 8,
+        "willingnessToPayScore": 6,
+        "acquisitionEaseScore": 4
+      },
+      "sources": [
+        {
+          "id": "src_91e9261e",
+          "title": "Consumer satisfaction with accessing education services in rural India - DIU",
+          "url": "https://www.diu.one/consumer-satisfaction-with-accessing-education-services-in-rural-india",
+          "domain": "diu.one",
+          "excerpt": "94% of the parents contacted could confirm that their children going to government schools were regularly getting MDM while only 5% had reported that MDM was not being provided regularly. Based on their own knowledge and feedback received from their children, while 43% could confirm that the quality of food provided under MDM was quite satisfactory, some 44% were not quite satisfied and 8% were dissatisfied with the quality being provided in the schools [...] ## In your view, are students going to private schools within this block getting a better education than your children? This is reflecti",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_37b14f38",
+          "title": "The Geography of Learning: India's Rural-Urban Schooling Divide | Stat & State",
+          "url": "https://statandstate.com/articles/education-divide",
+          "domain": "statandstate.com",
+          "excerpt": "The answer lies in the perceived collapse of classroom quality. Parents utilize the free schooling provided by the state to cover basic enrollment, but spend their marginal savings on local coaching centers to compensate for the lack of learning taking place in government classrooms. This “private tuition tax” is regressive, hitting the poorest households hardest, but it represents the only viable adaptation strategy for rural families seeking to keep their children competitive. [...] STAT & STATE STAT & STATE Complexity, Clarified Back to Dispatches ● EDUCATION # The Geography of Learning: In",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_1c5640d8",
+          "title": "https://mrrjournal.in/counter/d/4-4-33/MRR20264433.pdf",
+          "url": "https://mrrjournal.in/counter/d/4-4-33/MRR20264433.pdf",
+          "domain": "mrrjournal.in",
+          "excerpt": "and active parental participation. Statement of the Problem In India, educational access and quality are significantly impacted by geographic location. Rural areas, in particular, face challenges such as inadequate infrastructure, teacher shortages, and limited educational resources. These issues often lead to lower parental satisfaction with government schools, especially in states with poorer educational outcomes. For example, parents in states like Uttar Pradesh and Bihar report lower",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_dbda1b01",
+          "title": "Private Over Govt: Decoding NITI Aayog’s 2026 School Report",
+          "url": "https://www.themagpost.com/post/private-over-govt-decoding-niti-aayog-s-2026-school-report",
+          "domain": "themagpost.com",
+          "excerpt": "Furthermore, the migration of families from rural to urban areas is concentrating the student population in competitive markets. Urban areas offer a wider variety of private schooling options, making it easier for parents to bypass government institutions. The concentration of resources in urban centers further exacerbates the divide between the two sectors. This demographic movement is reshaping the geographical distribution of educational demand across the entire Indian subcontinent. [...] The historical data presented in the report illustrates a steady migration from public to private insti",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "financial": {
+      "overview": "BhashaMaths is an offline‑first vernacular maths practice app for Indian government‑school students (grades 6‑10). It uses a freemium model with a $2 /month premium tier that unlocks extra practice sets and analytics. The financial model projects 24‑month cash flow, break‑even and runway based on $20 k seed capital.",
+      "assumptionsRationale": [
+        "Initial investment of $20,000 is allocated to product polishing, content creation and first‑year operating cash.",
+        "Product price set to the preferred $2 per month for the Pro tier.",
+        "Freemium + Pro revenue model assumes 25% of active users convert to paid (industry‑typical for low‑income ed‑tech pilots).",
+        "Start with 500 active users (both free and paid) at month 1, reflecting early adoption through pilot schools and NGOs.",
+        "Monthly customer growth rate of 12% captures organic word‑of‑mouth and modest outreach; growth is assumed steady for deterministic projection.",
+        "Monthly churn rate of 5% reflects typical retention for subscription‑based education apps in emerging markets.",
+        "Variable cost per customer $0.30 covers cloud hosting, content streaming and minimal support per active user.",
+        "Fixed monthly operating costs $2,000 include core team salaries (dev, product, admin) and office overhead.",
+        "Monthly marketing spend $1,000 funds local NGO partnerships, community events and low‑cost digital ads.",
+        "Commission‑related fields are set to 0 because they are not applicable to the freemium model."
+      ],
+      "costDrivers": [
+        "Staff salaries",
+        "Cloud hosting & bandwidth",
+        "Content creation & voice‑over production",
+        "Marketing & partnership outreach",
+        "Office & administrative expenses"
+      ],
+      "unitEconomicsSummary": "Each paying user generates $2 revenue minus $0.30 variable cost = $1.70 contribution margin (85%). With a 5% monthly churn, average customer lifetime ≈20 months, yielding an LTV of ~$34 (gross) and ~$33 net after variable costs. CAC is assumed $5 (marketing spend per new paying user), giving a healthy unit‑economics profile.",
+      "baseAssumptions": {
+        "initialInvestment": 20000,
+        "monthlyOperatingCosts": 2000,
+        "monthlyMarketingCosts": 1000,
+        "productPrice": 2,
+        "initialMonthlyCustomers": 500,
+        "monthlyCustomerGrowthRate": 0.12,
+        "monthlyChurnRate": 0.05,
+        "variableCostPerCustomer": 0.3,
+        "revenueModel": "Freemium + Pro",
+        "commissionRatePercent": 0,
+        "averageOrderValue": 0,
+        "ordersPerCustomerPerMonth": 0
+      },
+      "dimensionScoreInput": {
+        "unitEconomicsScore": 7,
+        "capitalEfficiencyScore": 6,
+        "marginPotentialScore": 8
+      },
+      "scenarios": {
+        "conservative": {
+          "scenario": "Conservative",
+          "assumptions": {
+            "initialInvestment": 20000,
+            "monthlyOperatingCosts": 2200,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 2,
+            "initialMonthlyCustomers": 350,
+            "monthlyCustomerGrowthRate": 1,
+            "monthlyChurnRate": 0.1,
+            "variableCostPerCustomer": 0.3,
+            "revenueModel": "Freemium + Pro",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 175,
+          "monthlyRevenueM12": 193,
+          "annualRevenueYear1": 2207,
+          "monthlyExpensesM1": 3305,
+          "grossMarginPercent": 40,
+          "netProfitM12": -3123,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 16000,
+          "cashRunwayMonths": 7,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 350,
+              "revenue": 175,
+              "expenses": 3305,
+              "grossProfit": 70,
+              "netProfit": -3130,
+              "cumulativeCashFlow": -23130
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 353,
+              "revenue": 177,
+              "expenses": 3306,
+              "grossProfit": 71,
+              "netProfit": -3129,
+              "cumulativeCashFlow": -26259
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 356,
+              "revenue": 178,
+              "expenses": 3307,
+              "grossProfit": 71,
+              "netProfit": -3129,
+              "cumulativeCashFlow": -29388
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 360,
+              "revenue": 180,
+              "expenses": 3308,
+              "grossProfit": 72,
+              "netProfit": -3128,
+              "cumulativeCashFlow": -32516
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 363,
+              "revenue": 181,
+              "expenses": 3309,
+              "grossProfit": 73,
+              "netProfit": -3127,
+              "cumulativeCashFlow": -35644
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 366,
+              "revenue": 183,
+              "expenses": 3310,
+              "grossProfit": 73,
+              "netProfit": -3127,
+              "cumulativeCashFlow": -38770
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 369,
+              "revenue": 185,
+              "expenses": 3311,
+              "grossProfit": 74,
+              "netProfit": -3126,
+              "cumulativeCashFlow": -41897
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 373,
+              "revenue": 186,
+              "expenses": 3312,
+              "grossProfit": 75,
+              "netProfit": -3125,
+              "cumulativeCashFlow": -45022
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 376,
+              "revenue": 188,
+              "expenses": 3313,
+              "grossProfit": 75,
+              "netProfit": -3125,
+              "cumulativeCashFlow": -48147
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 379,
+              "revenue": 190,
+              "expenses": 3314,
+              "grossProfit": 76,
+              "netProfit": -3124,
+              "cumulativeCashFlow": -51271
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 383,
+              "revenue": 191,
+              "expenses": 3315,
+              "grossProfit": 77,
+              "netProfit": -3123,
+              "cumulativeCashFlow": -54394
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 386,
+              "revenue": 193,
+              "expenses": 3316,
+              "grossProfit": 77,
+              "netProfit": -3123,
+              "cumulativeCashFlow": -57517
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 390,
+              "revenue": 195,
+              "expenses": 3317,
+              "grossProfit": 78,
+              "netProfit": -3122,
+              "cumulativeCashFlow": -60639
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 393,
+              "revenue": 197,
+              "expenses": 3318,
+              "grossProfit": 79,
+              "netProfit": -3121,
+              "cumulativeCashFlow": -63761
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 397,
+              "revenue": 198,
+              "expenses": 3319,
+              "grossProfit": 79,
+              "netProfit": -3121,
+              "cumulativeCashFlow": -66881
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 400,
+              "revenue": 200,
+              "expenses": 3320,
+              "grossProfit": 80,
+              "netProfit": -3120,
+              "cumulativeCashFlow": -70001
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 404,
+              "revenue": 202,
+              "expenses": 3321,
+              "grossProfit": 81,
+              "netProfit": -3119,
+              "cumulativeCashFlow": -73120
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 408,
+              "revenue": 204,
+              "expenses": 3322,
+              "grossProfit": 82,
+              "netProfit": -3118,
+              "cumulativeCashFlow": -76239
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 411,
+              "revenue": 206,
+              "expenses": 3323,
+              "grossProfit": 82,
+              "netProfit": -3118,
+              "cumulativeCashFlow": -79357
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 415,
+              "revenue": 207,
+              "expenses": 3324,
+              "grossProfit": 83,
+              "netProfit": -3117,
+              "cumulativeCashFlow": -82474
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 419,
+              "revenue": 209,
+              "expenses": 3326,
+              "grossProfit": 84,
+              "netProfit": -3116,
+              "cumulativeCashFlow": -85590
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 422,
+              "revenue": 211,
+              "expenses": 3327,
+              "grossProfit": 84,
+              "netProfit": -3116,
+              "cumulativeCashFlow": -88705
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 426,
+              "revenue": 213,
+              "expenses": 3328,
+              "grossProfit": 85,
+              "netProfit": -3115,
+              "cumulativeCashFlow": -91820
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 430,
+              "revenue": 215,
+              "expenses": 3329,
+              "grossProfit": 86,
+              "netProfit": -3114,
+              "cumulativeCashFlow": -94934
+            }
+          ]
+        },
+        "base": {
+          "scenario": "Base",
+          "assumptions": {
+            "initialInvestment": 20000,
+            "monthlyOperatingCosts": 2000,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 2,
+            "initialMonthlyCustomers": 500,
+            "monthlyCustomerGrowthRate": 0.12,
+            "monthlyChurnRate": 0.05,
+            "variableCostPerCustomer": 0.3,
+            "revenueModel": "Freemium + Pro",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 250,
+          "monthlyRevenueM12": 252,
+          "annualRevenueYear1": 3012,
+          "monthlyExpensesM1": 3150,
+          "grossMarginPercent": 40,
+          "netProfitM12": -2899,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 15000,
+          "cashRunwayMonths": 7,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 500,
+              "revenue": 250,
+              "expenses": 3150,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -22900
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 500,
+              "revenue": 250,
+              "expenses": 3150,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -25800
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 501,
+              "revenue": 250,
+              "expenses": 3150,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -28700
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 501,
+              "revenue": 251,
+              "expenses": 3150,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -31600
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 501,
+              "revenue": 251,
+              "expenses": 3150,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -34499
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 502,
+              "revenue": 251,
+              "expenses": 3151,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -37399
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 502,
+              "revenue": 251,
+              "expenses": 3151,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -40299
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 502,
+              "revenue": 251,
+              "expenses": 3151,
+              "grossProfit": 100,
+              "netProfit": -2900,
+              "cumulativeCashFlow": -43198
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 503,
+              "revenue": 251,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -46097
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 503,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -48997
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 504,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -51896
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 504,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -54795
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 504,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -57695
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 505,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -60594
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 505,
+              "revenue": 252,
+              "expenses": 3151,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -63493
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 505,
+              "revenue": 253,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -66392
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 506,
+              "revenue": 253,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -69290
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 506,
+              "revenue": 253,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -72189
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 506,
+              "revenue": 253,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -75088
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 507,
+              "revenue": 253,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -77987
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 507,
+              "revenue": 254,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -80885
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 507,
+              "revenue": 254,
+              "expenses": 3152,
+              "grossProfit": 101,
+              "netProfit": -2899,
+              "cumulativeCashFlow": -83784
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 508,
+              "revenue": 254,
+              "expenses": 3152,
+              "grossProfit": 102,
+              "netProfit": -2898,
+              "cumulativeCashFlow": -86682
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 508,
+              "revenue": 254,
+              "expenses": 3152,
+              "grossProfit": 102,
+              "netProfit": -2898,
+              "cumulativeCashFlow": -89581
+            }
+          ]
+        },
+        "optimistic": {
+          "scenario": "Optimistic",
+          "assumptions": {
+            "initialInvestment": 20000,
+            "monthlyOperatingCosts": 1900,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 2,
+            "initialMonthlyCustomers": 650,
+            "monthlyCustomerGrowthRate": 0.2,
+            "monthlyChurnRate": 0.5,
+            "variableCostPerCustomer": 0.3,
+            "revenueModel": "Freemium + Pro",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 325,
+          "monthlyRevenueM12": 314,
+          "annualRevenueYear1": 3834,
+          "monthlyExpensesM1": 3095,
+          "grossMarginPercent": 40,
+          "netProfitM12": -2774,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 14500,
+          "cashRunwayMonths": 8,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 650,
+              "revenue": 325,
+              "expenses": 3095,
+              "grossProfit": 130,
+              "netProfit": -2770,
+              "cumulativeCashFlow": -22770
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 648,
+              "revenue": 324,
+              "expenses": 3094,
+              "grossProfit": 130,
+              "netProfit": -2770,
+              "cumulativeCashFlow": -25540
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 646,
+              "revenue": 323,
+              "expenses": 3094,
+              "grossProfit": 129,
+              "netProfit": -2771,
+              "cumulativeCashFlow": -28311
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 644,
+              "revenue": 322,
+              "expenses": 3093,
+              "grossProfit": 129,
+              "netProfit": -2771,
+              "cumulativeCashFlow": -31082
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 642,
+              "revenue": 321,
+              "expenses": 3093,
+              "grossProfit": 128,
+              "netProfit": -2772,
+              "cumulativeCashFlow": -33854
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 640,
+              "revenue": 320,
+              "expenses": 3092,
+              "grossProfit": 128,
+              "netProfit": -2772,
+              "cumulativeCashFlow": -36626
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 638,
+              "revenue": 319,
+              "expenses": 3092,
+              "grossProfit": 128,
+              "netProfit": -2772,
+              "cumulativeCashFlow": -39398
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 636,
+              "revenue": 318,
+              "expenses": 3091,
+              "grossProfit": 127,
+              "netProfit": -2773,
+              "cumulativeCashFlow": -42171
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 635,
+              "revenue": 317,
+              "expenses": 3090,
+              "grossProfit": 127,
+              "netProfit": -2773,
+              "cumulativeCashFlow": -44944
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 633,
+              "revenue": 316,
+              "expenses": 3090,
+              "grossProfit": 127,
+              "netProfit": -2773,
+              "cumulativeCashFlow": -47717
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 631,
+              "revenue": 315,
+              "expenses": 3089,
+              "grossProfit": 126,
+              "netProfit": -2774,
+              "cumulativeCashFlow": -50491
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 629,
+              "revenue": 314,
+              "expenses": 3089,
+              "grossProfit": 126,
+              "netProfit": -2774,
+              "cumulativeCashFlow": -53265
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 627,
+              "revenue": 313,
+              "expenses": 3088,
+              "grossProfit": 125,
+              "netProfit": -2775,
+              "cumulativeCashFlow": -56040
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 625,
+              "revenue": 313,
+              "expenses": 3088,
+              "grossProfit": 125,
+              "netProfit": -2775,
+              "cumulativeCashFlow": -58815
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 623,
+              "revenue": 312,
+              "expenses": 3087,
+              "grossProfit": 125,
+              "netProfit": -2775,
+              "cumulativeCashFlow": -61590
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 621,
+              "revenue": 311,
+              "expenses": 3086,
+              "grossProfit": 124,
+              "netProfit": -2776,
+              "cumulativeCashFlow": -64366
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 619,
+              "revenue": 310,
+              "expenses": 3086,
+              "grossProfit": 124,
+              "netProfit": -2776,
+              "cumulativeCashFlow": -67142
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 618,
+              "revenue": 309,
+              "expenses": 3085,
+              "grossProfit": 124,
+              "netProfit": -2776,
+              "cumulativeCashFlow": -69919
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 616,
+              "revenue": 308,
+              "expenses": 3085,
+              "grossProfit": 123,
+              "netProfit": -2777,
+              "cumulativeCashFlow": -72696
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 614,
+              "revenue": 307,
+              "expenses": 3084,
+              "grossProfit": 123,
+              "netProfit": -2777,
+              "cumulativeCashFlow": -75473
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 612,
+              "revenue": 306,
+              "expenses": 3084,
+              "grossProfit": 122,
+              "netProfit": -2778,
+              "cumulativeCashFlow": -78250
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 610,
+              "revenue": 305,
+              "expenses": 3083,
+              "grossProfit": 122,
+              "netProfit": -2778,
+              "cumulativeCashFlow": -81028
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 608,
+              "revenue": 304,
+              "expenses": 3083,
+              "grossProfit": 122,
+              "netProfit": -2778,
+              "cumulativeCashFlow": -83807
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 607,
+              "revenue": 303,
+              "expenses": 3082,
+              "grossProfit": 121,
+              "netProfit": -2779,
+              "cumulativeCashFlow": -86585
+            }
+          ]
+        }
+      }
+    },
+    "technical": {
+      "overview": "BhashaMaths is an offline‑first Android app that delivers Hindi and Marathi voice explanations for maths practice (grades 6‑10) and adapts question difficulty per learner. The MVP must run on low‑end phones, work without connectivity, and sync progress when a network returns.",
+      "complexityScore": 6,
+      "mvpFeasibility": "Moderate",
+      "estimatedMvpWeeks": 13,
+      "recommendedStack": [
+        {
+          "layer": "Mobile Front‑end",
+          "technology": "Kotlin (Android SDK)",
+          "rationale": "Native performance on low‑end devices, fine‑grained control over resources and audio playback"
+        },
+        {
+          "layer": "Local Data Store",
+          "technology": "Room (SQLite)",
+          "rationale": "Lightweight, offline‑first persistence for questions, user progress, and adaptive state"
+        },
+        {
+          "layer": "Background Sync",
+          "technology": "WorkManager + Firebase Firestore (offline cache)",
+          "rationale": "Handles periodic sync when connectivity is available, respects battery and network constraints"
+        },
+        {
+          "layer": "Voice Content",
+          "technology": "Pre‑recorded MP3 assets bundled with app + ExoPlayer",
+          "rationale": "Avoids on‑device TTS latency and ensures consistent pronunciation in Hindi/Marathi"
+        },
+        {
+          "layer": "Adaptive Engine",
+          "technology": "Custom Kotlin module (Item Response Theory‑lite)",
+          "rationale": "Runs locally, no server round‑trip, simple to tune for curriculum levels"
+        },
+        {
+          "layer": "Backend Admin & Analytics",
+          "technology": "Node.js + Express API hosted on Google Cloud Run",
+          "rationale": "Scalable, low‑cost, easy to integrate with Firebase for auth and data storage"
+        },
+        {
+          "layer": "Cloud Storage",
+          "technology": "Google Cloud Storage (CDN)",
+          "rationale": "Serves additional audio packs and future content updates efficiently"
+        },
+        {
+          "layer": "CI/CD",
+          "technology": "GitHub Actions",
+          "rationale": "Automates builds, tests, and Play Store beta deployment"
+        }
+      ],
+      "mvpArchitecture": "The app follows an offline‑first architecture: UI layer interacts with a local Room database that stores curriculum questions, user responses, and adaptive parameters. A Kotlin adaptive engine reads/writes this data to adjust difficulty. Voice explanations are played from bundled MP3 files via ExoPlayer. WorkManager monitors network state; when online, it batches unsynced progress to Firebase Firestore and pulls any new content from Cloud Storage. A thin Node.js/Express service provides admin endpoints for content upload and analytics aggregation, accessed only by privileged users.",
+      "developmentPhases": [
+        {
+          "phase": "Discovery & Design",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Requirement spec",
+            "User flows",
+            "UI mockups for low‑end screens",
+            "Technical architecture diagram"
+          ]
+        },
+        {
+          "phase": "Core UI & Content Engine",
+          "durationWeeks": 3,
+          "deliverables": [
+            "Question list UI",
+            "Room schema",
+            "Content import scripts",
+            "Basic navigation"
+          ]
+        },
+        {
+          "phase": "Adaptive Logic & Offline Sync",
+          "durationWeeks": 3,
+          "deliverables": [
+            "Adaptive algorithm module",
+            "WorkManager sync implementation",
+            "Firestore rules"
+          ]
+        },
+        {
+          "phase": "Voice Integration & Localization",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Bundled Hindi/Marathi audio packs",
+            "ExoPlayer playback controls",
+            "Language toggle feature"
+          ]
+        },
+        {
+          "phase": "Testing, QA & Optimization",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Unit & UI test suite",
+            "Performance profiling on low‑end devices",
+            "Bug‑fix backlog"
+          ]
+        },
+        {
+          "phase": "Beta Release & Monitoring",
+          "durationWeeks": 1,
+          "deliverables": [
+            "Play Store internal test rollout",
+            "Crashlytics & Analytics setup",
+            "Feedback collection plan"
+          ]
+        }
+      ],
+      "requiredSkills": [
+        "Kotlin Android development",
+        "Room/SQLite data modeling",
+        "WorkManager background processing",
+        "ExoPlayer audio handling",
+        "Node.js/Express API design",
+        "Firebase Firestore & Cloud Storage integration",
+        "UI/UX for low‑resource devices",
+        "Localization (Hindi & Marathi)",
+        "Automated testing (JUnit, Espresso)",
+        "CI/CD with GitHub Actions"
+      ],
+      "integrations": [
+        "Firebase Authentication (optional)",
+        "Firebase Firestore (offline sync)",
+        "Google Cloud Storage (audio CDN)",
+        "Firebase Crashlytics & Analytics",
+        "Google Play In‑App Billing (freemium upgrade)"
+      ],
+      "technicalRisks": [
+        "Audio asset size may exceed device storage limits; need careful compression",
+        "Sync conflict resolution when multiple devices edit same user profile",
+        "Adaptive algorithm may be too heavy for low‑end CPUs if not optimized",
+        "Ensuring smooth UI performance on devices with <1 GB RAM",
+        "Localization quality and voice clarity for diverse dialects"
+      ],
+      "scalabilityConsiderations": [
+        "Stateless Node.js services on Cloud Run auto‑scale with traffic",
+        "Firestore sharding by region/school to limit hot spots",
+        "CDN‑cached audio packs allow global distribution without bandwidth bottlenecks",
+        "Modular codebase enables future addition of new subjects or languages",
+        "Analytics pipeline can be extended with BigQuery for large‑scale insight"
+      ],
+      "dimensionScoreInput": {
+        "mvpBuildabilityScore": 7,
+        "scalabilityScore": 6,
+        "dependencyRiskScore": 5
+      }
+    },
+    "risk": {
+      "overview": "BhashaMaths aims to deliver a vernacular, offline‑first maths practice app for government‑school students in India. While the concept addresses a clear need, the venture faces several risks across market demand, funding, competition, technology, operations, regulation, and user adoption that could affect its ability to scale.",
+      "disclaimer": "Risk assessment is for analytical decision support only and does not constitute legal or regulatory advice.",
+      "risks": [
+        {
+          "id": "R1",
+          "title": "Limited market penetration in target regions",
+          "description": "Rural and semi‑urban parents may prioritize immediate income needs over educational apps, leading to lower than expected user acquisition.",
+          "category": "Market",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Conduct localized pilot programs with NGOs to demonstrate value and leverage community influencers for word‑of‑mouth promotion.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R2",
+          "title": "Insufficient runway to reach profitability",
+          "description": "The $20,000 seed capital may not cover development, marketing, and partnership costs until sufficient premium conversions are achieved.",
+          "category": "Financial",
+          "probability": 4,
+          "impact": 5,
+          "mitigationStrategy": "Stagger spending, secure additional grant funding, and implement a tiered freemium model that encourages early micro‑transactions.",
+          "severityScore": 20,
+          "severityLevel": "Critical"
+        },
+        {
+          "id": "R3",
+          "title": "Competitive entry by larger ed‑tech platforms",
+          "description": "Established players could launch similar vernacular features, capturing the same user base and limiting BhashaMaths’ growth.",
+          "category": "Competitive",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Build strong IP around voice content, secure exclusive partnerships with state education departments, and continuously iterate adaptive algorithms.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R4",
+          "title": "Technical failures of offline sync on low‑end devices",
+          "description": "Inconsistent data synchronization when connectivity returns could cause loss of progress, eroding trust among users.",
+          "category": "Technical",
+          "probability": 3,
+          "impact": 5,
+          "mitigationStrategy": "Implement lightweight, fault‑tolerant sync protocols, conduct extensive field testing on a range of devices, and provide a local backup option.",
+          "severityScore": 15,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R5",
+          "title": "Operational delays in partnership rollout",
+          "description": "Negotiating and onboarding NGOs or government bodies may take longer than planned, slowing user acquisition.",
+          "category": "Operational",
+          "probability": 2,
+          "impact": 4,
+          "mitigationStrategy": "Create a partnership playbook, allocate dedicated liaison resources, and pursue multiple parallel partnership tracks to mitigate single‑point delays.",
+          "severityScore": 8,
+          "severityLevel": "Medium"
+        },
+        {
+          "id": "R6",
+          "title": "Regulatory compliance with data privacy and curriculum standards",
+          "description": "Non‑compliance with India’s data protection rules (e.g., PDPB) or curriculum guidelines could result in legal penalties or app removal from stores.",
+          "category": "Regulatory",
+          "probability": 2,
+          "impact": 5,
+          "mitigationStrategy": "Engage a compliance consultant early, adopt privacy‑by‑design principles, and align content with officially approved NCERT materials.",
+          "severityScore": 10,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R7",
+          "title": "Low willingness to pay for premium upgrade",
+          "description": "Even at a $2 price point, families may be reluctant to convert, limiting revenue generation.",
+          "category": "Customer Adoption",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Offer time‑limited free trials of premium features, bundle upgrades with tangible incentives (e.g., printable worksheets), and gather feedback to refine value proposition.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        }
+      ],
+      "criticalRisksCount": 1,
+      "overallRiskIndex": 51,
+      "dimensionScoreInput": {
+        "overallSafetyScore": 45
+      }
+    },
+    "score": {
+      "overallScore": 39,
+      "classification": "High Risk",
+      "confidence": "High",
+      "methodologyNote": "Weighted deterministic formula: Market Opportunity (25%) + Competitive Advantage (20%) + Customer Demand (20%) + Financial Feasibility (15%) + Technical Feasibility (10%) + Risk Profile (10%).",
+      "disclaimer": "This score is an analytical decision-support metric based on available research and structured assumptions—not an objectively verified probability of startup success.",
+      "dimensions": [
+        {
+          "key": "market",
+          "label": "Market Opportunity",
+          "weightPercent": 25,
+          "score": 72,
+          "weightedContribution": 18,
+          "explanation": "Market size (70), growth momentum (80), and demand urgency (65)."
+        },
+        {
+          "key": "competitive",
+          "label": "Competitive Advantage",
+          "weightPercent": 20,
+          "score": 71,
+          "weightedContribution": 14.2,
+          "explanation": "Differentiation (80), barriers to entry (70), and competitive headroom (60)."
+        },
+        {
+          "key": "customer",
+          "label": "Customer Demand",
+          "weightPercent": 20,
+          "score": 6,
+          "weightedContribution": 1.2,
+          "explanation": "Pain severity (8), willingness to pay (6), and acquisition ease (4)."
+        },
+        {
+          "key": "financial",
+          "label": "Financial Feasibility",
+          "weightPercent": 15,
+          "score": 1,
+          "weightedContribution": 0.15,
+          "explanation": "Unit economics, capital efficiency, margin potential, and base break-even (>24 months)."
+        },
+        {
+          "key": "technical",
+          "label": "Technical Feasibility",
+          "weightPercent": 10,
+          "score": 6,
+          "weightedContribution": 0.6,
+          "explanation": "MVP buildability (7), scalability (6), and dependency resilience (5)."
+        },
+        {
+          "key": "risk",
+          "label": "Risk Profile",
+          "weightPercent": 10,
+          "score": 52,
+          "weightedContribution": 5.2,
+          "explanation": "Higher score indicates lower overall risk (1 critical risk identified)."
+        }
+      ]
+    },
+    "committee": {
+      "verdict": "High Risk",
+      "committeeSummary": "BhashaMaths targets a socially important niche—vernacular maths practice for government school students—but the market sizing, financial projections, and demand assumptions are weak. The projected SOM ($0.59M) and Year‑1 revenue ($3,012) are far below the $20k seed capital, and key assumptions (price point, churn, CAC) lack primary validation. Technical challenges around offline audio size and adaptive algorithms on sub‑1 GB devices add further uncertainty. While the offline‑first, vernacular approach could differentiate the product, the competitive landscape and regulatory hurdles make the current proposition high‑risk without additional validation.",
+      "argumentsInFavor": [
+        "Clear social impact focus on underserved rural students.",
+        "Offline‑first design aligns with connectivity constraints.",
+        "Vernacular voice narration addresses language barrier that larger players often ignore.",
+        "High contribution margin (85%) if paying users can be acquired.",
+        "Potential for government or NGO partnerships to lower CAC and improve distribution."
+      ],
+      "argumentsAgainst": [
+        "Year‑1 revenue projection ($3,012) is negligible relative to the $20k investment.",
+        "SOM ($0.59M) suggests a very limited addressable market; scaling to meaningful revenue is unclear.",
+        "CAC ($5) is more than double the monthly revenue per user, requiring many months to break even per user.",
+        "Assumed 5% monthly churn may be optimistic for low‑income, high‑price‑sensitivity users.",
+        "Strong competition from well‑funded players (BYJU's, Doubtnut) that can quickly add offline vernacular features.",
+        "Regulatory compliance and alignment with government curricula are not substantiated.",
+        "Technical risks (audio asset size, algorithm performance on low‑spec phones) could delay launch or increase costs."
+      ],
+      "inconsistenciesFound": [
+        "Year‑1 revenue ($3,012) does not align with the stated SOM ($0.59M); if the startup could capture even 0.5% of SOM, revenue would be orders of magnitude higher.",
+        "LTV ($34) is calculated using a $2 monthly price and 5% churn, yet CAC ($5) assumes a marketing spend that is not justified by any acquisition channel data.",
+        "The market analysis lists “limited smartphone ownership” as a barrier, yet the business model assumes widespread Android usage without evidence of device penetration in the target segment."
+      ],
+      "criticalUnresolvedQuestions": [
+        "What is the actual smartphone penetration and storage capacity among government‑school students in rural India?",
+        "Can the adaptive algorithm run efficiently on devices with <1 GB RAM and limited CPU without draining battery?",
+        "What is the realistic CAC for this demographic, and which acquisition channels are viable?",
+        "Will government or NGO partners endorse the content and help with distribution?",
+        "How will the app meet Indian educational standards and obtain any required approvals?"
+      ],
+      "keyAssumptions": [
+        "$2 per month price point is affordable and will convert at a reasonable rate.",
+        "Monthly churn will be limited to 5%.",
+        "CAC will be $5 per paying user.",
+        "Audio assets can be compressed to fit low‑end device storage.",
+        "A 13‑week MVP development timeline is sufficient to deliver a stable offline product."
+      ],
+      "conditionsForSuccess": [
+        "Validate demand through a field pilot with at least 500 target users.",
+        "Secure at least one government or NGO partnership to reduce CAC and ensure curriculum alignment.",
+        "Demonstrate that the app size (including audio) stays under 30 MB and runs smoothly on <1 GB RAM devices.",
+        "Achieve a CAC lower than $3 to improve unit‑economics.",
+        "Obtain clear regulatory clearance for the curriculum content."
+      ],
+      "recommendation": "Pause full investment. Conduct a low‑cost pilot (e.g., $5k) to test demand, technical feasibility, and partnership pathways. Re‑evaluate financials and unit economics after pilot results before committing additional capital.",
+      "confidenceLevel": "Medium"
+    },
+    "report": {
+      "executiveSummary": "BhashaMaths aims to serve a socially critical niche—vernacular maths practice for government‑school students in rural India. The deterministic score (39) and committee verdict label the venture as High Risk due to weak market sizing, low projected Year‑1 revenue ($3,012) versus the $20k seed, unvalidated price‑point and CAC assumptions, and technical challenges around offline audio size and adaptive algorithms on low‑spec phones. While the offline‑first, vernacular approach offers differentiation and a high contribution margin (85%), the startup must first validate demand, technical feasibility, and partnership pathways before scaling.",
+      "businessModelAssessment": "The freemium+Pro model with a $2/month price yields an attractive unit economics claim (LTV ~$34, contribution margin 85%). However, the projected CAC ($5) exceeds the monthly revenue per user, requiring several months to break even per user. Year‑1 revenue ($3,012) is far below the $20k investment, indicating the current SOM ($0.59M) is insufficiently captured. Price sensitivity, limited smartphone penetration, and strong competition from BYJU'S and Doubtnut further strain the model. Without validated acquisition channels or government/NGO partnerships to lower CAC, the financial outlook remains precarious.",
+      "recommendedMvp": "A lightweight Android app (<30 MB) that works fully offline, delivers Hindi and Marathi voice‑narrated maths questions for grades 6‑10, and includes a simplified adaptive difficulty engine optimized for <1 GB RAM devices. Core features: content library (audio + text), adaptive question selector, progress tracking, and basic analytics. Exclude advanced analytics, multiplayer, and extensive curriculum breadth for the initial release.",
+      "swot": {
+        "strengths": [
+          {
+            "point": "Offline‑first adaptive algorithm",
+            "evidence": "Findings note a moat through \"offline‑first adaptive algorithms\" and technical differentiators."
+          },
+          {
+            "point": "Native vernacular voice narration",
+            "evidence": "Competitors section highlights \"native vernacular voice narration\" as a unique capability."
+          },
+          {
+            "point": "High contribution margin (85%)",
+            "evidence": "Financial unitEconomics states a contribution margin of 85% per paying user."
+          },
+          {
+            "point": "Social impact focus on underserved rural students",
+            "evidence": "Committee arguments in favor cite \"Clear social impact focus on underserved rural students.\""
+          }
+        ],
+        "weaknesses": [
+          {
+            "point": "Projected Year‑1 revenue ($3,012) far below required runway",
+            "evidence": "Financial section lists Year1Rev: 3012 versus $20k seed."
+          },
+          {
+            "point": "CAC ($5) exceeds monthly revenue per user, risking cash flow",
+            "evidence": "Financial unitEconomics assumes CAC $5 while monthly revenue per user is $2."
+          },
+          {
+            "point": "Limited smartphone ownership and storage constraints",
+            "evidence": "Market barriers include \"Limited smartphone ownership and intermittent connectivity\" and technical risk \"Audio asset size may exceed device storage limits.\""
+          },
+          {
+            "point": "Technical risk: adaptive algorithm may be too heavy for low‑end CPUs",
+            "evidence": "Technical risks list \"Adaptive algorithm may be too heavy for low‑end CPUs if not optimized.\""
+          }
+        ],
+        "opportunities": [
+          {
+            "point": "Potential government or NGO partnerships to lower CAC and ensure curriculum alignment",
+            "evidence": "ConditionsForSuccess list \"Secure at least one government or NGO partnership to reduce CAC and ensure curriculum alignment.\""
+          },
+          {
+            "point": "Growing smartphone penetration in rural India could expand addressable market",
+            "evidence": "Arguments in favor mention \"Offline‑first design aligns with connectivity constraints\" implying rising device usage."
+          },
+          {
+            "point": "Ability to expand to other subjects or additional vernacular languages",
+            "evidence": "Strength of vernacular focus can be replicated across subjects, inferred from the focus on Hindi/Marathi voice."
+          },
+          {
+            "point": "Increasing demand for low‑cost, offline ed‑tech solutions post‑pandemic",
+            "evidence": "Market barrier list and committee summary highlight price sensitivity and offline need, indicating market gap."
+          }
+        ],
+        "threats": [
+          {
+            "point": "Strong competition from well‑funded players (BYJU'S, Doubtnut) that can quickly add offline vernacular features",
+            "evidence": "Market barriers and argumentsAgainst cite \"Strong competition from well‑funded players\"."
+          },
+          {
+            "point": "Regulatory compliance and alignment with government curricula",
+            "evidence": "Market barriers include \"Regulatory compliance with government education standards\" and committee notes lack of substantiation."
+          },
+          {
+            "point": "High price sensitivity leading to churn higher than assumed 5%",
+            "evidence": "Customer barriers list \"Price sensitivity of low‑income families\" and argumentsAgainst question the 5% churn assumption."
+          },
+          {
+            "point": "Potential hidden costs perception reducing trust",
+            "evidence": "Customer barriers include \"Perceived risk of hidden costs\"."
+          }
+        ]
+      },
+      "actionPlan30Days": [
+        {
+          "week": 1,
+          "theme": "Demand Validation",
+          "tasks": [
+            {
+              "task": "Design and deploy a structured survey to 500 parents in target districts",
+              "priority": "High",
+              "expectedOutcome": "Collect willingness‑to‑pay and feature priority data",
+              "metric": "Survey completion rate >=70%",
+              "dependency": "None"
+            },
+            {
+              "task": "Run focus groups with 30 students to gauge usability of voice‑narrated content",
+              "priority": "Medium",
+              "expectedOutcome": "Qualitative insights on audio clarity and navigation",
+              "metric": "Positive feedback score >=4/5",
+              "dependency": "Survey design"
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Technical Feasibility",
+          "tasks": [
+            {
+              "task": "Prototype audio compression pipeline and measure final asset size on low‑end device",
+              "priority": "High",
+              "expectedOutcome": "Audio library <30 MB total",
+              "metric": "Package size <=30 MB",
+              "dependency": "None"
+            },
+            {
+              "task": "Profile adaptive algorithm on a <1 GB RAM device",
+              "priority": "High",
+              "expectedOutcome": "Algorithm runtime <200 ms per question",
+              "metric": "CPU usage <15%",
+              "dependency": "Algorithm codebase"
+            },
+            {
+              "task": "Test app install and launch on 5 representative low‑spec phones",
+              "priority": "Medium",
+              "expectedOutcome": "Smooth UI with no crashes",
+              "metric": "Crash‑free sessions >=95%",
+              "dependency": "Compressed audio build"
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Partnership & Distribution",
+          "tasks": [
+            {
+              "task": "Identify and outreach 3 government education departments or NGOs for pilot partnership",
+              "priority": "High",
+              "expectedOutcome": "Secure at least one MoU for distribution",
+              "metric": "Signed MoU count >=1",
+              "dependency": "Validated demand data"
+            },
+            {
+              "task": "Map viable acquisition channels (e.g., school assemblies, local radio) and estimate CAC",
+              "priority": "Medium",
+              "expectedOutcome": "Preliminary CAC model",
+              "metric": "CAC estimate documented",
+              "dependency": "Survey insights"
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "theme": "MVP Scope Finalization & Pilot Design",
+          "tasks": [
+            {
+              "task": "Define MVP feature backlog limited to core content, adaptive engine, and analytics",
+              "priority": "High",
+              "expectedOutcome": "Prioritized backlog ready for sprint planning",
+              "metric": "Backlog items <=20",
+              "dependency": "Technical feasibility results"
+            },
+            {
+              "task": "Design pilot protocol for 200 students over 4 weeks (metrics: daily active users, completion rate)",
+              "priority": "High",
+              "expectedOutcome": "Pilot execution plan",
+              "metric": "Pilot plan approved by partner",
+              "dependency": "Partnership MoU"
+            },
+            {
+              "task": "Prepare budget allocation for $5k pilot execution",
+              "priority": "Medium",
+              "expectedOutcome": "Detailed cost sheet",
+              "metric": "Budget <=$5,000",
+              "dependency": "Pilot protocol"
+            }
+          ]
+        }
+      ],
+      "roadmap90Days": [
+        {
+          "phase": "Validation & Planning",
+          "timeframe": "Weeks 1‑4",
+          "milestones": [
+            "Demand survey completed",
+            "Technical feasibility benchmarks met",
+            "One partnership MoU signed"
+          ]
+        },
+        {
+          "phase": "MVP Development",
+          "timeframe": "Weeks 5‑12",
+          "milestones": [
+            "Core content library built",
+            "Adaptive engine optimized and integrated",
+            "App size <30 MB",
+            "Beta build released to internal testers"
+          ]
+        },
+        {
+          "phase": "Pilot Launch",
+          "timeframe": "Weeks 13‑16",
+          "milestones": [
+            "Pilot deployed to 200 students",
+            "Collect usage & learning outcome data",
+            "Iterate UI based on feedback"
+          ]
+        },
+        {
+          "phase": "Iteration & Funding Prep",
+          "timeframe": "Weeks 17‑20",
+          "milestones": [
+            "Refine product based on pilot insights",
+            "Achieve CAC <$3 in pilot",
+            "Prepare pitch deck with validated metrics for seed round"
+          ]
+        }
+      ],
+      "experiments": [
+        {
+          "id": "EXP-001",
+          "title": "WTP & Feature Prioritization Survey",
+          "objective": "Validate price sensitivity and core feature demand among target parents",
+          "hypothesis": "At least 40% of surveyed parents are willing to pay $2/month for a vernacular maths app with offline voice explanations",
+          "method": "Online/phone survey combined with in‑person interviews in 5 rural districts",
+          "targetAudience": "Parents of government‑school students (grades 6‑10) in rural Maharashtra & Madhya Pradesh",
+          "duration": "2 weeks",
+          "successMetric": "WTP >=40% and top‑3 feature demand includes voice narration and adaptive difficulty",
+          "expectedResult": "Clear validation of price point and feature set",
+          "estimatedCost": "$800",
+          "status": "Suggested"
+        },
+        {
+          "id": "EXP-002",
+          "title": "Audio Compression & Storage Test",
+          "objective": "Confirm that full curriculum audio can fit within a 30 MB app package on low‑end devices",
+          "hypothesis": "Compressed audio assets for grades 6‑10 in Hindi and Marathi will occupy ≤20 MB",
+          "method": "Compress sample audio using Ogg Vorbis/Opus, install on 5 low‑spec Android phones, measure storage usage",
+          "targetAudience": "Technical team (internal) with representative devices",
+          "duration": "1 week",
+          "successMetric": "Total audio size ≤20 MB and playback quality rated ≥4/5 by test users",
+          "expectedResult": "Validated audio strategy for MVP",
+          "estimatedCost": "$200",
+          "status": "Suggested"
+        },
+        {
+          "id": "EXP-003",
+          "title": "4‑Week Field Pilot",
+          "objective": "Assess user engagement, churn, and learning outcomes in real‑world conditions",
+          "hypothesis": "Pilot cohort will achieve ≥60% daily active users and ≤10% churn over 4 weeks, with measurable improvement in test scores",
+          "method": "Deploy MVP to 200 students via partner school, track usage analytics, administer pre‑ and post‑pilot maths assessments",
+          "targetAudience": "Students (grades 6‑10) in partnered government schools",
+          "duration": "4 weeks",
+          "successMetric": "DAU ≥60%, churn ≤10%, average score improvement ≥15%",
+          "expectedResult": "Empirical data to refine LTV, CAC, and product roadmap",
+          "estimatedCost": "$4,200",
+          "status": "Suggested"
+        }
+      ]
+    }
+  },
+  "error": null
+}

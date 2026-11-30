@@ -38,19 +38,19 @@ export default function SettingsPage() {
   const [testing, setTesting] = useState(false);
   const [testResult, setTestResult] = useState<ConnectionTestResult | null>(null);
 
-  const loadStatus = async () => {
-    try {
-      const res = await fetch("/api/status");
-      if (res.ok) {
-        setStatus(await res.json());
-      }
-    } catch {
-      // ignore
-    }
-  };
-
   useEffect(() => {
-    loadStatus();
+    let cancelled = false;
+    fetch("/api/status")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && data) setStatus(data);
+      })
+      .catch(() => {
+        // Status is informational only; ignore network errors.
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const runConnectionTest = async () => {

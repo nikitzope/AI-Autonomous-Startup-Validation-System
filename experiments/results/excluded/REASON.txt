@@ -1,0 +1,14 @@
+Excluded on 2026-11-30: Gemini free-tier quota was exhausted (HTTP 429 "You exceeded your current quota")
+after setup/smoke-test calls. 7 of 8 LLM agents failed with 429 in this run, so it measures API quota, not the system.
+
+Excluded on 2026-11-30: first Groq test run, made before rate-limit waits got their own retry budget.
+Financial agent failed on HTTP 429 (tokens-per-minute limit). Re-run under the final retry policy so all counted runs share identical conditions.
+
+Excluded on 2026-11-30 (folder scale-defect/): 2 completed Groq runs in which gpt-oss-120b returned 0-10 sub-ratings
+for the Competitor, Customer, Financial and Technical agents, whose prompts did not state the 0-100 range.
+The 0-100 schema accepted them, collapsing those dimension scores. Fixed by adding an explicit 0-100 scale rule to all
+agent prompts; all counted runs use the fixed prompts. Kept as evidence of the defect for the paper.
+
+Excluded on 2026-11-30 (folder json-400-defect/): run made before Groq HTTP 400 json_validate_failed responses were
+retried. The Report agent failed on its first malformed generation with no retry. Fixed so these are retried like invalid
+JSON with corrective feedback; all counted runs use the fix.

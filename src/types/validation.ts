@@ -156,9 +156,10 @@ export interface ScenarioProjection {
   monthlyExpensesM1: number;
   grossMarginPercent: number;
   netProfitM12: number;
-  breakEvenMonth: number | null; // null if > 24 months
+  breakEvenMonth: number | null; // first month with monthly profit ≥ 0; null if not within 24 months
   breakEvenCustomers: number;
-  cashRunwayMonths: number | null; // null if profitable from M1 or > 36
+  cashRunwayMonths: number | null; // month the cash runs out; null if cash lasts the full 24 months
+  paybackMonth?: number | null; // month cumulative profit recovers the initial investment; null if not within 24 months (absent in older saved sessions)
   projections: MonthlyProjectionPoint[];
 }
 

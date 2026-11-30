@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Calculator, RotateCcw, Save } from "lucide-react";
 import {
@@ -58,13 +58,14 @@ export default function FinancialSimulatorPage() {
   const [assumptions, setAssumptions] = useState<FinancialAssumptions>(sessionInitial);
   const [selectedScenario, setSelectedScenario] = useState<"conservative" | "base" | "optimistic">("base");
 
-  useEffect(() => {
-    setAssumptions(
-      activeSession?.savedSimulation ??
-        activeSession?.financial?.baseAssumptions ??
-        DEFAULT_ASSUMPTIONS
-    );
-  }, [activeSession?.id, activeSession?.savedSimulation, activeSession?.financial?.baseAssumptions]);
+  // Reset the sliders when a different (or updated) session becomes active.
+  // Adjusting state during render avoids an extra render pass from useEffect.
+  const sessionKey = activeSession ? `${activeSession.id}:${activeSession.updatedAt}` : "none";
+  const [loadedSessionKey, setLoadedSessionKey] = useState(sessionKey);
+  if (loadedSessionKey !== sessionKey) {
+    setLoadedSessionKey(sessionKey);
+    setAssumptions(sessionInitial);
+  }
 
   const scenarios = useMemo(() => generateAllScenarios(assumptions), [assumptions]);
   const activeProj = scenarios[selectedScenario];
@@ -235,22 +236,30 @@ export default function FinancialSimulatorPage() {
             </Card>
             <Card>
               <CardContent className="p-4">
-                <div className="text-[11px] text-[#96938A]">Break-Even Month</div>
+                <div className="text-[11px] text-[#96938A]">Monthly Break-Even</div>
                 <div className="mt-1 text-lg font-bold text-[#D99A45]">
                   {activeProj.breakEvenMonth ? `Month ${activeProj.breakEvenMonth}` : ">24 Months"}
                 </div>
                 <div className="text-[10px] text-[#6D6B64]">
                   {formatNumber(activeProj.breakEvenCustomers)} active customers needed
                 </div>
+                <div className="text-[10px] text-[#6D6B64]">
+                  Investment paid back:{" "}
+                  {activeProj.paybackMonth ? `Month ${activeProj.paybackMonth}` : ">24 months"}
+                </div>
               </CardContent>
             </Card>
             <Card>
               <CardContent className="p-4">
                 <div className="text-[11px] text-[#96938A]">Cash Runway</div>
-                <div className="mt-1 text-lg font-bold text-[#8EAD83]">
+                <div
+                  className={`mt-1 text-lg font-bold ${
+                    activeProj.cashRunwayMonths ? "text-[#D66F63]" : "text-[#8EAD83]"
+                  }`}
+                >
                   {activeProj.cashRunwayMonths
-                    ? `${activeProj.cashRunwayMonths} Months`
-                    : "Cash-Flow Positive"}
+                    ? `Runs out in Month ${activeProj.cashRunwayMonths}`
+                    : "Lasts 24+ Months"}
                 </div>
               </CardContent>
             </Card>

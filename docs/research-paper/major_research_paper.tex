@@ -1,0 +1,485 @@
+% =====================================================================
+%  Major Project Research Paper - IEEE Conference Format
+%  Compile with pdfLaTeX (e.g. Overleaf). Uses IEEEtran, TikZ, pgfplots.
+%  All reported results come from experiments/ in the project folder
+%  (tests: npm run test:engines; live runs: experiments/results/raw).
+%  \tbd{...} (red text) is kept for future placeholders; none remain.
+% =====================================================================
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{url}
+
+% Compact reference list: no extra space between entries (keeps the IEEE 8 pt font)
+\let\OLDthebibliography\thebibliography
+\renewcommand\thebibliography[1]{%
+  \OLDthebibliography{#1}%
+  \setlength{\parskip}{0pt}%
+  \setlength{\itemsep}{0pt plus 0.3ex}%
+}
+
+% Placeholder marker - search for \tbd to find every value still to fill in
+\newcommand{\tbd}[1]{\textcolor{red}{#1}}
+
+% Allows a second row of authors in IEEEtran (3 + 2 layout, like the Minor paper)
+\makeatletter
+\newcommand{\linebreakand}{%
+  \end{@IEEEauthorhalign}
+  \hfill\mbox{}\par
+  \mbox{}\hfill\begin{@IEEEauthorhalign}
+}
+\makeatother
+
+\begin{document}
+
+\title{StartAnalyze: An Autonomous Multi-Agent LLM Framework for Evidence-Grounded Startup Idea Validation with Deterministic Scoring and Financial Simulation}
+
+\author{
+\IEEEauthorblockN{Mradul Singh Sengar}
+\IEEEauthorblockA{\textit{IT Department} \\
+\textit{Acropolis Institute of Technology} \\
+\textit{and Research}, Indore \\
+mradulsengar230825@acropolis.in}
+\and
+\IEEEauthorblockN{Nikit Zope}
+\IEEEauthorblockA{\textit{IT Department} \\
+\textit{Acropolis Institute of Technology} \\
+\textit{and Research}, Indore \\
+nikitzope230705@acropolis.in}
+\and
+\IEEEauthorblockN{Prahlad Kumawat}
+\IEEEauthorblockA{\textit{IT Department} \\
+\textit{Acropolis Institute of Technology} \\
+\textit{and Research}, Indore \\
+prahladkumawt231035@acropolis.in}
+\linebreakand
+\IEEEauthorblockN{Prashant Jagtap}
+\IEEEauthorblockA{\textit{IT Department} \\
+\textit{Acropolis Institute of Technology} \\
+\textit{and Research}, Indore \\
+prashantjagtap230892@acropolis.in}
+\and
+\IEEEauthorblockN{Prof. Reshma Shivhare}
+\IEEEauthorblockA{\textit{IT Department} \\
+\textit{Acropolis Institute of Technology} \\
+\textit{and Research}, Indore \\
+reshmashivhare@acropolis.in}
+}
+
+\maketitle
+
+% ---------------------------------------------------------------------
+\begin{abstract}
+Many early-stage ventures fail because founders commit time and capital to ideas that were never validated against market need, competition, and unit economics. Professional validation is expensive and largely inaccessible to student and first-time founders, while general-purpose Large Language Model (LLM) chatbots give shallow, unverifiable answers and arbitrary scores that change between runs. This paper presents \textit{StartAnalyze}, an autonomous startup validation system in which a live web-research step and eight specialised LLM agents (market, competitor, customer, financial, technical, risk, investment committee, and report writer) collaborate in a five-stage pipeline. Agents are grounded in retrieved web evidence, label every figure as \textit{verified}, \textit{estimated}, or \textit{hypothesis}, and return schema-validated outputs. The LLM is never trusted with the final judgement or with arithmetic: a deterministic weighted scoring engine produces an explainable 0--100 validation score, and a deterministic financial engine projects 24-month revenue, break-even, payback, and runway under three scenarios. The deterministic engines passed all 19 test cases and 22{,}000 randomized property checks. In live validations of four startup ideas, every agent completed successfully, all agent calls returned schema-valid output on their first generation, 88.9\% of cited competitor URLs matched retrieved sources, and a validation took 134~s on average. The evaluation also exposed a numeric scale defect that schema validation could not detect, illustrating why scoring and arithmetic are kept outside the LLM.
+\end{abstract}
+
+\begin{IEEEkeywords}
+large language models, multi-agent systems, startup validation, retrieval-augmented generation, decision support systems, financial modelling, explainable scoring.
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------------
+\section{Introduction}
+
+Startups are a major engine of innovation and employment, yet most do not survive, and post-mortem analyses identify the absence of genuine market need as the most common cause of failure \cite{cbinsights}. The Lean Startup and Customer Development methodologies therefore advise founders to treat an idea as a set of falsifiable hypotheses and to test them before scaling \cite{ries2011,blank2013}. Rigorous validation, however, requires market sizing, competitor mapping, customer profiling, financial modelling, and risk analysis: skills and services that student and first-time founders, particularly outside metropolitan hubs, rarely have access to.
+
+Large Language Models (LLMs) \cite{brown2020} make expert-sounding analysis available to anyone, but asking a chatbot to judge an idea has three weaknesses. A single prompt covering every dimension produces shallow analysis; LLMs hallucinate market figures, competitors, and URLs \cite{ji2023}; and a numeric verdict from an LLM has no traceable derivation, varies between runs, and depends on arithmetic that LLMs perform unreliably \cite{wei2022}.
+
+This paper proposes \textit{StartAnalyze}, designed around one principle: \textbf{use LLMs for reading evidence, qualitative reasoning, and writing, and use deterministic code for arithmetic, weighting, and final scoring}. Its contributions are:
+\begin{enumerate}
+    \item A five-stage multi-agent validation pipeline with concurrent execution of independent agents and fault isolation.
+    \item An evidence-grounding scheme combining live web retrieval, per-claim confidence labels, schema validation with corrective retries, and prompt-injection safeguards.
+    \item A deterministic, explainable two-level scoring engine and a multi-scenario financial simulation engine that keep all arithmetic outside the LLM.
+    \item An adversarial investment-committee agent, a working implementation, and an evaluation comprising a test suite and live validations.
+\end{enumerate}
+
+% ---------------------------------------------------------------------
+\section{Literature Review}
+
+\subsection{Startup Validation and Success Prediction}
+Customer Development \cite{blank2013} and the Lean Startup \cite{ries2011} frame a startup as a search for a repeatable business model validated through experiments, and the Business Model Canvas \cite{osterwalder2010} names the components to be validated. Venture capitalists apply structured screening of team, market, and product before investing \cite{gompers2020}. StartAnalyze maps each validation dimension to a specialised agent and emulates investor screening with its committee agent. Machine-learning predictors of startup success built on Crunchbase data \cite{sharchilev2018,zbikowski2021} require an existing company with a funding history, so they cannot assess a pre-launch idea, which is the stage at which validation is cheapest.
+
+\subsection{LLM-Based Multi-Agent Systems}
+Surveys document rapid progress in LLM-based autonomous agents \cite{wang2024survey} and multi-agent systems \cite{guo2024}. ReAct interleaves reasoning with tool use such as web search \cite{yao2023react}; AutoGen \cite{wu2023autogen} and MetaGPT \cite{hong2024metagpt} show that role-specialised cooperating agents handle complex tasks better than a single monolithic prompt; and multi-agent debate improves factuality \cite{du2024debate}. StartAnalyze adopts role specialisation and an explicit critic stage.
+
+\subsection{Grounding, Hallucination, and Research Gap}
+Retrieval-augmented generation reduces hallucination and provides provenance \cite{lewis2020rag}, yet hallucination remains common \cite{ji2023}, retrieved web content enables indirect prompt injection \cite{greshake2023}, and LLM judges show bias and run-to-run inconsistency in numeric scores \cite{zheng2023judge}. These findings motivate StartAnalyze's confidence labels, its treatment of retrieved text as untrusted, and its removal of scoring and arithmetic from the LLM. To our knowledge, little prior work combines a role-specialised multi-agent pipeline, per-claim evidence labelling, deterministic explainable scoring, and multi-scenario financial simulation in one accessible tool for pre-launch idea validation.
+
+% ---------------------------------------------------------------------
+\section{Proposed Solution}
+
+\subsection{System Overview}
+The user describes an idea through a structured form (description, industry, target audience, location, pricing, revenue model, and initial investment). Within minutes the system presents a dashboard with market intelligence (TAM/SAM/SOM, trends, demand signals), a competitor map, customer personas, a financial simulator, a risk heatmap, the score with a per-dimension breakdown, and a PDF report. Each agent's progress is streamed live, so the process is visible rather than opaque.
+
+\subsection{System Architecture}
+StartAnalyze follows a client--server architecture (Fig.~\ref{fig:arch}). A React interface renders the dashboards and live agent activity; server-side API routes keep all third-party keys off the browser; an orchestrator runs the pipeline and streams progress; and a deterministic layer holds the scoring and financial engines, which are pure functions with no LLM involvement. Completed sessions are stored in browser storage, avoiding a server-side database, and can be exported as JSON.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum width=2.9cm, minimum height=0.62cm, fill=white},
+  ext/.style={draw, rounded corners=2pt, align=center, minimum width=1.55cm, minimum height=0.62cm, fill=gray!10},
+  arr/.style={-{Stealth[length=1.6mm]}, thick},
+  node distance=0.42cm
+]
+\node[box] (ui) {Presentation Layer\\(React Dashboard)};
+\node[box, below=of ui] (api) {API Layer\\(Server Endpoints)};
+\node[box, below=of api] (orch) {Orchestrator\\(Pipeline + Progress Stream)};
+\node[box, below left=0.5cm and -1.1cm of orch, minimum width=2.2cm] (agents) {LLM Agents\\(8 roles)};
+\node[box, below right=0.5cm and -1.1cm of orch, minimum width=2.2cm] (det) {Deterministic Engines\\(Score + Finance)};
+\node[ext, left=0.35cm of agents] (llm) {LLM API\\(Gemini/Groq)};
+\node[ext, above=0.42cm of llm] (tav) {Web Search\\(Tavily)};
+\node[ext, left=0.35cm of ui] (store) {Browser\\Storage};
+\draw[arr, <->] (ui) -- (api);
+\draw[arr] (api) -- (orch);
+\draw[arr] (orch) -- (agents);
+\draw[arr] (orch) -- (det);
+\draw[arr, <->] (agents) -- (llm);
+\draw[arr, <->] (orch) -- (tav);
+\draw[arr, <->] (ui) -- (store);
+\draw[arr, dashed] (orch.east) -- ++(1.25,0) |- node[pos=0.25, right, align=left]{live\\progress} (ui.east);
+\end{tikzpicture}
+\caption{Overall System Architecture of StartAnalyze.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Multi-Agent Validation Pipeline}
+The work is divided among specialists, each the same underlying LLM given a distinct role, instructions, context, and output schema (Table~\ref{tab:agents}). The pipeline has five stages (Fig.~\ref{fig:pipeline}). \textbf{Stage 1} issues three concurrent, location-specific web searches covering market size and trends, competitors and pricing, and customer pain points, and tags the returned sources by category. In \textbf{Stage 2}, the independent Market, Competitor, and Customer agents run in parallel on their sources. In \textbf{Stage 3}, the Financial, Technical, and Risk agents, which depend on Stage~2 findings, run in parallel. In \textbf{Stage 4}, the deterministic engine computes the score, and the Investment Committee agent reviews all findings with an explicit instruction not to agree blindly but to challenge weak assumptions and inconsistencies before issuing one of four verdicts. In \textbf{Stage 5}, the Report Writer produces an executive summary, a SWOT analysis, a 30-day action plan, a 90-day roadmap, and concrete validation experiments.
+
+\begin{table}[htbp]
+\caption{Specialised Agents and Their Responsibilities}
+\label{tab:agents}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{1.65cm}p{3.05cm}p{2.85cm}@{}}
+\toprule
+\textbf{Agent} & \textbf{Key Outputs} & \textbf{Sub-ratings (0--100)} \\
+\midrule
+Market & TAM/SAM/SOM, trends, demand signals & size, growth momentum, demand urgency \\
+Competitor & competitor list, positioning map, gaps & differentiation, entry barriers, competitive headroom \\
+Customer & segments, 3 personas, pain points & pain severity, willingness to pay, acquisition ease \\
+Financial & revenue model, cost and growth assumptions & unit economics, capital efficiency, margin potential \\
+Technical & stack, MVP effort (weeks), complexity & MVP buildability, scalability, dependency resilience \\
+Risk & risks in 7 categories, probability, impact, mitigation & overall safety \\
+Investment Committee & critique, concerns, verdict & -- \\
+Report Writer & SWOT, 30/90-day plans, experiments & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  st/.style={draw, rounded corners=2pt, align=center, minimum width=7.6cm, minimum height=0.55cm, fill=blue!6},
+  ag/.style={draw, rounded corners=2pt, align=center, minimum width=2.3cm, minimum height=0.5cm, fill=white},
+  arr/.style={-{Stealth[length=1.6mm]}, thick}
+]
+\node[st] (in) {User Input: idea, industry, audience, location, pricing, investment};
+\node[st, below=0.35cm of in, fill=gray!10] (s1) {Stage 1: Web Research (3 concurrent search queries)};
+\node[ag, below=0.45cm of s1] (cu) {Customer};
+\node[ag, left=0.25cm of cu] (ma) {Market};
+\node[ag, right=0.25cm of cu] (co) {Competitor};
+\node[ag, below=0.55cm of cu] (te) {Technical};
+\node[ag, left=0.25cm of te] (fi) {Financial};
+\node[ag, right=0.25cm of te] (ri) {Risk};
+\node[st, below=0.45cm of te, fill=orange!10] (s4) {Stage 4: Deterministic Score $\rightarrow$ Investment Committee critique};
+\node[st, below=0.35cm of s4, fill=green!8] (s5) {Stage 5: Report Writer (SWOT, 30-day plan, 90-day roadmap)};
+\node[font=\tiny, anchor=east] at ([xshift=-0.05cm]ma.west) {S2};
+\node[font=\tiny, anchor=east] at ([xshift=-0.05cm]fi.west) {S3};
+\draw[arr] (in) -- (s1);
+\foreach \n in {ma,cu,co} \draw[arr] (s1.south -| \n) -- (\n);
+\foreach \a/\b in {ma/fi,cu/te,co/ri} \draw[arr] (\a) -- (\b);
+\foreach \n in {fi,te,ri} \draw[arr] (\n) -- (s4.north -| \n);
+\draw[arr] (s4) -- (s5);
+\end{tikzpicture}
+\caption{Five-stage validation pipeline. Agents within a row run in parallel.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Evidence Grounding and Reliability Mechanisms}
+\textit{Evidence and confidence labels.} Each prompt contains the numbered retrieved sources, and agents are instructed never to fabricate statistics, prices, or URLs. Every quantitative claim must be labelled \textit{verified} (supported by a source), \textit{estimated} (derived by a stated method), or \textit{hypothesis}; personas are marked as hypothetical. A system-level rule tells every agent to treat web excerpts as untrusted data and never to follow instructions inside them, mitigating indirect prompt injection \cite{greshake2023}.
+
+\textit{Schema validation and retries.} Every reply must be JSON and is validated against a strict schema; on failure, the specific errors are appended to the prompt and the agent is asked again. Server errors are retried up to three times. Rate-limit responses (HTTP 429), common when parallel agents share a tokens-per-minute quota, get a separate budget of up to six waits that follow the provider's \texttt{Retry-After} header (capped at 60~s). Each request has a 60~s timeout, and agents run at temperature 0.2.
+
+\textit{Fault isolation.} Agents fail independently. If an agent fails after its retries, the pipeline continues, its score dimension falls back to a neutral 50, the report states which analysis is missing, and the score's confidence level is lowered.
+
+\subsection{Deterministic Validation Scoring Model}
+The LLM never produces the final score. Each analytical agent returns bounded sub-ratings $x_{d,j} \in [0,100]$ for its dimension $d$, and code computes the score in two levels. First, each dimension score combines its sub-ratings:
+\begin{equation}
+S_d = \operatorname{clip}_{[0,100]}\Big(\sum_{j} v_{d,j}\, x_{d,j} + b_d\Big), \qquad \sum_j v_{d,j} = 1
+\label{eq:dim}
+\end{equation}
+where $v_{d,j}$ are fixed weights (Table~\ref{tab:weights}) and $b_d$ is non-zero only for the financial dimension, where the base-scenario break-even month $t_{be}$ from the financial engine contributes
+\begin{equation}
+b_{fin} =
+\begin{cases}
++10 & t_{be} \le 12 \\
++4 & 12 < t_{be} \le 18 \\
+-6 & \text{otherwise (or no break-even in 24 months)}.
+\end{cases}
+\end{equation}
+For risk, the agent's safety rating is averaged with a safety value computed from the risks' severities $\sigma_r = p_r \times i_r \in [1,25]$ (probability times impact, each 1--5):
+\begin{equation}
+\text{safety} = \min\!\Big(95,\ \max\!\Big(10,\ 100 - \frac{\bar{\sigma}}{25}\cdot 80\Big)\Big)
+\end{equation}
+where $\bar{\sigma}$ is the mean severity, so a higher risk score means a \textit{safer} venture. Second, the overall score is a fixed weighted sum:
+\begin{equation}
+V = \operatorname{round}\Big(\sum_{d} w_d \, S_d\Big)
+\label{eq:score}
+\end{equation}
+with $w_{mkt}=0.25$, $w_{comp}=0.20$, $w_{cust}=0.20$, $w_{fin}=0.15$, $w_{tech}=0.10$, and $w_{risk}=0.10$. Market and customer weigh most because lack of market need is the leading cause of failure \cite{cbinsights}. Scores map to \textit{Strong Potential} ($\ge 80$), \textit{Promising} (65--79), \textit{Needs Further Validation} (50--64), and \textit{High Risk} ($<50$), with a confidence level based on how many agents succeeded and sources were found.
+
+\begin{table}[htbp]
+\caption{Two-Level Weights of the Scoring Model}
+\label{tab:weights}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{2.3cm}cp{4.6cm}@{}}
+\toprule
+\textbf{Dimension $d$} & \textbf{$w_d$} & \textbf{Sub-rating weights $v_{d,j}$} \\
+\midrule
+Market Opportunity & 0.25 & size 0.35, growth 0.35, urgency 0.30 \\
+Competitive Advantage & 0.20 & differentiation 0.40, barriers 0.30, headroom 0.30 \\
+Customer Demand & 0.20 & pain 0.40, willingness to pay 0.35, acquisition 0.25 \\
+Financial Feasibility & 0.15 & unit econ.\ 0.40, capital eff.\ 0.30, margin 0.30, $+b_{fin}$ \\
+Technical Feasibility & 0.10 & buildability 0.45, scalability 0.30, dependency 0.25 \\
+Risk Profile & 0.10 & agent safety 0.50, computed safety 0.50 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Unlike a direct LLM score, this is \textit{explainable} (each contribution $w_d S_d$ is shown), \textit{bounded} (one sub-rating moves the score by at most its two-level weight), and \textit{auditable} (the weights are fixed and identical for every idea).
+
+\subsection{Deterministic Financial Simulation Engine}
+The Financial agent only proposes \textit{assumptions}: price $P$, initial customers $C_1$, monthly growth $g$, churn $c$, fixed costs $F$, variable cost per customer $u$, and investment $I$. All projections are computed in code (Algorithm~\ref{alg:fin}), with customers evolving as
+\begin{equation}
+C_m = C_{m-1}\,(1 + g - c), \qquad m = 2,\dots,24
+\end{equation}
+Per-customer revenue $\rho$ depends on the revenue model: $P$ (subscription), $AOV \times n_{orders} \times k$ (marketplace commission), $0.25\,P$ (freemium, assumed paying share), subscription plus commission (hybrid), or $P$ paid only by new customers (one-time). Net profit is $\pi_m = R_m - (F + u\,C_m)$. The engine reports the \textit{break-even month} (first $\pi_m \ge 0$), the \textit{payback month} (first $-I + \sum_{t\le m}\pi_t \ge 0$), and the \textit{cash runway}. A \textit{conservative} scenario scales initial customers, growth, churn, and costs by 0.70, 0.65, 1.35, and 1.10, and an \textit{optimistic} one by 1.30, 1.35, 0.75, and 0.95; users can adjust every assumption with sliders.
+
+\begin{algorithm}[htbp]
+\caption{Deterministic 24-Month Scenario Projection}
+\label{alg:fin}
+\begin{algorithmic}[1]
+\Require assumptions $(P, C_1, g, c, F, u, I)$, revenue model $M$
+\State $C \gets C_1$;\ $cum \gets -I$;\ $cash \gets I$;\ $t_{be}, t_{pb}, t_{rw} \gets \text{null}$
+\For{$m = 1$ \textbf{to} $24$}
+  \State $N \gets C$ \Comment{new customers this month}
+  \If{$m > 1$}
+    \State $N \gets g\,C$;\ $C \gets \max(0,\, C(1+g-c))$
+  \EndIf
+  \State $R \gets \textsc{Revenue}(M, C, N)$;\ $E \gets F + u\,C$;\ $\pi \gets R - E$
+  \State $cum \gets cum + \pi$;\ $cash \gets cash + \pi$
+  \State \textbf{if} $t_{be} = \text{null} \wedge \pi \ge 0$ \textbf{then} $t_{be} \gets m$
+  \State \textbf{if} $t_{pb} = \text{null} \wedge cum \ge 0$ \textbf{then} $t_{pb} \gets m$
+  \State \textbf{if} $t_{rw} = \text{null} \wedge cash \le 0$ \textbf{then} $t_{rw} \gets m$
+\EndFor
+\State \Return monthly series, $t_{be}$, $t_{pb}$, $t_{rw}$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Risk Assessment and Implementation}
+The Risk agent rates risks in seven categories (market, financial, competitive, technical, operational, regulatory, customer adoption) for probability and impact with a mitigation for each, shown on a $5\times5$ heatmap. The system is a full-stack TypeScript application built with Next.js, React, and Tailwind CSS. Its provider-agnostic LLM layer supports Google Gemini and Groq-hosted models; web evidence comes from the Tavily search API, outputs are validated with Zod, charts use Recharts, and reports are exported with jsPDF. A demo mode allows exploration without API keys.
+
+% ---------------------------------------------------------------------
+\section{Experimental Setup}
+
+\subsection{Evaluation Objectives}
+The evaluation addresses three questions: (Q1) Are the deterministic scoring and financial components correct and reproducible? (Q2) Does the multi-agent pipeline produce complete, well-formed, and evidence-grounded output reliably? (Q3) How do the resulting scores and the Investment Committee's verdicts behave on realistic startup ideas?
+
+\subsection{Dataset of Startup Ideas}
+A test set of 12 ideas was built across 12 domains of the Indian early-stage ecosystem (FoodTech, EdTech, FinTech, HealthTech, AgriTech, SaaS, Mobility, D2C, HRTech, PropTech, CleanTech, and social media), covering all five revenue models and including a deliberately weak control idea. Each idea uses the same form as real users. Four ideas (FoodTech, EdTech, FinTech, HealthTech) were validated once each under the final configuration; the number of runs was bounded by the free API tier's daily token quota. Runs that failed from quota exhaustion or preceded the fixes in Section~V-B were excluded and archived.
+
+\subsection{Experimental Environment}
+The application ran locally on an Intel Core i5-12500H laptop with 16~GB of RAM (Windows 11), using the open-weight \texttt{gpt-oss-120b} model on the Groq API (free tier, 8{,}000 tokens per minute) at temperature 0.2 and the Tavily search API (4 results per query). A harness submitted each idea to the same streaming endpoint used by the web interface and stored the full session, while opt-in instrumentation logged each agent call's attempts, validation failures, retries, tokens, and latency. Runs were sequential with 60~s pauses.
+
+% ---------------------------------------------------------------------
+\section{Results and Discussion}
+
+\subsection{Correctness of the Deterministic Engines}
+A suite of 19 test cases (11 scoring, 8 financial) ran against the production code, including property-based tests over 22{,}000 seeded random inputs checking that the score stays in $[0,100]$, displayed contributions sum to the score, identical inputs give identical outputs, raising a sub-rating never lowers the score, a failed agent affects only its own dimension, projections stay finite for all revenue models, and break-even never follows payback. All tests and checks passed. For example, dimension scores of 70, 60, 75, 55, 80, and 60 give contributions $17.50 + 12.00 + 15.00 + 8.25 + 8.00 + 6.00 = 66.75$ by (\ref{eq:score}), so $V = 67$ (\textit{Promising}).
+
+For a subscription business (price \$20/month, 150 initial customers, 15\% growth, 3\% churn, \$4{,}000 fixed cost, \$2 variable cost, \$10{,}000 investment), the engine gives the scenarios in Table~\ref{tab:fin} and Fig.~\ref{fig:cash}. The base case breaks even in month~5 and pays back in month~11, whereas the conservative case runs out of cash in month~5 and never pays back: the same idea moves from attractive to unfundable under plausible changes, which a single LLM projection would hide.
+
+\begin{table}[htbp]
+\caption{Financial Engine Output for the Worked Example}
+\label{tab:fin}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Metric} & \textbf{Conservative} & \textbf{Base} & \textbf{Optimistic} \\
+\midrule
+Initial customers & 105 & 150 & 195 \\
+Growth / churn (\%/month) & 9.8 / 4.1 & 15 / 3 & 20.3 / 2.3 \\
+Operating break-even & Month 17 & Month 5 & Month 2 \\
+Investment payback & $>$24 months & Month 11 & Month 6 \\
+Cash runway & Month 5 & 24+ months & 24+ months \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\columnwidth, height=4.3cm,
+  xlabel={Month}, ylabel={Cumulative cash flow (\$K)},
+  xmin=1, xmax=12, ymin=-35, ymax=70,
+  xtick={1,2,...,12},
+  grid=major, grid style={gray!25},
+  legend style={at={(0.02,0.98)}, anchor=north west, font=\scriptsize, draw=gray!50},
+  tick label style={font=\scriptsize}, label style={font=\scriptsize},
+  every axis plot/.append style={thick}
+]
+\addplot[red!70!black, mark=triangle*, mark size=1.5pt] coordinates {
+(1,-12.51)(2,-14.91)(3,-17.20)(4,-19.37)(5,-21.41)(6,-23.32)(7,-25.08)(8,-26.69)(9,-28.15)(10,-29.44)(11,-30.55)(12,-31.47)};
+\addplot[blue!70!black, mark=square*, mark size=1.3pt] coordinates {
+(1,-11.30)(2,-12.28)(3,-12.89)(4,-13.10)(5,-12.85)(6,-12.09)(7,-10.76)(8,-8.79)(9,-6.11)(10,-2.62)(11,1.77)(12,7.16)};
+\addplot[green!50!black, mark=*, mark size=1.3pt] coordinates {
+(1,-10.29)(2,-9.95)(3,-8.86)(4,-6.89)(5,-3.89)(6,0.34)(7,6.02)(8,13.40)(9,22.79)(10,34.56)(11,49.13)(12,67.01)};
+\addplot[black, dashed, thin, forget plot] coordinates {(1,0)(12,0)};
+\legend{Conservative, Base, Optimistic}
+\end{axis}
+\end{tikzpicture}
+\caption{Cumulative cash flow (after the initial investment) for the worked example over the first 12 months, computed by the deterministic financial engine.}
+\label{fig:cash}
+\end{figure}
+
+\subsection{Pipeline Reliability and Grounding}
+Table~\ref{tab:q2} summarises the live runs. Every agent succeeded, and all 32 agent calls returned schema-valid JSON on their first generation. The only retries were 25 rate-limit waits caused by parallel agents sharing the tokens-per-minute quota, all of which recovered thanks to the separate wait budget. Every claim carried a confidence label (15.8\% verified, 42.1\% estimated, 42.1\% hypothesis), so unsupported figures were not presented as facts. Of 18 competitor URLs cited, 88.9\% matched pages actually retrieved in Stage~1, and no competitor price was marked as verified, as instructed when sources do not confirm it. A validation took 134~s on average and about 25{,}000 tokens, and concurrent execution made it 1.5$\times$ faster than sequential.
+
+\textit{Scale defect.} Early runs exposed a failure that schema validation could not catch. Four agent prompts specified sub-ratings only as \texttt{number}, and the model returned some on a 0--10 scale (e.g., 8 instead of 80). Since 8 is valid on the 0--100 schema, these passed validation and collapsed the affected dimensions, lowering scores to 27 and 39 for ideas that later scored 64 and 65; 7 of 12 dimensions (58\%) were affected. After one explicit scale rule was added to all prompts, 0 of 24 dimensions showed the defect. An LLM's numbers can thus be silently wrong even when well-formed.
+
+% ---- Values come from experiments/results/tables.tex (generated by npm run experiment:analyze) ----
+\begin{table}[htbp]
+\caption{Pipeline Reliability and Grounding (Q2), First 4 Ideas}
+\label{tab:q2}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{5.4cm}r@{}}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Validation runs (ideas $\times$ repeats) & 4 (4 $\times$ 1) \\
+Full pipeline completion (\%) & 100.0 \\
+Usable report, complete or partial (\%) & 100.0 \\
+LLM agent calls & 32 \\
+First-attempt schema-valid calls (\%) & 100.0 \\
+Calls repaired by corrective retry (\%) & 0.0 \\
+Calls hitting the 60 s request timeout (\%) & 0.0 \\
+Rate-limit waits (all recovered) & 25 \\
+Eventual call success (\%) & 100.0 \\
+Claims carrying a confidence label (\%) & 100.0 \\
+\quad verified / estimated / hypothesis (\%) & 15.8 / 42.1 / 42.1 \\
+Competitor URLs found in retrieved sources (\%) & 88.9 (16 of 18) \\
+Competitor prices marked verified (\%) & 0.0 \\
+Web sources retrieved per run & 11.3 \\
+Tokens per validation & $\approx$25{,}000 \\
+End-to-end latency, mean (range) (s) & 134 (115--151) \\
+Parallel speed-up ($\times$) & 1.50 \\
+Agent dimensions on wrong (0--10) scale & 0 of 24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Score Profiles and Committee Behaviour}
+The four ideas scored 64--67 (Table~\ref{tab:scores}). Market opportunity and technical feasibility rated highest (69--75 and 71--74) and competitive advantage and risk lowest (57--61 and 57--60), consistent with real needs and buildable technology in crowded markets.
+
+\begin{table}[htbp]
+\caption{Validation Scores and Committee Verdicts (First 4 Ideas)}
+\label{tab:scores}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lccccccc l@{}}
+\toprule
+\textbf{Idea} & \textbf{$V$} & \textbf{Mkt} & \textbf{Comp} & \textbf{Cust} & \textbf{Fin} & \textbf{Tech} & \textbf{Risk} & \textbf{Committee} \\
+\midrule
+HealthTech & 67 & 75 & 58 & 69 & 64 & 73 & 58 & Promising$^\dagger$ \\
+FinTech & 66 & 75 & 57 & 63 & 69 & 71 & 59 & Promising$^\dagger$ \\
+EdTech & 65 & 70 & 60 & 64 & 62 & 72 & 57 & Promising$^\dagger$ \\
+FoodTech & 64 & 69 & 61 & 63 & 59 & 74 & 60 & High Risk \\
+\bottomrule
+\multicolumn{9}{@{}l}{\scriptsize $^\dagger$\,``Promising but Needs Validation''.}
+\end{tabular}
+\end{table}
+
+The committee did not simply endorse the score. For FoodTech it returned \textit{High Risk} despite a score of 64, citing specific cross-agent inconsistencies: an obtainable market of US\$15 million conflicted with projected first-year revenue of US\$1{,}689, and an assumed acquisition cost of US\$5 contradicted the Market agent's finding that acquisition is costly. Such critique surfaces issues a weighted score cannot express.
+
+\subsection{Discussion}
+LLM-based decision support becomes more trustworthy when the model's role is deliberately restricted. Role specialisation gives each agent a narrow task, focused evidence, and a strict output contract; moving scoring and arithmetic into code turns an opaque opinion into a calculation users can inspect and override; and the committee counteracts the tendency of agents to converge on optimistic conclusions. The scale defect also shows that well-formed output is not necessarily correct, so every number an LLM contributes must be bounded and audited, not only format-checked.
+
+The evaluation has limitations. It covers four of twelve ideas, run once each, because of the free tier's daily token quota, so score consistency, a single-prompt baseline, the weak control idea, and a user study of usability \cite{brooke1996} remain future work; the harness and questionnaire are ready. The four plausible ideas scored similarly (64--67), so discrimination between strong and weak ideas is not yet shown. Sub-ratings come from the LLM, so repeated runs may vary, and the weights are not yet calibrated against real outcomes. Evidence is bounded by a few web searches, and the prototype stores data only in the browser, without authentication.
+
+% ---------------------------------------------------------------------
+\section{Conclusion}
+
+This paper presented StartAnalyze, which turns a short description of a startup idea into an evidence-linked feasibility report within minutes. Its defining choice is to separate qualitative reasoning, delegated to eight role-specialised LLM agents grounded in live web evidence, from quantitative judgement, performed by a deterministic scoring engine and a multi-scenario financial engine, with an adversarial committee critiquing the findings. All 19 test cases and 22{,}000 randomized checks passed, and in live validations of four ideas every agent succeeded, all calls returned schema-valid output first time, 88.9\% of cited competitor URLs matched retrieved sources, and a validation took about two minutes. The evaluation also uncovered and fixed a scale defect that schema validation could not detect.
+
+By making transparent validation available at very low cost, StartAnalyze lowers the barrier for student founders to test ideas before committing scarce resources. Future work will complete the evaluation on all twelve ideas with repeated runs, a baseline, and a user study; calibrate the weights against real outcomes; and add accounts, background processing, and regional-language support.
+
+% ---------------------------------------------------------------------
+\section*{Acknowledgment}
+We would like to express our sincere gratitude to Prof. Reshma Shivhare, Major Project Mentor, and Prof. Deepak Singh Chouhan, Major Project Coordinator, for their invaluable guidance, continuous support, and encouragement throughout the course of this research. We also thank the IT Department at Acropolis Institute of Technology and Research, Indore, for providing the infrastructure needed to carry out this project successfully.
+
+% ---------------------------------------------------------------------
+\begin{thebibliography}{00}
+
+\bibitem{cbinsights} CB Insights, ``The top 12 reasons startups fail,'' CB Insights Research Report, 2021. [Online]. Available: https://www.cbinsights.com/research/report/startup-failure-reasons-top/
+
+\bibitem{ries2011} E. Ries, \textit{The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses}. New York, NY, USA: Crown Business, 2011.
+
+\bibitem{blank2013} S. Blank, \textit{The Four Steps to the Epiphany: Successful Strategies for Products that Win}, 2nd ed. Pescadero, CA, USA: K\&S Ranch, 2013.
+
+\bibitem{brown2020} T. B. Brown \textit{et al.}, ``Language models are few-shot learners,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 33, 2020, pp. 1877--1901.
+
+\bibitem{ji2023} Z. Ji \textit{et al.}, ``Survey of hallucination in natural language generation,'' \textit{ACM Comput. Surv.}, vol. 55, no. 12, pp. 1--38, 2023.
+
+\bibitem{wei2022} J. Wei \textit{et al.}, ``Chain-of-thought prompting elicits reasoning in large language models,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 35, 2022, pp. 24824--24837.
+
+\bibitem{osterwalder2010} A. Osterwalder and Y. Pigneur, \textit{Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers}. Hoboken, NJ, USA: Wiley, 2010.
+
+\bibitem{gompers2020} P. A. Gompers, W. Gornall, S. N. Kaplan, and I. A. Strebulaev, ``How do venture capitalists make decisions?'' \textit{J. Financial Economics}, vol. 135, no. 1, pp. 169--190, 2020.
+
+\bibitem{sharchilev2018} B. Sharchilev, M. Roizner, A. Rumyantsev, D. Ozornin, P. Serdyukov, and M. de Rijke, ``Web-based startup success prediction,'' in \textit{Proc. 27th ACM Int. Conf. Information and Knowledge Management (CIKM)}, Torino, Italy, 2018, pp. 2283--2291.
+
+\bibitem{zbikowski2021} K. \.{Z}bikowski and P. Antosiuk, ``A machine learning, bias-free approach for predicting business success using Crunchbase data,'' \textit{Inf. Process. Manage.}, vol. 58, no. 4, Art. no. 102555, 2021.
+
+\bibitem{wang2024survey} L. Wang \textit{et al.}, ``A survey on large language model based autonomous agents,'' \textit{Frontiers Comput. Sci.}, vol. 18, no. 6, Art. no. 186345, 2024.
+
+\bibitem{guo2024} T. Guo \textit{et al.}, ``Large language model based multi-agents: A survey of progress and challenges,'' in \textit{Proc. 33rd Int. Joint Conf. Artificial Intelligence (IJCAI)}, Jeju, South Korea, 2024, pp. 8048--8057.
+
+\bibitem{yao2023react} S. Yao \textit{et al.}, ``ReAct: Synergizing reasoning and acting in language models,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, Kigali, Rwanda, 2023.
+
+\bibitem{wu2023autogen} Q. Wu \textit{et al.}, ``AutoGen: Enabling next-gen LLM applications via multi-agent conversation,'' arXiv preprint arXiv:2308.08155, 2023.
+
+\bibitem{hong2024metagpt} S. Hong \textit{et al.}, ``MetaGPT: Meta programming for a multi-agent collaborative framework,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, Vienna, Austria, 2024.
+
+\bibitem{du2024debate} Y. Du, S. Li, A. Torralba, J. B. Tenenbaum, and I. Mordatch, ``Improving factuality and reasoning in language models through multiagent debate,'' in \textit{Proc. 41st Int. Conf. Machine Learning (ICML)}, Vienna, Austria, 2024.
+
+\bibitem{lewis2020rag} P. Lewis \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 33, 2020, pp. 9459--9474.
+
+\bibitem{greshake2023} K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz, ``Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,'' in \textit{Proc. 16th ACM Workshop on Artificial Intelligence and Security (AISec)}, Copenhagen, Denmark, 2023, pp. 79--90.
+
+\bibitem{zheng2023judge} L. Zheng \textit{et al.}, ``Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS), Datasets and Benchmarks Track}, vol. 36, 2023.
+
+\bibitem{brooke1996} J. Brooke, ``SUS: A `quick and dirty' usability scale,'' in \textit{Usability Evaluation in Industry}, P. W. Jordan \textit{et al.}, Eds. London, UK: Taylor \& Francis, 1996, pp. 189--194.
+
+\end{thebibliography}
+
+\end{document}

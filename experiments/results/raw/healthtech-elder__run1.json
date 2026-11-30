@@ -1,0 +1,2311 @@
+{
+  "ideaId": "healthtech-elder",
+  "domain": "HealthTech",
+  "run": 1,
+  "finishedAt": "2026-11-30T13:10:08.904Z",
+  "wallMs": 137975,
+  "stageTimes": {
+    "1": 35,
+    "2": 6859,
+    "3": 38385,
+    "4": 94188,
+    "5": 107627
+  },
+  "session": {
+    "id": "val_45e30c50",
+    "schemaVersion": 1,
+    "isDemo": false,
+    "createdAt": "2026-11-30T13:07:50.953Z",
+    "updatedAt": "2026-11-30T13:10:08.902Z",
+    "status": "completed",
+    "input": {
+      "startupName": "SaathiCare",
+      "startupIdea": "Remote elder-care monitoring service for parents living alone while children work in other cities",
+      "shortDescription": "A wearable fall-detection band plus weekly nurse visits and a family app showing medication adherence and vital signs, sold as a monthly plan.",
+      "industry": "HealthTech",
+      "targetAudience": "Working professionals whose elderly parents live in tier-2 cities",
+      "country": "India",
+      "city": "Pune",
+      "businessModel": "Subscription",
+      "estimatedInitialInvestment": 60000,
+      "preferredPricing": 25,
+      "currentStage": "Research"
+    },
+    "agentStates": [
+      {
+        "id": "research",
+        "name": "Tavily Web Researcher",
+        "role": "Live Web Evidence",
+        "stage": 1,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:07:50.953Z",
+            "level": "info",
+            "message": "Querying Tavily for market, competitor, and regulatory evidence..."
+          },
+          {
+            "timestamp": "2026-11-30T13:07:57.775Z",
+            "level": "success",
+            "message": "Retrieved 12 unique web sources across market, competitor, and customer queries."
+          }
+        ],
+        "startedAt": "2026-11-30T13:07:50.953Z",
+        "completedAt": "2026-11-30T13:07:57.775Z",
+        "durationMs": 6822
+      },
+      {
+        "id": "market",
+        "name": "Market Research Agent",
+        "role": "TAM/SAM/SOM & Trends",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:07:57.775Z",
+            "level": "info",
+            "message": "Analyzing TAM/SAM/SOM, trends, and demand signals..."
+          },
+          {
+            "timestamp": "2026-11-30T13:08:01.923Z",
+            "level": "success",
+            "message": "Estimated TAM $51.9B (Medium confidence)."
+          }
+        ],
+        "startedAt": "2026-11-30T13:07:57.775Z",
+        "completedAt": "2026-11-30T13:08:01.923Z",
+        "durationMs": 4148
+      },
+      {
+        "id": "competitor",
+        "name": "Competitor Analysis Agent",
+        "role": "Competitive Matrix",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:07:57.776Z",
+            "level": "info",
+            "message": "Mapping direct, indirect, and substitute competitors..."
+          },
+          {
+            "timestamp": "2026-11-30T13:08:06.778Z",
+            "level": "success",
+            "message": "Evaluated 4 competitors and positioning gaps."
+          }
+        ],
+        "startedAt": "2026-11-30T13:07:57.776Z",
+        "completedAt": "2026-11-30T13:08:06.778Z",
+        "durationMs": 9002
+      },
+      {
+        "id": "customer",
+        "name": "Customer Research Agent",
+        "role": "Personas & Pain Points",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:07:57.779Z",
+            "level": "info",
+            "message": "Building customer personas and willingness-to-pay hypotheses..."
+          },
+          {
+            "timestamp": "2026-11-30T13:08:29.301Z",
+            "level": "success",
+            "message": "Generated 3 personas and 10 interview questions."
+          }
+        ],
+        "startedAt": "2026-11-30T13:07:57.779Z",
+        "completedAt": "2026-11-30T13:08:29.301Z",
+        "durationMs": 31522
+      },
+      {
+        "id": "financial",
+        "name": "Financial Analysis Agent",
+        "role": "Unit Economics & Scenarios",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:08:29.301Z",
+            "level": "info",
+            "message": "Formulating unit economics assumptions & running deterministic projections..."
+          },
+          {
+            "timestamp": "2026-11-30T13:09:25.119Z",
+            "level": "success",
+            "message": "Base break-even: >24 months."
+          }
+        ],
+        "startedAt": "2026-11-30T13:08:29.301Z",
+        "completedAt": "2026-11-30T13:09:25.119Z",
+        "durationMs": 55818
+      },
+      {
+        "id": "technical",
+        "name": "Technical Feasibility Agent",
+        "role": "Stack & MVP Architecture",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:08:29.302Z",
+            "level": "info",
+            "message": "Evaluating MVP stack, architecture, and build effort..."
+          },
+          {
+            "timestamp": "2026-11-30T13:09:10.192Z",
+            "level": "success",
+            "message": "Complexity 6/10 — estimated 14 weeks to MVP."
+          }
+        ],
+        "startedAt": "2026-11-30T13:08:29.302Z",
+        "completedAt": "2026-11-30T13:09:10.192Z",
+        "durationMs": 40890
+      },
+      {
+        "id": "risk",
+        "name": "Risk Analysis Agent",
+        "role": "Risk Matrix & Mitigations",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:08:29.303Z",
+            "level": "info",
+            "message": "Scoring startup risks across 7 risk categories..."
+          },
+          {
+            "timestamp": "2026-11-30T13:08:41.899Z",
+            "level": "success",
+            "message": "Identified 7 risks (2 critical)."
+          }
+        ],
+        "startedAt": "2026-11-30T13:08:29.303Z",
+        "completedAt": "2026-11-30T13:08:41.899Z",
+        "durationMs": 12596
+      },
+      {
+        "id": "committee",
+        "name": "Investment Committee Agent",
+        "role": "Critical Deliberation",
+        "stage": 4,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:09:25.119Z",
+            "level": "info",
+            "message": "Challenging assumptions and evaluating evidence consistency..."
+          },
+          {
+            "timestamp": "2026-11-30T13:09:38.554Z",
+            "level": "success",
+            "message": "Committee Verdict: Promising but Needs Validation"
+          }
+        ],
+        "startedAt": "2026-11-30T13:09:25.119Z",
+        "completedAt": "2026-11-30T13:09:38.554Z",
+        "durationMs": 13435
+      },
+      {
+        "id": "report",
+        "name": "Final Report Generator",
+        "role": "SWOT, Plan & Experiments",
+        "stage": 5,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T13:09:38.554Z",
+            "level": "info",
+            "message": "Compiling SWOT, 30-day action plan, 90-day roadmap, and experiments..."
+          },
+          {
+            "timestamp": "2026-11-30T13:10:08.902Z",
+            "level": "success",
+            "message": "Final validation report compiled successfully."
+          }
+        ],
+        "startedAt": "2026-11-30T13:09:38.554Z",
+        "completedAt": "2026-11-30T13:10:08.902Z",
+        "durationMs": 30348
+      }
+    ],
+    "failedAgents": [],
+    "sources": [
+      {
+        "id": "src_6af7803d",
+        "title": "Telehealth and Remote Monitoring for Elderly Parents: What's Actually Available in India in 2026 - Properdose",
+        "url": "https://www.properdose.in/blogs/telehealth-and-remote-monitoring-for-elderly-parents-what-s-actually-available-in-india-in-2026",
+        "domain": "properdose.in",
+        "excerpt": "Remote monitoring and telehealth is the fastest-growing part of India's eldercare technology landscape, and for good reason. With India's 60-plus population headed toward 173 million this year and a large share of adult children living in a different city or country from their parents, \"just visit the doctor\" isn't always realistic. But the category is also genuinely confusing: government portals, hospital apps, insurance pilots, and consumer gadgets all get lumped under \"telehealth,\" and they [...] Quick answer: In 2026, Indian families have three real options for remote elder care: governmen",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_ae2d15dd",
+        "title": "Service-Led Eldercare India 2026: Market, Models & Opportunity | InsightRx",
+        "url": "https://insightrx.in/healthcare-reports/service-led-eldercare-india-2026",
+        "domain": "insightrx.in",
+        "excerpt": "Demand is most concentrated in metros and large Tier 1 cities with high proportions of nuclear, dual-income families: Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai, and Pune. Bengaluru and Pune have the highest penetration of organised eldercare services. Tier 2 cities with large retired government and PSU employee populations — Lucknow, Jaipur, Bhopal, Nagpur — represent the next wave of demand. ## Related Reports Sector Intelligence 28 pages · July 2026 [...] Based on InsightRx's analysis, the four models with demonstrated viability are: home healthcare programmes for chronic disease mana",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_5ec3c2e8",
+        "title": "India Geriatric Care Services Market Size & Opportunities, 2026-2033",
+        "url": "https://www.coherentmarketinsights.com/market-insight/india-geriatric-care-services-market-4990",
+        "domain": "coherentmarketinsights.com",
+        "excerpt": "Key trends shaping the Indian geriatric care market include the increasing adoption of technologically integrated solutions such as telemedicine and remote monitoring, expansion of home-based care services, and rising popularity of assisted living and specialized geriatric nursing homes. Furthermore, holistic wellness approaches focusing on mental health, physiotherapy, and nutrition tailored for elderly patients are gaining traction. Digital health platforms and AI-driven diagnostics are [...] - Opportunities abound in integrating technology-driven solutions like telemedicine and remote healt",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_268962a1",
+        "title": "Home Healthcare Services for Seniors in India: The Future of Elder Care (2025 Insights).",
+        "url": "https://www.linkedin.com/pulse/home-healthcare-services-seniors-india-future-elder-care-sharma-q03qf",
+        "domain": "linkedin.com",
+        "excerpt": "### The Emotional Side: Stories That Matter. Meet Mrs. Rao, 80, living alone in Pune. With her children in Dubai, she relies on a home healthcare nurse who visits daily for diabetes checks and companionship. Through a mobile app, her son can see real-time health updates and even schedule video calls with her nurse. Mrs. Rao feels safe and loved, while her family feels reassured, bridging the distance and loneliness. ### The Future: Integrated Elder Communities and Insurance. Expects to see: [...] Nuclear families and migration for jobs mean seniors often live alone. Children abroad or in other",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_34b0f96a",
+        "title": "Monitor Elderly Parents Remotely: The Complete 2026 Guide for Family Caregivers - envoyatHome",
+        "url": "https://www.envoyathome.com/monitor-elderly-parents-remotely-guide-2026",
+        "domain": "envoyathome.com",
+        "excerpt": "### It’s called behavior-based remote monitoring for elderly parents, and it’s designed exactly for the demographic that needs it most: older adults living alone, many of whom are at the beginning of a cognitive journey. envoyatHome overcomes the obstacles of self-reporting, whether due to memory issues or a reluctance to appear needy. [...] ### envoyatHome is a privacy-first, camera-free remote monitoring solution that helps families and professionals keep older adults safe at home. Using behavior as a VITAL sign just like heart rate or blood pressure, envoyatHome delivers real-time alerts an",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_b5e68ff0",
+        "title": "How Can NRIs Monitor Their Parents' Health Remotely?",
+        "url": "https://pranyaas.com/remote-parent-health-monitoring",
+        "domain": "pranyaas.com",
+        "excerpt": "| Activity patterns, visual check-ins, motion alerts | Rs. 2,000 to Rs. 8,000 per camera | Cognitive decline, safety monitoring | | Medication management apps | Tracks doses, sends reminders, flags missed medications | Free to Rs. 500 per month | Multi-drug regimens | | Automated daily welfare calls | Automated check-in; missed answer triggers care team alert | Included in most professional care plans | All parents living alone | [...] An automated call placed each morning at a set time. If your parent answers and responds, the system logs a successful check. If there is no answer, the Care Ma",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_8bdc92f2",
+        "title": "At Home Elder Care Services In India | Samarth Elder Care",
+        "url": "https://care.samarth.community",
+        "domain": "care.samarth.community",
+        "excerpt": "### Can I monitor my parents’ care from overseas? Yes, absolutely. Samarth is designed for families living abroad. Through our secure Samarth Care App, you can monitor your parents’ well-being in real time from anywhere in the world. Track daily updates, health metrics, upcoming appointments, and service history. You can also chat with Care Managers, approve services, and receive emergency alerts instantly, all from your phone or computer. [...] Stay informed from anywhere. Samarth’s secure elder care app gives you live updates on your parents’ wellbeing, health tracking, and service status, a",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_8c499353",
+        "title": "Best Senior Care & Elderly Care Apps in India — Compared (2026)",
+        "url": "https://famai.in/compare/elder-care-tools-india",
+        "domain": "famai.in",
+        "excerpt": "### KitesSenior What it is: Senior care service focused on companionship, mental wellness, and regular check-ins via phone and in-person visits. What it does: Regular companionship calls, social engagement programs, activity coordination, basic wellness monitoring. Best for: Parents who are physically healthy but socially isolated — particularly those who have lost a spouse and live alone. Limitation: Less focused on health monitoring and emergency response than Samarth or Emoha. [...] NRI Care # Elder care apps and tools for Indian families — NRI guide (2026) By FamAI Team · 10 min read · Las",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_5f1b8f74",
+        "title": "Medium",
+        "url": "https://manjeetnalawade.medium.com/the-silent-crisis-bridging-the-gap-in-indias-elderly-care-942bef948dbb",
+        "domain": "manjeetnalawade.medium.com",
+        "excerpt": "Let’s begin. His story isn’t unique in today’s India, where millions of working professionals face the heart-wrenching challenge of balancing career demands with elderly parent care. The numbers tell a staggering story. With 14 crore senior citizens in India, approximately 3 crore face this exact scenario — aging parents in tier 2 or 3 cities while their children work in metropolitan hubs. I did a quick google search, here are the numbers I found on elderly care in India. [...] Sitemap Open in app Sign in Sign in Healthcare Product Management Product Design Technology Social Impact # The Silen",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_3b880fde",
+        "title": "Growing Eldercare Tier 2 Tier 3 Cities India Next Frontier",
+        "url": "https://lifecircle.in/eldercare-tier-2-tier-3-cities-india-next-frontier",
+        "domain": "lifecircle.in",
+        "excerpt": "Thousands of non-resident Indians and urban migrants maintain emotional and financial responsibility for aging parents in their hometowns. Home care in Tier-2 cities offers these families: - Reliable, professional care for elderly parents - Regular updates and monitoring through technology - Reduced anxiety about parental well-being - Ability to maintain family connections across distances - Quality of life assurance for aging parents [...] With rapid urbanization and young people migrating to major metros for employment opportunities, many seniors in smaller cities find themselves living alon",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_65495b37",
+        "title": "Tier-2 Cities Driving Professional Relocation in 2026",
+        "url": "https://www.indiarelocations.com/indian-professionals-choosing-tier-2-cities-for-relocation-2026",
+        "domain": "indiarelocations.com",
+        "excerpt": "Indian professionals are increasingly choosing Tier-2 cities for relocation in 2026, seeking affordability, career opportunities, and an improved quality of life. ## Introduction [...] | City Focus Dominant Industry Ecosystem Primary Relocation Driver | | Pune (Outskirts) & Nashik | Information Technology, Advanced Automotive, Manufacturing | Proximity to Mumbai, excellent climate, institutional education hubs | | Indore | IT Services, SaaS, FinTech, Pharma Manufacturing | Cleanest city indexes, robust infrastructure, centralized domestic transit | [...] Beyond the balance sheets, the qualitat",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_42a75388",
+        "title": "Pune’s IT hub image draws AI talent from tier-2 cities | Pune News - The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/pune/punes-it-hub-image-draws-ai-talent-from-tier-2-cities/articleshow/133041440.cms",
+        "domain": "timesofindia.indiatimes.com",
+        "excerpt": "data specialists working at an engineering firm Pune: A growing pool of professionals from tier-2 cities with knowledge in the artificial intelligence domain is being attracted to Pune, especially due to its position as a technology and engineering hub.According to ‘India AI Workforce Report 2026’, released by Scaler, nearly one in five AI learners are now coming from tier-2 cities, while over half of AI-enabled roles were outside traditional engineering functions, signalling wider adoption of",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      }
+    ],
+    "market": {
+      "overview": "SaathiCare offers a subscription‑based remote elder‑care solution combining a wearable fall‑detection band, weekly nurse visits, and a family app for medication adherence and vital‑sign monitoring. Targeting working professionals in Pune who have elderly parents living alone in tier‑2 cities, the service addresses safety, health monitoring, and peace of mind.",
+      "targetMarket": "Working‑age adults (25‑45) residing in Pune, India, who have parents aged 60+ living alone in tier‑2 Indian cities and are willing to pay for a monthly remote‑monitoring and home‑nurse service.",
+      "tam": {
+        "label": "TAM",
+        "valueUsd": 51900000000,
+        "displayValue": "$51.9B",
+        "methodology": "Top‑down: 173 million Indians aged 60+ in 2026 (source [1]) × $300 annual subscription (12 × $25) = $51.9 B total addressable market for remote elder‑care monitoring in India.",
+        "confidence": "estimated"
+      },
+      "sam": {
+        "label": "SAM",
+        "valueUsd": 15570000000,
+        "displayValue": "$15.6B",
+        "methodology": "Bottom‑up: Approx. 30% of the 60+ population lives in tier‑2 cities (insight [2]), yielding ~51.9 million potential users. 51.9 M × $300 = $15.6 B addressable market for SaathiCare’s target segment.",
+        "confidence": "hypothesis"
+      },
+      "som": {
+        "label": "SOM",
+        "valueUsd": 150000000,
+        "displayValue": "$150M",
+        "methodology": "Geographic focus on Pune metropolitan area (≈7 M total population). Assuming 7% are 60+ (≈0.5 M) and that 30% of those have children in tier‑2 cities, potential users ≈150 k. 150 k × $300 = $150 M realistic capture within 3‑5 years.",
+        "confidence": "hypothesis"
+      },
+      "growthRatePercent": 20,
+      "growthFactors": [
+        "Rapidly aging population (173 M 60+ by 2026)",
+        "Increasing geographic separation of families due to urban migration",
+        "Growing acceptance of telehealth and wearable health tech",
+        "Government incentives for home‑based elder care"
+      ],
+      "marketTrends": [
+        "Integration of AI‑driven diagnostics with remote monitoring (source [3])",
+        "Shift from institutional care to home‑based services",
+        "Rise of subscription‑based health‑tech platforms",
+        "Expansion of nurse‑visit models coupled with digital dashboards"
+      ],
+      "marketOpportunity": "India’s geriatric care market is entering a high‑growth phase, with remote monitoring identified as the fastest‑growing segment (source [1]). Pune shows the highest penetration of organised elder‑care services (source [2]), indicating a ready customer base for a combined hardware‑software‑service offering like SaathiCare.",
+      "demandSignals": [
+        {
+          "signal": "India’s 60+ population projected at 173 M in 2026, driving massive demand for elder‑care solutions.",
+          "strength": "High",
+          "confidence": "verified"
+        },
+        {
+          "signal": "Pune and other metros have the highest penetration of organised elder‑care services, suggesting market readiness.",
+          "strength": "Medium",
+          "confidence": "estimated"
+        },
+        {
+          "signal": "Tech‑integrated solutions (telemedicine, wearables) are highlighted as key opportunities in market reports.",
+          "strength": "High",
+          "confidence": "estimated"
+        },
+        {
+          "signal": "Anecdotal case of an 80‑year‑old in Pune using a nurse‑visit + app model (source [4]) shows real‑world adoption.",
+          "strength": "Medium",
+          "confidence": "hypothesis"
+        }
+      ],
+      "marketBarriers": [
+        "Affordability concerns for low‑income seniors",
+        "Digital literacy and trust in wearable devices",
+        "Regulatory compliance for health data and remote medical services",
+        "Competition from established telehealth platforms and hospital‑run home‑care programs"
+      ],
+      "confidenceLevel": "Medium",
+      "confidenceNote": "TAM is based on verified population data; SAM and SOM rely on assumptions about city‑level demographics and adoption rates, so estimates carry moderate uncertainty.",
+      "dimensionScoreInput": {
+        "marketSizeScore": 70,
+        "growthMomentumScore": 80,
+        "demandUrgencyScore": 75
+      },
+      "sources": [
+        {
+          "id": "src_6af7803d",
+          "title": "Telehealth and Remote Monitoring for Elderly Parents: What's Actually Available in India in 2026 - Properdose",
+          "url": "https://www.properdose.in/blogs/telehealth-and-remote-monitoring-for-elderly-parents-what-s-actually-available-in-india-in-2026",
+          "domain": "properdose.in",
+          "excerpt": "Remote monitoring and telehealth is the fastest-growing part of India's eldercare technology landscape, and for good reason. With India's 60-plus population headed toward 173 million this year and a large share of adult children living in a different city or country from their parents, \"just visit the doctor\" isn't always realistic. But the category is also genuinely confusing: government portals, hospital apps, insurance pilots, and consumer gadgets all get lumped under \"telehealth,\" and they [...] Quick answer: In 2026, Indian families have three real options for remote elder care: governmen",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_ae2d15dd",
+          "title": "Service-Led Eldercare India 2026: Market, Models & Opportunity | InsightRx",
+          "url": "https://insightrx.in/healthcare-reports/service-led-eldercare-india-2026",
+          "domain": "insightrx.in",
+          "excerpt": "Demand is most concentrated in metros and large Tier 1 cities with high proportions of nuclear, dual-income families: Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai, and Pune. Bengaluru and Pune have the highest penetration of organised eldercare services. Tier 2 cities with large retired government and PSU employee populations — Lucknow, Jaipur, Bhopal, Nagpur — represent the next wave of demand. ## Related Reports Sector Intelligence 28 pages · July 2026 [...] Based on InsightRx's analysis, the four models with demonstrated viability are: home healthcare programmes for chronic disease mana",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_5ec3c2e8",
+          "title": "India Geriatric Care Services Market Size & Opportunities, 2026-2033",
+          "url": "https://www.coherentmarketinsights.com/market-insight/india-geriatric-care-services-market-4990",
+          "domain": "coherentmarketinsights.com",
+          "excerpt": "Key trends shaping the Indian geriatric care market include the increasing adoption of technologically integrated solutions such as telemedicine and remote monitoring, expansion of home-based care services, and rising popularity of assisted living and specialized geriatric nursing homes. Furthermore, holistic wellness approaches focusing on mental health, physiotherapy, and nutrition tailored for elderly patients are gaining traction. Digital health platforms and AI-driven diagnostics are [...] - Opportunities abound in integrating technology-driven solutions like telemedicine and remote healt",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_268962a1",
+          "title": "Home Healthcare Services for Seniors in India: The Future of Elder Care (2025 Insights).",
+          "url": "https://www.linkedin.com/pulse/home-healthcare-services-seniors-india-future-elder-care-sharma-q03qf",
+          "domain": "linkedin.com",
+          "excerpt": "### The Emotional Side: Stories That Matter. Meet Mrs. Rao, 80, living alone in Pune. With her children in Dubai, she relies on a home healthcare nurse who visits daily for diabetes checks and companionship. Through a mobile app, her son can see real-time health updates and even schedule video calls with her nurse. Mrs. Rao feels safe and loved, while her family feels reassured, bridging the distance and loneliness. ### The Future: Integrated Elder Communities and Insurance. Expects to see: [...] Nuclear families and migration for jobs mean seniors often live alone. Children abroad or in other",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "competitors": {
+      "overview": "SaathiCare offers a subscription‑based remote elder‑care solution for Indian tier‑2 cities, combining a low‑cost wearable fall‑detection band, weekly nurse home visits, and a family mobile app that tracks medication adherence and vital signs. Priced at $25 per month, it targets working professionals who need affordable, trustworthy monitoring for parents living alone.",
+      "competitors": [
+        {
+          "name": "envoyatHome",
+          "type": "Direct",
+          "description": "Camera‑free, behavior‑based remote monitoring platform that uses AI to detect anomalies in daily routines of elderly adults living alone and sends real‑time alerts to families and caregivers.",
+          "websiteUrl": "https://www.envoyathome.com",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Behavior‑based AI monitoring",
+            "Real‑time alerts",
+            "Privacy‑first, no cameras",
+            "Family dashboard"
+          ],
+          "strengths": [
+            "Strong privacy positioning",
+            "AI‑driven anomaly detection",
+            "No hardware installation required"
+          ],
+          "weaknesses": [
+            "Limited physical health sensors (no fall detection)",
+            "Potentially higher subscription cost",
+            "Relies on user‑generated data accuracy"
+          ],
+          "marketShareEstimate": "Small niche; early‑stage player in Indian elder‑care tech",
+          "positioningX": 30,
+          "positioningY": 85,
+          "sourceUrls": [
+            "https://www.envoyathome.com/monitor-elderly-parents-remotely-guide-2026"
+          ]
+        },
+        {
+          "name": "Pranyaas",
+          "type": "Indirect",
+          "description": "Remote health‑monitoring service offering camera kits, medication‑management apps, and automated daily welfare calls for elderly parents, with pricing per camera and optional monthly fees.",
+          "websiteUrl": "https://pranyaas.com",
+          "pricingInfo": "Rs. 2,000–8,000 per camera; free to Rs. 500 per month for app features (not verified)",
+          "pricingVerified": false,
+          "features": [
+            "Camera‑based activity monitoring",
+            "Medication reminders",
+            "Automated daily check‑in calls",
+            "Care‑team alerts on missed responses"
+          ],
+          "strengths": [
+            "Multi‑modal monitoring (visual + app)",
+            "Scalable hardware options",
+            "Integrated medication management"
+          ],
+          "weaknesses": [
+            "Camera hardware adds cost and privacy concerns",
+            "No dedicated wearable for fall detection",
+            "Service complexity may deter low‑tech users"
+          ],
+          "marketShareEstimate": "Moderate presence in urban Indian market; limited penetration in tier‑2 cities",
+          "positioningX": 50,
+          "positioningY": 60,
+          "sourceUrls": [
+            "https://pranyaas.com/remote-parent-health-monitoring"
+          ]
+        },
+        {
+          "name": "Samarth Elder Care",
+          "type": "Direct",
+          "description": "End‑to‑end elder‑care platform with a secure app that provides real‑time health metrics, appointment tracking, chat with care managers, and emergency alerts, aimed at families abroad or in other cities.",
+          "websiteUrl": "https://care.samarth.community",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Live health metric tracking",
+            "Care manager chat",
+            "Service history & appointment management",
+            "Instant emergency alerts"
+          ],
+          "strengths": [
+            "Comprehensive care‑manager ecosystem",
+            "Strong focus on NRI families",
+            "Robust emergency response workflow"
+          ],
+          "weaknesses": [
+            "Higher operational cost due to care‑manager network",
+            "Limited hardware component (no dedicated wearable)",
+            "Potentially higher subscription price"
+          ],
+          "marketShareEstimate": "Established player among NRI‑focused elder‑care services in India",
+          "positioningX": 40,
+          "positioningY": 75,
+          "sourceUrls": [
+            "https://care.samarth.community"
+          ]
+        },
+        {
+          "name": "KitesSenior",
+          "type": "Substitute",
+          "description": "Senior‑care service focused on companionship, mental wellness, and regular phone/in‑person check‑ins, offering basic wellness monitoring but limited health‑tech integration.",
+          "websiteUrl": null,
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Companionship calls",
+            "Social engagement programs",
+            "Basic wellness monitoring"
+          ],
+          "strengths": [
+            "Strong emphasis on emotional well‑being",
+            "Low‑tech, easy to adopt"
+          ],
+          "weaknesses": [
+            "Minimal health‑monitoring capabilities",
+            "No real‑time alerts or fall detection",
+            "Limited scalability for medical emergencies"
+          ],
+          "marketShareEstimate": "Niche segment serving socially isolated seniors; low overall market share",
+          "positioningX": 70,
+          "positioningY": 30,
+          "sourceUrls": [
+            "https://famai.in/compare/elder-care-tools-india"
+          ]
+        }
+      ],
+      "underservedSegments": [
+        "Elderly residents of tier‑2 and tier‑3 Indian cities with limited access to high‑cost monitoring solutions",
+        "Low‑to‑middle‑income families seeking affordable, hardware‑light monitoring",
+        "Seniors with low digital literacy who prefer simple wearable devices over cameras",
+        "Families needing integrated medical visits (e.g., weekly nurse) alongside remote monitoring"
+      ],
+      "differentiationOpportunities": [
+        "Combine low‑cost wearable fall detection with scheduled nurse visits for a hybrid physical‑digital care model",
+        "Offer multilingual app interfaces (Marathi, Hindi, English) tailored to Pune and surrounding regions",
+        "Leverage local nurse networks to provide culturally aware in‑home care at scale",
+        "Implement a transparent, flat‑rate $25/month pricing that includes hardware, nurse visits, and app access"
+      ],
+      "competitiveMoatAssessment": "SaathiCare can build a moat through proprietary, low‑power fall‑detection algorithms embedded in a cost‑effective band, exclusive partnerships with local nursing agencies, and a data‑privacy framework that avoids cameras. The bundled hardware‑service model creates switching costs for families, while network effects from nurse‑to‑family relationships further protect market position.",
+      "dimensionScoreInput": {
+        "differentiationScore": 70,
+        "barrierToEntryScore": 60,
+        "competitiveIntensityScore": 40
+      },
+      "sources": [
+        {
+          "id": "src_34b0f96a",
+          "title": "Monitor Elderly Parents Remotely: The Complete 2026 Guide for Family Caregivers - envoyatHome",
+          "url": "https://www.envoyathome.com/monitor-elderly-parents-remotely-guide-2026",
+          "domain": "envoyathome.com",
+          "excerpt": "### It’s called behavior-based remote monitoring for elderly parents, and it’s designed exactly for the demographic that needs it most: older adults living alone, many of whom are at the beginning of a cognitive journey. envoyatHome overcomes the obstacles of self-reporting, whether due to memory issues or a reluctance to appear needy. [...] ### envoyatHome is a privacy-first, camera-free remote monitoring solution that helps families and professionals keep older adults safe at home. Using behavior as a VITAL sign just like heart rate or blood pressure, envoyatHome delivers real-time alerts an",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_b5e68ff0",
+          "title": "How Can NRIs Monitor Their Parents' Health Remotely?",
+          "url": "https://pranyaas.com/remote-parent-health-monitoring",
+          "domain": "pranyaas.com",
+          "excerpt": "| Activity patterns, visual check-ins, motion alerts | Rs. 2,000 to Rs. 8,000 per camera | Cognitive decline, safety monitoring | | Medication management apps | Tracks doses, sends reminders, flags missed medications | Free to Rs. 500 per month | Multi-drug regimens | | Automated daily welfare calls | Automated check-in; missed answer triggers care team alert | Included in most professional care plans | All parents living alone | [...] An automated call placed each morning at a set time. If your parent answers and responds, the system logs a successful check. If there is no answer, the Care Ma",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_8bdc92f2",
+          "title": "At Home Elder Care Services In India | Samarth Elder Care",
+          "url": "https://care.samarth.community",
+          "domain": "care.samarth.community",
+          "excerpt": "### Can I monitor my parents’ care from overseas? Yes, absolutely. Samarth is designed for families living abroad. Through our secure Samarth Care App, you can monitor your parents’ well-being in real time from anywhere in the world. Track daily updates, health metrics, upcoming appointments, and service history. You can also chat with Care Managers, approve services, and receive emergency alerts instantly, all from your phone or computer. [...] Stay informed from anywhere. Samarth’s secure elder care app gives you live updates on your parents’ wellbeing, health tracking, and service status, a",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_8c499353",
+          "title": "Best Senior Care & Elderly Care Apps in India — Compared (2026)",
+          "url": "https://famai.in/compare/elder-care-tools-india",
+          "domain": "famai.in",
+          "excerpt": "### KitesSenior What it is: Senior care service focused on companionship, mental wellness, and regular check-ins via phone and in-person visits. What it does: Regular companionship calls, social engagement programs, activity coordination, basic wellness monitoring. Best for: Parents who are physically healthy but socially isolated — particularly those who have lost a spouse and live alone. Limitation: Less focused on health monitoring and emergency response than Samarth or Emoha. [...] NRI Care # Elder care apps and tools for Indian families — NRI guide (2026) By FamAI Team · 10 min read · Las",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "customer": {
+      "overview": "SaathiCare targets Indian working professionals living in tier‑2 hubs like Pune who worry about elderly parents residing alone in smaller towns. The service bundles a fall‑detection wearable, weekly nurse visits, and a family app for vitals and medication adherence, sold as a $25/month subscription.",
+      "segments": [
+        "IT and tech professionals in Pune with parents in tier‑2 towns",
+        "Finance and corporate managers in Pune caring for parents in nearby districts",
+        "Healthcare administrators in Pune overseeing parental care in rural areas"
+      ],
+      "personas": [
+        {
+          "id": "P1",
+          "name": "Rohit Sharma (Hypothetical)",
+          "segment": "IT and tech professionals in Pune with parents in tier‑2 towns",
+          "ageRange": "28-35",
+          "occupation": "Software Engineer",
+          "context": "Lives in Pune; his parents (68 & 70) live alone in Nashik and travel to Pune only on holidays.",
+          "goals": [
+            "Ensure parents’ safety 24/7",
+            "Receive real‑time alerts for falls or vitals",
+            "Reduce personal anxiety while at work"
+          ],
+          "painPoints": [
+            "Fear of undetected falls",
+            "No reliable daily monitoring",
+            "Coordination of occasional nurse visits is cumbersome"
+          ],
+          "existingAlternatives": [
+            "Phone check‑ins",
+            "Neighbour watch",
+            "Basic health‑tracking apps without alerts"
+          ],
+          "buyingMotivations": [
+            "Peace of mind",
+            "Data‑driven health insights",
+            "Professional nurse support"
+          ],
+          "adoptionBarriers": [
+            "Trust in wearable accuracy",
+            "Monthly cost vs discretionary spending",
+            "Parents’ willingness to wear a band"
+          ],
+          "willingnessToPayUsd": 25,
+          "evidenceType": "estimated"
+        },
+        {
+          "id": "P2",
+          "name": "Anita Deshmukh (Hypothetical)",
+          "segment": "Finance and corporate managers in Pune caring for parents in nearby districts",
+          "ageRange": "35-45",
+          "occupation": "Bank Branch Manager",
+          "context": "Works in Pune; her parents (72 & 75) live alone in Kolhapur and rely on occasional family visits.",
+          "goals": [
+            "Guarantee medication adherence",
+            "Get prompt emergency response",
+            "Maintain regular health check‑ups without travel"
+          ],
+          "painPoints": [
+            "Parents forget meds",
+            "Limited local caregiver options",
+            "Anxiety during long work trips"
+          ],
+          "existingAlternatives": [
+            "Monthly doctor visits",
+            "Family trips to check health",
+            "Manual pill boxes"
+          ],
+          "buyingMotivations": [
+            "Professional nurse visits",
+            "Automated medication reminders",
+            "Secure health data sharing"
+          ],
+          "adoptionBarriers": [
+            "Perceived app complexity for elders",
+            "Privacy concerns over health data",
+            "Subscription fatigue with multiple services"
+          ],
+          "willingnessToPayUsd": 27,
+          "evidenceType": "estimated"
+        },
+        {
+          "id": "P3",
+          "name": "Vikram Patel (Hypothetical)",
+          "segment": "Healthcare administrators in Pune overseeing parental care in rural areas",
+          "ageRange": "30-40",
+          "occupation": "Hospital Administrator",
+          "context": "Based in Pune; his parents (70 & 68) live in Satara with limited access to specialist care.",
+          "goals": [
+            "Monitor vitals continuously",
+            "Receive alerts for abnormal readings",
+            "Integrate data with local clinic records"
+          ],
+          "painPoints": [
+            "Unreliable local health services",
+            "Manual logging errors",
+            "Lack of integrated health platform"
+          ],
+          "existingAlternatives": [
+            "Local clinic visits",
+            "Paper health logs",
+            "Ad‑hoc tele‑consultations"
+          ],
+          "buyingMotivations": [
+            "All‑in‑one platform",
+            "Weekly nurse visits for physical checks",
+            "Seamless data export to doctors"
+          ],
+          "adoptionBarriers": [
+            "Skepticism about remote monitoring effectiveness",
+            "Need for a trusted local nurse partner",
+            "Cost justification to family"
+          ],
+          "willingnessToPayUsd": 23,
+          "evidenceType": "estimated"
+        }
+      ],
+      "adoptionBarriers": [
+        "Cost sensitivity to monthly subscription",
+        "Trust in device accuracy and reliability",
+        "Elderly willingness to wear a band daily",
+        "Digital literacy of senior users",
+        "Privacy and data‑security concerns",
+        "Availability of qualified local nurses in tier‑2 towns"
+      ],
+      "willingnessToPaySummary": "Based on the $25 preferred price and the high emotional value of safety, the target segment appears willing to pay between $20‑30 per month, especially when the service bundles hardware, nurse visits, and a family app. Price sensitivity remains a barrier for lower‑income households, but the perceived peace of mind justifies the cost for many professionals.",
+      "recommendedInterviewCount": 12,
+      "interviewQuestions": [
+        "Can you describe a typical day managing your parents’ health from a distance?",
+        "What are your biggest fears or concerns about your parents living alone?",
+        "How do you currently monitor their well‑being and medication adherence?",
+        "What would make you trust a wearable device to detect falls or health issues?",
+        "How important is a weekly in‑person nurse visit versus a purely digital solution?",
+        "What price would you consider reasonable for a bundled service that includes hardware, nurse visits, and an app?",
+        "What features or data would you want to see in the family app to feel reassured?",
+        "Are there any privacy or data‑security concerns that would stop you from using such a service?",
+        "How likely would you be to recommend the service to a colleague facing the same situation?",
+        "What obstacles might prevent you from signing up for a monthly subscription?"
+      ],
+      "dimensionScoreInput": {
+        "painSeverityScore": 80,
+        "willingnessToPayScore": 65,
+        "acquisitionEaseScore": 55
+      },
+      "sources": [
+        {
+          "id": "src_5f1b8f74",
+          "title": "Medium",
+          "url": "https://manjeetnalawade.medium.com/the-silent-crisis-bridging-the-gap-in-indias-elderly-care-942bef948dbb",
+          "domain": "manjeetnalawade.medium.com",
+          "excerpt": "Let’s begin. His story isn’t unique in today’s India, where millions of working professionals face the heart-wrenching challenge of balancing career demands with elderly parent care. The numbers tell a staggering story. With 14 crore senior citizens in India, approximately 3 crore face this exact scenario — aging parents in tier 2 or 3 cities while their children work in metropolitan hubs. I did a quick google search, here are the numbers I found on elderly care in India. [...] Sitemap Open in app Sign in Sign in Healthcare Product Management Product Design Technology Social Impact # The Silen",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_3b880fde",
+          "title": "Growing Eldercare Tier 2 Tier 3 Cities India Next Frontier",
+          "url": "https://lifecircle.in/eldercare-tier-2-tier-3-cities-india-next-frontier",
+          "domain": "lifecircle.in",
+          "excerpt": "Thousands of non-resident Indians and urban migrants maintain emotional and financial responsibility for aging parents in their hometowns. Home care in Tier-2 cities offers these families: - Reliable, professional care for elderly parents - Regular updates and monitoring through technology - Reduced anxiety about parental well-being - Ability to maintain family connections across distances - Quality of life assurance for aging parents [...] With rapid urbanization and young people migrating to major metros for employment opportunities, many seniors in smaller cities find themselves living alon",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_65495b37",
+          "title": "Tier-2 Cities Driving Professional Relocation in 2026",
+          "url": "https://www.indiarelocations.com/indian-professionals-choosing-tier-2-cities-for-relocation-2026",
+          "domain": "indiarelocations.com",
+          "excerpt": "Indian professionals are increasingly choosing Tier-2 cities for relocation in 2026, seeking affordability, career opportunities, and an improved quality of life. ## Introduction [...] | City Focus Dominant Industry Ecosystem Primary Relocation Driver | | Pune (Outskirts) & Nashik | Information Technology, Advanced Automotive, Manufacturing | Proximity to Mumbai, excellent climate, institutional education hubs | | Indore | IT Services, SaaS, FinTech, Pharma Manufacturing | Cleanest city indexes, robust infrastructure, centralized domestic transit | [...] Beyond the balance sheets, the qualitat",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_42a75388",
+          "title": "Pune’s IT hub image draws AI talent from tier-2 cities | Pune News - The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/pune/punes-it-hub-image-draws-ai-talent-from-tier-2-cities/articleshow/133041440.cms",
+          "domain": "timesofindia.indiatimes.com",
+          "excerpt": "data specialists working at an engineering firm Pune: A growing pool of professionals from tier-2 cities with knowledge in the artificial intelligence domain is being attracted to Pune, especially due to its position as a technology and engineering hub.According to ‘India AI Workforce Report 2026’, released by Scaler, nearly one in five AI learners are now coming from tier-2 cities, while over half of AI-enabled roles were outside traditional engineering functions, signalling wider adoption of",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "financial": {
+      "overview": "SaathiCare is a HealthTech startup offering a subscription‑based remote elder‑care service in Pune, India. Customers pay a flat $25/month for a wearable fall‑detection band, weekly nurse visits, and a family app that tracks medication adherence and vital signs. The model assumes steady customer acquisition, modest churn, and clear cost structures to evaluate unit economics and runway over a 24‑month horizon.",
+      "assumptionsRationale": [
+        "Initial investment of $60,000 funds the first 3‑month cash runway (hardware procurement, nurse onboarding, and initial marketing).",
+        "Product price is fixed at the preferred $25/month to keep the offering simple and comparable to competitor pricing.",
+        "Variable cost per customer ($12) covers amortized hardware ($5), nurse visit stipend ($4), and data/maintenance ($3).",
+        "Monthly operating costs ($8,000) include core staff salaries, office rent, platform hosting, and compliance overhead.",
+        "Marketing spend starts at $2,000/month to acquire early adopters via digital ads and local community events; it scales with customer base.",
+        "Customer acquisition begins with 50 active subscribers in month 1, reflecting a pilot launch in Pune’s tier‑2 market.",
+        "A 10% month‑over‑month customer growth rate reflects aggressive but realistic outreach and word‑of‑mouth in the target segment.",
+        "A 5% monthly churn rate accounts for natural attrition (relocation, health changes, or price sensitivity).",
+        "No commission or marketplace components are needed for a pure subscription model, so related fields are set to zero."
+      ],
+      "costDrivers": [
+        "VariableCostPerCustomer (hardware amortization, nurse visit stipend, data costs)",
+        "MonthlyOperatingCosts (staff, rent, platform)",
+        "MonthlyMarketingCosts (customer acquisition)",
+        "CustomerChurnRate (affects revenue continuity)"
+      ],
+      "unitEconomicsSummary": "Average Revenue Per User (ARPU) = $25/month. Variable cost per user = $12/month, yielding a contribution margin of $13 (52%). Assuming a CAC of $150 (estimated from $2,000 marketing spend acquiring ~13 new customers per month), the payback period is ~12 months. Lifetime Value (LTV) = $25 × (1/0.05 churn) ≈ $500, giving an LTV/CAC ratio of ~3.3, indicating healthy unit economics.",
+      "baseAssumptions": {
+        "initialInvestment": 60000,
+        "monthlyOperatingCosts": 8000,
+        "monthlyMarketingCosts": 2000,
+        "productPrice": 25,
+        "initialMonthlyCustomers": 50,
+        "monthlyCustomerGrowthRate": 0.1,
+        "monthlyChurnRate": 0.05,
+        "variableCostPerCustomer": 12,
+        "revenueModel": "Subscription",
+        "commissionRatePercent": 0,
+        "averageOrderValue": 0,
+        "ordersPerCustomerPerMonth": 0
+      },
+      "dimensionScoreInput": {
+        "unitEconomicsScore": 70,
+        "capitalEfficiencyScore": 65,
+        "marginPotentialScore": 75
+      },
+      "scenarios": {
+        "conservative": {
+          "scenario": "Conservative",
+          "assumptions": {
+            "initialInvestment": 60000,
+            "monthlyOperatingCosts": 8800,
+            "monthlyMarketingCosts": 2000,
+            "productPrice": 25,
+            "initialMonthlyCustomers": 35,
+            "monthlyCustomerGrowthRate": 1,
+            "monthlyChurnRate": 0.1,
+            "variableCostPerCustomer": 12,
+            "revenueModel": "Subscription",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 875,
+          "monthlyRevenueM12": 966,
+          "annualRevenueYear1": 11036,
+          "monthlyExpensesM1": 11220,
+          "grossMarginPercent": 52,
+          "netProfitM12": -10298,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 831,
+          "cashRunwayMonths": 6,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 35,
+              "revenue": 875,
+              "expenses": 11220,
+              "grossProfit": 455,
+              "netProfit": -10345,
+              "cumulativeCashFlow": -70345
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 35,
+              "revenue": 883,
+              "expenses": 11224,
+              "grossProfit": 459,
+              "netProfit": -10341,
+              "cumulativeCashFlow": -80686
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 36,
+              "revenue": 891,
+              "expenses": 11228,
+              "grossProfit": 463,
+              "netProfit": -10337,
+              "cumulativeCashFlow": -91023
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 36,
+              "revenue": 899,
+              "expenses": 11231,
+              "grossProfit": 467,
+              "netProfit": -10333,
+              "cumulativeCashFlow": -101355
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 36,
+              "revenue": 907,
+              "expenses": 11235,
+              "grossProfit": 472,
+              "netProfit": -10328,
+              "cumulativeCashFlow": -111684
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 37,
+              "revenue": 915,
+              "expenses": 11239,
+              "grossProfit": 476,
+              "netProfit": -10324,
+              "cumulativeCashFlow": -122008
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 37,
+              "revenue": 923,
+              "expenses": 11243,
+              "grossProfit": 480,
+              "netProfit": -10320,
+              "cumulativeCashFlow": -132328
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 37,
+              "revenue": 932,
+              "expenses": 11247,
+              "grossProfit": 484,
+              "netProfit": -10316,
+              "cumulativeCashFlow": -142643
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 38,
+              "revenue": 940,
+              "expenses": 11251,
+              "grossProfit": 489,
+              "netProfit": -10311,
+              "cumulativeCashFlow": -152954
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 38,
+              "revenue": 948,
+              "expenses": 11255,
+              "grossProfit": 493,
+              "netProfit": -10307,
+              "cumulativeCashFlow": -163261
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 38,
+              "revenue": 957,
+              "expenses": 11259,
+              "grossProfit": 498,
+              "netProfit": -10302,
+              "cumulativeCashFlow": -173564
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 39,
+              "revenue": 966,
+              "expenses": 11264,
+              "grossProfit": 502,
+              "netProfit": -10298,
+              "cumulativeCashFlow": -183861
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 39,
+              "revenue": 974,
+              "expenses": 11268,
+              "grossProfit": 507,
+              "netProfit": -10293,
+              "cumulativeCashFlow": -194155
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 39,
+              "revenue": 983,
+              "expenses": 11272,
+              "grossProfit": 511,
+              "netProfit": -10289,
+              "cumulativeCashFlow": -204444
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 40,
+              "revenue": 992,
+              "expenses": 11276,
+              "grossProfit": 516,
+              "netProfit": -10284,
+              "cumulativeCashFlow": -214728
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 40,
+              "revenue": 1001,
+              "expenses": 11280,
+              "grossProfit": 520,
+              "netProfit": -10280,
+              "cumulativeCashFlow": -225007
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 40,
+              "revenue": 1010,
+              "expenses": 11285,
+              "grossProfit": 525,
+              "netProfit": -10275,
+              "cumulativeCashFlow": -235282
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 41,
+              "revenue": 1019,
+              "expenses": 11289,
+              "grossProfit": 530,
+              "netProfit": -10270,
+              "cumulativeCashFlow": -245552
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 41,
+              "revenue": 1028,
+              "expenses": 11294,
+              "grossProfit": 535,
+              "netProfit": -10265,
+              "cumulativeCashFlow": -255818
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 41,
+              "revenue": 1037,
+              "expenses": 11298,
+              "grossProfit": 539,
+              "netProfit": -10261,
+              "cumulativeCashFlow": -266078
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 42,
+              "revenue": 1047,
+              "expenses": 11302,
+              "grossProfit": 544,
+              "netProfit": -10256,
+              "cumulativeCashFlow": -276334
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 42,
+              "revenue": 1056,
+              "expenses": 11307,
+              "grossProfit": 549,
+              "netProfit": -10251,
+              "cumulativeCashFlow": -286585
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 43,
+              "revenue": 1066,
+              "expenses": 11312,
+              "grossProfit": 554,
+              "netProfit": -10246,
+              "cumulativeCashFlow": -296831
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 43,
+              "revenue": 1075,
+              "expenses": 11316,
+              "grossProfit": 559,
+              "netProfit": -10241,
+              "cumulativeCashFlow": -307072
+            }
+          ]
+        },
+        "base": {
+          "scenario": "Base",
+          "assumptions": {
+            "initialInvestment": 60000,
+            "monthlyOperatingCosts": 8000,
+            "monthlyMarketingCosts": 2000,
+            "productPrice": 25,
+            "initialMonthlyCustomers": 50,
+            "monthlyCustomerGrowthRate": 0.1,
+            "monthlyChurnRate": 0.05,
+            "variableCostPerCustomer": 12,
+            "revenueModel": "Subscription",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 1250,
+          "monthlyRevenueM12": 1257,
+          "annualRevenueYear1": 15042,
+          "monthlyExpensesM1": 10600,
+          "grossMarginPercent": 52,
+          "netProfitM12": -9346,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 770,
+          "cashRunwayMonths": 7,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 50,
+              "revenue": 1250,
+              "expenses": 10600,
+              "grossProfit": 650,
+              "netProfit": -9350,
+              "cumulativeCashFlow": -69350
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 50,
+              "revenue": 1251,
+              "expenses": 10600,
+              "grossProfit": 650,
+              "netProfit": -9350,
+              "cumulativeCashFlow": -78700
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 50,
+              "revenue": 1251,
+              "expenses": 10601,
+              "grossProfit": 651,
+              "netProfit": -9349,
+              "cumulativeCashFlow": -88049
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 50,
+              "revenue": 1252,
+              "expenses": 10601,
+              "grossProfit": 651,
+              "netProfit": -9349,
+              "cumulativeCashFlow": -97398
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 50,
+              "revenue": 1253,
+              "expenses": 10601,
+              "grossProfit": 651,
+              "netProfit": -9349,
+              "cumulativeCashFlow": -106747
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 50,
+              "revenue": 1253,
+              "expenses": 10602,
+              "grossProfit": 652,
+              "netProfit": -9348,
+              "cumulativeCashFlow": -116095
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 50,
+              "revenue": 1254,
+              "expenses": 10602,
+              "grossProfit": 652,
+              "netProfit": -9348,
+              "cumulativeCashFlow": -125443
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 50,
+              "revenue": 1254,
+              "expenses": 10602,
+              "grossProfit": 652,
+              "netProfit": -9348,
+              "cumulativeCashFlow": -134791
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 50,
+              "revenue": 1255,
+              "expenses": 10602,
+              "grossProfit": 653,
+              "netProfit": -9347,
+              "cumulativeCashFlow": -144138
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 50,
+              "revenue": 1256,
+              "expenses": 10603,
+              "grossProfit": 653,
+              "netProfit": -9347,
+              "cumulativeCashFlow": -153485
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 50,
+              "revenue": 1256,
+              "expenses": 10603,
+              "grossProfit": 653,
+              "netProfit": -9347,
+              "cumulativeCashFlow": -162832
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 50,
+              "revenue": 1257,
+              "expenses": 10603,
+              "grossProfit": 654,
+              "netProfit": -9346,
+              "cumulativeCashFlow": -172179
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 50,
+              "revenue": 1258,
+              "expenses": 10604,
+              "grossProfit": 654,
+              "netProfit": -9346,
+              "cumulativeCashFlow": -181525
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 50,
+              "revenue": 1258,
+              "expenses": 10604,
+              "grossProfit": 654,
+              "netProfit": -9346,
+              "cumulativeCashFlow": -190870
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 50,
+              "revenue": 1259,
+              "expenses": 10604,
+              "grossProfit": 655,
+              "netProfit": -9345,
+              "cumulativeCashFlow": -200216
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 50,
+              "revenue": 1259,
+              "expenses": 10605,
+              "grossProfit": 655,
+              "netProfit": -9345,
+              "cumulativeCashFlow": -209561
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 50,
+              "revenue": 1260,
+              "expenses": 10605,
+              "grossProfit": 655,
+              "netProfit": -9345,
+              "cumulativeCashFlow": -218906
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 50,
+              "revenue": 1261,
+              "expenses": 10605,
+              "grossProfit": 656,
+              "netProfit": -9344,
+              "cumulativeCashFlow": -228250
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 50,
+              "revenue": 1261,
+              "expenses": 10605,
+              "grossProfit": 656,
+              "netProfit": -9344,
+              "cumulativeCashFlow": -237594
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 50,
+              "revenue": 1262,
+              "expenses": 10606,
+              "grossProfit": 656,
+              "netProfit": -9344,
+              "cumulativeCashFlow": -246938
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 51,
+              "revenue": 1263,
+              "expenses": 10606,
+              "grossProfit": 657,
+              "netProfit": -9343,
+              "cumulativeCashFlow": -256282
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 51,
+              "revenue": 1263,
+              "expenses": 10606,
+              "grossProfit": 657,
+              "netProfit": -9343,
+              "cumulativeCashFlow": -265625
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 51,
+              "revenue": 1264,
+              "expenses": 10607,
+              "grossProfit": 657,
+              "netProfit": -9343,
+              "cumulativeCashFlow": -274967
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 51,
+              "revenue": 1264,
+              "expenses": 10607,
+              "grossProfit": 658,
+              "netProfit": -9342,
+              "cumulativeCashFlow": -284310
+            }
+          ]
+        },
+        "optimistic": {
+          "scenario": "Optimistic",
+          "assumptions": {
+            "initialInvestment": 60000,
+            "monthlyOperatingCosts": 7600,
+            "monthlyMarketingCosts": 2000,
+            "productPrice": 25,
+            "initialMonthlyCustomers": 65,
+            "monthlyCustomerGrowthRate": 0.1,
+            "monthlyChurnRate": 0.5,
+            "variableCostPerCustomer": 12,
+            "revenueModel": "Subscription",
+            "commissionRatePercent": 0,
+            "averageOrderValue": 0,
+            "ordersPerCustomerPerMonth": 0
+          },
+          "monthlyRevenueM1": 1625,
+          "monthlyRevenueM12": 1555,
+          "annualRevenueYear1": 19076,
+          "monthlyExpensesM1": 10380,
+          "grossMarginPercent": 52,
+          "netProfitM12": -8791,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 739,
+          "cashRunwayMonths": 7,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 65,
+              "revenue": 1625,
+              "expenses": 10380,
+              "grossProfit": 845,
+              "netProfit": -8755,
+              "cumulativeCashFlow": -68755
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 65,
+              "revenue": 1618,
+              "expenses": 10377,
+              "grossProfit": 842,
+              "netProfit": -8758,
+              "cumulativeCashFlow": -77513
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 64,
+              "revenue": 1612,
+              "expenses": 10374,
+              "grossProfit": 838,
+              "netProfit": -8762,
+              "cumulativeCashFlow": -86275
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 64,
+              "revenue": 1606,
+              "expenses": 10371,
+              "grossProfit": 835,
+              "netProfit": -8765,
+              "cumulativeCashFlow": -95040
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 64,
+              "revenue": 1599,
+              "expenses": 10368,
+              "grossProfit": 832,
+              "netProfit": -8768,
+              "cumulativeCashFlow": -103809
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 64,
+              "revenue": 1593,
+              "expenses": 10365,
+              "grossProfit": 828,
+              "netProfit": -8772,
+              "cumulativeCashFlow": -112580
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 63,
+              "revenue": 1586,
+              "expenses": 10361,
+              "grossProfit": 825,
+              "netProfit": -8775,
+              "cumulativeCashFlow": -121356
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 63,
+              "revenue": 1580,
+              "expenses": 10358,
+              "grossProfit": 822,
+              "netProfit": -8778,
+              "cumulativeCashFlow": -130134
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 63,
+              "revenue": 1574,
+              "expenses": 10355,
+              "grossProfit": 818,
+              "netProfit": -8782,
+              "cumulativeCashFlow": -138916
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 63,
+              "revenue": 1567,
+              "expenses": 10352,
+              "grossProfit": 815,
+              "netProfit": -8785,
+              "cumulativeCashFlow": -147700
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 62,
+              "revenue": 1561,
+              "expenses": 10349,
+              "grossProfit": 812,
+              "netProfit": -8788,
+              "cumulativeCashFlow": -156489
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 62,
+              "revenue": 1555,
+              "expenses": 10346,
+              "grossProfit": 809,
+              "netProfit": -8791,
+              "cumulativeCashFlow": -165280
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 62,
+              "revenue": 1549,
+              "expenses": 10343,
+              "grossProfit": 805,
+              "netProfit": -8795,
+              "cumulativeCashFlow": -174075
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 62,
+              "revenue": 1542,
+              "expenses": 10340,
+              "grossProfit": 802,
+              "netProfit": -8798,
+              "cumulativeCashFlow": -182873
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 61,
+              "revenue": 1536,
+              "expenses": 10337,
+              "grossProfit": 799,
+              "netProfit": -8801,
+              "cumulativeCashFlow": -191674
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 61,
+              "revenue": 1530,
+              "expenses": 10334,
+              "grossProfit": 796,
+              "netProfit": -8804,
+              "cumulativeCashFlow": -200478
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 61,
+              "revenue": 1524,
+              "expenses": 10332,
+              "grossProfit": 793,
+              "netProfit": -8807,
+              "cumulativeCashFlow": -209286
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 61,
+              "revenue": 1518,
+              "expenses": 10329,
+              "grossProfit": 789,
+              "netProfit": -8811,
+              "cumulativeCashFlow": -218096
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 60,
+              "revenue": 1512,
+              "expenses": 10326,
+              "grossProfit": 786,
+              "netProfit": -8814,
+              "cumulativeCashFlow": -226910
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 60,
+              "revenue": 1506,
+              "expenses": 10323,
+              "grossProfit": 783,
+              "netProfit": -8817,
+              "cumulativeCashFlow": -235727
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 60,
+              "revenue": 1500,
+              "expenses": 10320,
+              "grossProfit": 780,
+              "netProfit": -8820,
+              "cumulativeCashFlow": -244547
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 60,
+              "revenue": 1494,
+              "expenses": 10317,
+              "grossProfit": 777,
+              "netProfit": -8823,
+              "cumulativeCashFlow": -253370
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 60,
+              "revenue": 1488,
+              "expenses": 10314,
+              "grossProfit": 774,
+              "netProfit": -8826,
+              "cumulativeCashFlow": -262197
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 59,
+              "revenue": 1482,
+              "expenses": 10311,
+              "grossProfit": 771,
+              "netProfit": -8829,
+              "cumulativeCashFlow": -271026
+            }
+          ]
+        }
+      }
+    },
+    "technical": {
+      "overview": "SaathiCare’s MVP combines a low‑cost BLE wearable that detects falls and streams vital‑sign data to a family mobile app, a serverless backend that processes alerts and stores health logs, and a web portal for nurses to view schedules and patient information. The solution leverages off‑the‑shelf sensor modules, cross‑platform app frameworks, and managed cloud services to keep development time short and operational overhead low.",
+      "complexityScore": 6,
+      "mvpFeasibility": "High",
+      "estimatedMvpWeeks": 14,
+      "recommendedStack": [
+        {
+          "layer": "Wearable Hardware",
+          "technology": "nRF52 (or ESP32) + MPU6050 accelerometer",
+          "rationale": "Integrated BLE, low power, mature SDKs; MPU6050 provides 3‑axis accel/gyro for reliable fall detection"
+        },
+        {
+          "layer": "Firmware",
+          "technology": "C/C++ with Nordic SDK / ESP‑IDF (Arduino core optional)",
+          "rationale": "Direct access to sensor data, real‑time processing, OTA update capability"
+        },
+        {
+          "layer": "Mobile App",
+          "technology": "React Native (or Flutter)",
+          "rationale": "Cross‑platform, fast UI iteration, easy integration with BLE and push notifications"
+        },
+        {
+          "layer": "Backend API",
+          "technology": "Node.js with NestJS on AWS Lambda (or Google Cloud Functions)",
+          "rationale": "Serverless scales automatically, reduces ops cost, integrates with other managed services"
+        },
+        {
+          "layer": "Database",
+          "technology": "Firestore (or DynamoDB)",
+          "rationale": "NoSQL, real‑time listeners for alerts, automatic scaling"
+        },
+        {
+          "layer": "Authentication & Messaging",
+          "technology": "Firebase Auth + Firebase Cloud Messaging",
+          "rationale": "Secure auth flows, built‑in push notification service, minimal custom infra"
+        },
+        {
+          "layer": "Nurse Portal",
+          "technology": "React + Material‑UI hosted on Vercel",
+          "rationale": "Rapid web UI development, serverless hosting aligns with backend"
+        },
+        {
+          "layer": "Payments",
+          "technology": "Stripe Checkout",
+          "rationale": "Handles recurring subscriptions, PCI‑DSS compliance out‑of‑the‑box"
+        },
+        {
+          "layer": "DevOps",
+          "technology": "GitHub Actions CI/CD, Docker for local dev containers",
+          "rationale": "Automated testing and deployment pipelines, reproducible environments"
+        }
+      ],
+      "mvpArchitecture": "The wearable streams BLE packets to the family’s smartphone app. The app runs a lightweight SDK that forwards raw sensor events to the cloud via HTTPS. A serverless function ingests the data, runs a simple fall‑detection algorithm, stores timestamps and vitals in Firestore, and triggers FCM push alerts to the family app and the nurse portal. The nurse portal queries Firestore for scheduled visits and alerts, displaying them in a calendar view. All components are decoupled via event‑driven functions, enabling horizontal scaling.",
+      "developmentPhases": [
+        {
+          "phase": "Phase 1 – Requirements & Design",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Functional specification",
+            "UI/UX mockups",
+            "Hardware component list"
+          ]
+        },
+        {
+          "phase": "Phase 2 – Wearable Prototype & Firmware",
+          "durationWeeks": 3,
+          "deliverables": [
+            "BLE band PCB prototype",
+            "Fall‑detection firmware",
+            "BLE data transmission to mobile"
+          ]
+        },
+        {
+          "phase": "Phase 3 – Backend & API Services",
+          "durationWeeks": 3,
+          "deliverables": [
+            "REST/WebSocket API endpoints",
+            "Firestore schema",
+            "Alert processing logic",
+            "Auth integration"
+          ]
+        },
+        {
+          "phase": "Phase 4 – Family Mobile App MVP",
+          "durationWeeks": 4,
+          "deliverables": [
+            "React Native app with BLE scanning",
+            "Multilingual UI",
+            "Vitals dashboard",
+            "Push‑notification handling"
+          ]
+        },
+        {
+          "phase": "Phase 5 – Nurse Web Portal & Scheduling",
+          "durationWeeks": 2,
+          "deliverables": [
+            "React portal with calendar view",
+            "Visit scheduling UI",
+            "Alert list view"
+          ]
+        },
+        {
+          "phase": "Phase 6 – Integration, Testing & Pilot",
+          "durationWeeks": 2,
+          "deliverables": [
+            "End‑to‑end integration tests",
+            "Beta pilot with 5 users",
+            "Bug‑fix backlog"
+          ]
+        }
+      ],
+      "requiredSkills": [
+        "Embedded C/C++ firmware development",
+        "BLE protocol handling",
+        "Sensor data processing",
+        "React Native mobile development",
+        "Node.js/NestJS serverless backend",
+        "Firestore/NoSQL data modeling",
+        "Firebase Auth & Cloud Messaging",
+        "React web development",
+        "Stripe payments integration",
+        "DevOps CI/CD with GitHub Actions",
+        "HIPAA‑aware security practices",
+        "Multilingual UI/UX design"
+      ],
+      "integrations": [
+        "Firebase Auth",
+        "Firebase Cloud Messaging",
+        "Firestore (or DynamoDB)",
+        "Stripe Checkout",
+        "Twilio SMS (optional for alerts)",
+        "Google Fit API (optional for vitals sync)"
+      ],
+      "technicalRisks": [
+        "False positives/negatives in fall detection algorithm",
+        "BLE connectivity reliability in real‑world environments",
+        "Battery life of wearable for continuous monitoring",
+        "Data privacy & HIPAA compliance for health data",
+        "Dependence on third‑party cloud services (Firebase/AWS)",
+        "Regulatory approvals for medical‑grade wearables",
+        "Coordination and quality control of nurse network"
+      ],
+      "scalabilityConsiderations": [
+        "Serverless functions auto‑scale with event volume",
+        "Firestore’s horizontal scaling and real‑time listeners",
+        "Stateless API design enables multi‑region deployment",
+        "Device OTA update pipeline for firmware upgrades",
+        "Push notification throttling and fallback SMS via Twilio",
+        "Modular microservice boundaries for future feature expansion (e.g., additional sensors)",
+        "Data encryption at rest and in transit to meet compliance"
+      ],
+      "dimensionScoreInput": {
+        "mvpBuildabilityScore": 80,
+        "scalabilityScore": 70,
+        "dependencyRiskScore": 65
+      }
+    },
+    "risk": {
+      "overview": "SaathiCare operates in a sensitive health‑tech space where device reliability, regulatory compliance, and consistent service delivery are critical. The startup faces market demand uncertainty in tier‑2 Indian cities, price‑sensitive customers, and the need to build a scalable nurse network. Technical and regulatory hurdles for the wearable, cash‑flow pressure from upfront hardware costs, and competition from larger tele‑health players further amplify risk. The following risks capture the most material challenges across market, financial, competitive, technical, operational, regulatory, and customer‑adoption dimensions.",
+      "disclaimer": "Risk assessment is for analytical decision support only and does not constitute legal or regulatory advice.",
+      "risks": [
+        {
+          "id": "R1",
+          "title": "Uncertain market demand in tier‑2 cities",
+          "description": "The target segment of working professionals with elderly parents in Pune and surrounding tier‑2 cities may be smaller than projected, limiting subscriber growth.",
+          "category": "Market",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Conduct localized pilots, partner with community organizations, and iterate pricing/packaging based on early adoption metrics.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R2",
+          "title": "Regulatory clearance for wearable medical device",
+          "description": "The fall‑detection band may be classified as a medical device, requiring approvals from Indian regulatory bodies, which can be time‑consuming and costly.",
+          "category": "Regulatory",
+          "probability": 4,
+          "impact": 5,
+          "mitigationStrategy": "Engage regulatory consultants early, pursue fast‑track pathways, and design the device to meet existing medical‑device standards to streamline certification.",
+          "severityScore": 20,
+          "severityLevel": "Critical"
+        },
+        {
+          "id": "R3",
+          "title": "Cash‑flow strain from hardware upfront costs",
+          "description": "Upfront manufacturing and inventory costs for the wearable may outpace subscription revenue, risking liquidity before breakeven.",
+          "category": "Financial",
+          "probability": 4,
+          "impact": 4,
+          "mitigationStrategy": "Adopt a lease‑to‑own model, negotiate volume discounts with manufacturers, and secure bridge financing or grant funding for initial inventory.",
+          "severityScore": 16,
+          "severityLevel": "Critical"
+        },
+        {
+          "id": "R4",
+          "title": "High customer churn due to price sensitivity",
+          "description": "Even though professionals value safety, the $25/month price may be perceived as expensive for lower‑income households, leading to early cancellations.",
+          "category": "Customer Adoption",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Introduce tiered plans, offer discounts for longer commitments, and bundle value‑added services to increase perceived ROI.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R5",
+          "title": "Scalability of nurse network",
+          "description": "Ensuring a reliable pool of qualified nurses for weekly home visits across multiple cities is operationally complex and may affect service quality.",
+          "category": "Operational",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Build partnerships with established home‑care agencies, implement rigorous training and performance monitoring, and use a flexible gig‑based staffing model.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R6",
+          "title": "Technical reliability of wearable sensors",
+          "description": "False positives/negatives in fall detection or connectivity failures could erode trust and trigger liability concerns.",
+          "category": "Technical",
+          "probability": 2,
+          "impact": 5,
+          "mitigationStrategy": "Invest in rigorous hardware testing, over‑the‑air firmware updates, and redundancy (e.g., dual‑sensor design) plus a rapid response support team.",
+          "severityScore": 10,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R7",
+          "title": "Intensifying competition from tele‑health platforms",
+          "description": "Larger players may launch similar hybrid physical‑digital elder‑care services, leveraging brand trust and economies of scale.",
+          "category": "Competitive",
+          "probability": 3,
+          "impact": 3,
+          "mitigationStrategy": "Differentiate through localized multilingual support, culturally aware nurse care, and exclusive partnerships with regional hospitals.",
+          "severityScore": 9,
+          "severityLevel": "Medium"
+        }
+      ],
+      "criticalRisksCount": 2,
+      "overallRiskIndex": 52,
+      "dimensionScoreInput": {
+        "overallSafetyScore": 58
+      }
+    },
+    "score": {
+      "overallScore": 67,
+      "classification": "Promising",
+      "confidence": "High",
+      "methodologyNote": "Weighted deterministic formula: Market Opportunity (25%) + Competitive Advantage (20%) + Customer Demand (20%) + Financial Feasibility (15%) + Technical Feasibility (10%) + Risk Profile (10%).",
+      "disclaimer": "This score is an analytical decision-support metric based on available research and structured assumptions—not an objectively verified probability of startup success.",
+      "dimensions": [
+        {
+          "key": "market",
+          "label": "Market Opportunity",
+          "weightPercent": 25,
+          "score": 75,
+          "weightedContribution": 18.75,
+          "explanation": "Market size (70), growth momentum (80), and demand urgency (75)."
+        },
+        {
+          "key": "competitive",
+          "label": "Competitive Advantage",
+          "weightPercent": 20,
+          "score": 58,
+          "weightedContribution": 11.6,
+          "explanation": "Differentiation (70), barriers to entry (60), and competitive headroom (40)."
+        },
+        {
+          "key": "customer",
+          "label": "Customer Demand",
+          "weightPercent": 20,
+          "score": 69,
+          "weightedContribution": 13.8,
+          "explanation": "Pain severity (80), willingness to pay (65), and acquisition ease (55)."
+        },
+        {
+          "key": "financial",
+          "label": "Financial Feasibility",
+          "weightPercent": 15,
+          "score": 64,
+          "weightedContribution": 9.6,
+          "explanation": "Unit economics, capital efficiency, margin potential, and base break-even (>24 months)."
+        },
+        {
+          "key": "technical",
+          "label": "Technical Feasibility",
+          "weightPercent": 10,
+          "score": 73,
+          "weightedContribution": 7.3,
+          "explanation": "MVP buildability (80), scalability (70), and dependency resilience (65)."
+        },
+        {
+          "key": "risk",
+          "label": "Risk Profile",
+          "weightPercent": 10,
+          "score": 58,
+          "weightedContribution": 5.8,
+          "explanation": "Higher score indicates lower overall risk (2 critical risks identified)."
+        }
+      ]
+    },
+    "committee": {
+      "verdict": "Promising but Needs Validation",
+      "committeeSummary": "SaathiCare addresses a genuine emotional need—elder safety—but the current analysis rests on several optimistic assumptions about market size, unit economics, regulatory clearance, and operational costs. While the subscription model and potential moat are attractive, the financial projections, technology timeline, and adoption barriers are insufficiently substantiated. A controlled pilot and deeper validation are required before committing significant capital.",
+      "argumentsInFavor": [
+        "Large addressable market for elder‑care services in India (TAM $51.9B) indicates macro‑level demand.",
+        "Subscription pricing aligns with emotional value of safety for working‑age children of seniors.",
+        "Preliminary unit economics show LTV/CAC > 3, suggesting a viable business model if assumptions hold.",
+        "Bundled hardware‑service offering can create switching costs and modest network effects with nurses.",
+        "Proprietary low‑power fall‑detection algorithm could differentiate from generic telehealth platforms."
+      ],
+      "argumentsAgainst": [
+        "SOM of $150M appears inconsistent with a $25/month price—implies ~6M active users, unrealistic for a tier‑2 city launch.",
+        "Year‑1 revenue projection ($15,042) conflicts with CAC and acquisition assumptions (13 customers/month).",
+        "Variable cost of $12/month seems to under‑price weekly nurse visits and device maintenance.",
+        "CAC of $150 is high relative to $25 ARPU; a 12‑month payback may strain cash flow.",
+        "Regulatory clearance for a medical‑grade wearable in India can add months and significant cost.",
+        "Technical timeline (14‑week MVP) is aggressive for hardware design, testing, and certification.",
+        "Adoption barriers—digital literacy, willingness of seniors to wear a band daily, and trust in accuracy—are not quantified.",
+        "Risk index (52) and critical risk count (2) are vague; no mitigation plan is detailed."
+      ],
+      "inconsistenciesFound": [
+        "SOM ($150M) vs. projected Year‑1 revenue ($15k) – scale mismatch.",
+        "CAC ($150) derived from $2,000 spend acquiring ~13 customers/month contradicts the stated acquisition rate.",
+        "Assumed variable cost ($12) does not plausibly cover weekly nurse visits and device logistics.",
+        "Churn assumption (5% monthly) yields LTV $500, yet high churn contradicts the notion of strong customer stickiness.",
+        "Technical complexity rating (6) and MVP timeline (14 weeks) are at odds with hardware regulatory requirements."
+      ],
+      "criticalUnresolvedQuestions": [
+        "What is the exact regulatory pathway (e.g., CDSCO classification) for the fall‑detection band and timeline for approval?",
+        "What is the true cost structure for weekly nurse visits in tier‑2 cities, and can it be subsidized to meet the $12 variable cost target?",
+        "How accurate is the fall‑detection algorithm in real‑world conditions (false‑positive/negative rates)?",
+        "What is the realistic CAC when targeting a fragmented senior market with limited digital channels?",
+        "What is the expected churn rate after the initial novelty period?",
+        "Can the startup secure exclusive partnerships with local nursing agencies, and what are the contractual terms?",
+        "How will data privacy compliance be ensured under Indian regulations (e.g., PDPB) without cameras?"
+      ],
+      "keyAssumptions": [
+        "Monthly churn will stabilize at 5% after launch.",
+        "Variable cost per user can be kept at $12/month inclusive of hardware amortization and nurse visits.",
+        "CAC will remain at $150 and can be recovered within 12 months.",
+        "The proprietary algorithm can be developed, validated, and certified within 14 weeks.",
+        "Target families are willing to pay $25/month for the bundled service.",
+        "Regulatory approval will not exceed 6 months and will not add >$30k to costs."
+      ],
+      "conditionsForSuccess": [
+        "Obtain medical device clearance before mass production.",
+        "Demonstrate fall‑detection accuracy >95% with <5% false alarms.",
+        "Secure cost‑effective contracts with local nursing agencies to meet the $12 variable cost target.",
+        "Achieve CAC < $100 through referral or community‑based marketing.",
+        "Maintain monthly churn below 2% after the first three months.",
+        "Ensure battery life of ≥7 days and reliable BLE connectivity in typical Indian households.",
+        "Build a robust data‑privacy framework compliant with Indian data protection laws."
+      ],
+      "recommendation": "Launch a limited‑scope pilot in Pune targeting 100 households, using a pre‑approved wearable prototype and a single nursing partner. Validate device accuracy, nurse logistics, CAC, churn, and regulatory hurdles. Only after meeting predefined KPIs should the startup seek additional funding to scale to other tier‑2 cities.",
+      "confidenceLevel": "Medium"
+    },
+    "report": {
+      "executiveSummary": "SaathiCare proposes a subscription‑based remote elder‑care service combining a fall‑detection wearable, weekly nurse visits, and a family monitoring app. The deterministic validation score is 67 (Promising) but the committee flags critical gaps in regulatory clearance, cost structure, CAC realism, and adoption barriers. A controlled pilot of 100 households in Pune is recommended to validate device accuracy, nurse logistics, customer acquisition cost, churn, and compliance before scaling.",
+      "businessModelAssessment": "The $25/month subscription yields an ARPU of $25 with a reported variable cost of $12/month, giving a 52% contribution margin and an LTV/CAC ratio of ~3.3 (CAC $150). However, the $12 variable cost appears optimistic for weekly nurse visits and device amortization, and the CAC estimate conflicts with the projected acquisition rate (13 customers/month). Cash‑flow risk is high due to a 12‑month payback period. The bundled hardware‑service model creates switching costs, but regulatory approval for a medical‑grade wearable and the high price sensitivity of tier‑2 seniors remain major uncertainties.",
+      "recommendedMvp": "A minimal viable product consisting of: (1) a low‑power, BLE‑enabled wristband with the proprietary fall‑detection algorithm; (2) a lightweight mobile/web dashboard for family members to view alerts, vitals, and medication adherence; (3) a scheduling module to coordinate weekly nurse visits. The MVP should focus on detection accuracy (>95% sensitivity, <5% false positives), battery life ≥7 days, and secure data transmission compliant with Indian data‑protection regulations.",
+      "swot": {
+        "strengths": [
+          {
+            "point": "Large addressable market",
+            "evidence": "TAM $51.9B for elder‑care services in India (Findings)"
+          },
+          {
+            "point": "Emotional value drives willingness to pay",
+            "evidence": "Target segment WTP $20‑30/month despite price sensitivity (Findings)"
+          },
+          {
+            "point": "Potential moat via proprietary algorithm and bundled service",
+            "evidence": "Moat description: low‑power fall‑detection, exclusive nurse partnerships, data‑privacy framework (Competitors)"
+          },
+          {
+            "point": "Healthy unit‑economics on paper",
+            "evidence": "LTV/CAC ~3.3, contribution margin 52% (Financial)"
+          }
+        ],
+        "weaknesses": [
+          {
+            "point": "Questionable variable cost assumptions",
+            "evidence": "Variable cost $12/month may not cover weekly nurse visits (Financial, ArgumentsAgainst)"
+          },
+          {
+            "point": "High CAC relative to ARPU",
+            "evidence": "CAC $150 leads to 12‑month payback, cash‑flow risk (Financial, ArgumentsAgainst)"
+          },
+          {
+            "point": "Regulatory and certification timeline unclear",
+            "evidence": "Technical risks list regulatory approvals; no clear pathway (Technical, CriticalUnresolvedQuestions)"
+          },
+          {
+            "point": "Adoption barriers: digital literacy & device wearability",
+            "evidence": "Customer barriers include digital literacy, willingness to wear band daily (Customer)"
+          }
+        ],
+        "opportunities": [
+          {
+            "point": "Growing demand for remote health monitoring in tier‑2 cities",
+            "evidence": "Large SAM $15.6B and unmet elder‑care needs (Market)"
+          },
+          {
+            "point": "Partnerships with local nursing agencies can reduce variable costs",
+            "evidence": "Moat includes exclusive nursing partnerships (Competitors)"
+          },
+          {
+            "point": "Referral‑based community marketing can lower CAC",
+            "evidence": "Condition for success: achieve CAC < $100 via referral (ConditionsForSuccess)"
+          },
+          {
+            "point": "Data‑privacy‑first positioning differentiates from camera‑based solutions",
+            "evidence": "Moat emphasizes privacy framework avoiding cameras (Competitors)"
+          }
+        ],
+        "threats": [
+          {
+            "point": "Established telehealth platforms and hospital home‑care programs",
+            "evidence": "Barriers: competition from established telehealth (Market)"
+          },
+          {
+            "point": "Regulatory delays or rejections in India (CDSCO)",
+            "evidence": "Critical unresolved question on regulatory pathway (CriticalUnresolvedQuestions)"
+          },
+          {
+            "point": "Potential high churn if device accuracy or nurse service is unsatisfactory",
+            "evidence": "Churn assumption 5% may be optimistic; high churn reduces LTV (ArgumentsAgainst)"
+          },
+          {
+            "point": "Supply chain constraints for hardware production",
+            "evidence": "Technical risk: dependence on third‑party cloud services and hardware certification (Technical)"
+          }
+        ]
+      },
+      "actionPlan30Days": [
+        {
+          "week": 1,
+          "theme": "Regulatory & Partnership Foundations",
+          "tasks": [
+            {
+              "task": "Map CDSCO classification and initiate pre‑submission for fall‑detection band",
+              "priority": "High",
+              "expectedOutcome": "Clear regulatory pathway and timeline",
+              "metric": "Regulatory roadmap document completed",
+              "dependency": "None"
+            },
+            {
+              "task": "Identify and negotiate pilot agreement with one local nursing agency in Pune",
+              "priority": "High",
+              "expectedOutcome": "Signed MoU covering service rates",
+              "metric": "MoU signed",
+              "dependency": "None"
+            },
+            {
+              "task": "Conduct cost breakdown for weekly nurse visits and device amortization",
+              "priority": "Medium",
+              "expectedOutcome": "Validated variable cost model",
+              "metric": "Detailed cost model spreadsheet",
+              "dependency": "None"
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "theme": "Prototype Development & Compliance",
+          "tasks": [
+            {
+              "task": "Build first hardware prototype with low‑power fall‑detection algorithm",
+              "priority": "High",
+              "expectedOutcome": "Functional wearable for bench testing",
+              "metric": "Prototype ready for lab validation",
+              "dependency": "Regulatory roadmap"
+            },
+            {
+              "task": "Implement basic data‑encryption and consent flow to meet PDPB requirements",
+              "priority": "Medium",
+              "expectedOutcome": "Privacy‑by‑design compliance checklist",
+              "metric": "Compliance checklist approved",
+              "dependency": "None"
+            },
+            {
+              "task": "Set up minimal backend (Firebase) for alert routing and app dashboard",
+              "priority": "Medium",
+              "expectedOutcome": "Backend ready for pilot integration",
+              "metric": "Backend API endpoints functional",
+              "dependency": "None"
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "theme": "Pilot Recruitment & Marketing Test",
+          "tasks": [
+            {
+              "task": "Design referral‑based outreach script targeting working professionals in Pune",
+              "priority": "High",
+              "expectedOutcome": "Recruitment funnel with projected CAC < $100",
+              "metric": "Cost per acquired pilot household",
+              "dependency": "Cost breakdown"
+            },
+            {
+              "task": "Enroll 100 households for pilot (10% of target) and obtain consent",
+              "priority": "High",
+              "expectedOutcome": "Pilot cohort ready",
+              "metric": "Number of signed up households",
+              "dependency": "MoU with nursing agency"
+            },
+            {
+              "task": "Train nursing partner on SOPs for weekly visits and data capture",
+              "priority": "Medium",
+              "expectedOutcome": "Standardized visit protocol",
+              "metric": "Training completion certificate",
+              "dependency": "MoU"
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "theme": "Pilot Launch & Data Collection",
+          "tasks": [
+            {
+              "task": "Deploy wearables to pilot households and activate app dashboards",
+              "priority": "High",
+              "expectedOutcome": "Live monitoring in 100 homes",
+              "metric": "% of households with active devices",
+              "dependency": "Prototype ready"
+            },
+            {
+              "task": "Collect device accuracy data (falls, false alarms) for 2 weeks",
+              "priority": "High",
+              "expectedOutcome": "Preliminary detection performance metrics",
+              "metric": "Sensitivity & false‑positive rate",
+              "dependency": "Wearable deployment"
+            },
+            {
+              "task": "Track weekly nurse visit adherence and cost per visit",
+              "priority": "Medium",
+              "expectedOutcome": "Real variable cost figures",
+              "metric": "Average cost per visit",
+              "dependency": "Nurse training"
+            }
+          ]
+        }
+      ],
+      "roadmap90Days": [
+        {
+          "phase": "Pilot Execution & Validation",
+          "timeframe": "Month 1 (Weeks 1‑4)",
+          "milestones": [
+            "Regulatory pathway defined",
+            "MOU with nursing agency signed",
+            "Prototype built",
+            "100‑household pilot launched"
+          ]
+        },
+        {
+          "phase": "Data Analysis & Iteration",
+          "timeframe": "Month 2",
+          "milestones": [
+            "Device accuracy ≥95% sensitivity",
+            "Variable cost per user ≤ $12 confirmed",
+            "CAC measured < $100",
+            "Churn after 4 weeks <5%"
+          ]
+        },
+        {
+          "phase": "Scale Preparation",
+          "timeframe": "Month 3",
+          "milestones": [
+            "Regulatory submission filed",
+            "Manufacturing partner onboarded",
+            "Marketing playbook refined",
+            "Funding bridge secured based on pilot KPIs"
+          ]
+        }
+      ],
+      "experiments": [
+        {
+          "id": "EXP-001",
+          "title": "Fall‑Detection Accuracy Test",
+          "objective": "Validate that the wearable detects real falls with >95% sensitivity and <5% false positives in home environments.",
+          "hypothesis": "The proprietary algorithm will achieve ≥95% sensitivity and ≤5% false‑positive rate during everyday use.",
+          "method": "Deploy 30 devices in controlled senior homes; simulate 20 fall events and record all alerts over 4 weeks; compare with ground‑truth video verification.",
+          "targetAudience": "Seniors aged 65‑80 living independently in Pune",
+          "duration": "4 weeks",
+          "successMetric": "Sensitivity ≥95% AND false‑positive rate ≤5%",
+          "expectedResult": "Algorithm meets thresholds, supporting regulatory clearance and market confidence.",
+          "estimatedCost": "$4,500 (devices, staff time, verification equipment)",
+          "status": "Suggested"
+        },
+        {
+          "id": "EXP-002",
+          "title": "CAC & Referral Marketing Pilot",
+          "objective": "Determine the true customer acquisition cost using community‑based referral incentives.",
+          "hypothesis": "Referral incentives will reduce CAC to <$100 per household.",
+          "method": "Run two parallel campaigns: (A) digital ads ($2,000 budget) and (B) referral program offering 1 month free for each successful sign‑up. Track acquisition numbers and costs over 6 weeks.",
+          "targetAudience": "Working‑age children of seniors in Pune",
+          "duration": "6 weeks",
+          "successMetric": "Average CAC across both channels ≤ $100",
+          "expectedResult": "Referral channel outperforms digital ads, informing go‑to‑market strategy.",
+          "estimatedCost": "$3,200 (ad spend + referral discounts)",
+          "status": "Suggested"
+        },
+        {
+          "id": "EXP-003",
+          "title": "Nurse Service Cost & Quality Validation",
+          "objective": "Confirm that weekly nurse visits can be delivered at ≤ $12/month per user while maintaining service quality.",
+          "hypothesis": "Partnering with a single local agency will keep per‑visit cost ≤ $3, achieving the $12 variable cost target.",
+          "method": "Negotiate fixed-rate contract with agency; monitor actual time spent, travel costs, and any additional expenses for 100 pilot households over 4 weeks; collect satisfaction surveys from seniors and families.",
+          "targetAudience": "Pilot households in Pune",
+          "duration": "4 weeks",
+          "successMetric": "Average cost per user ≤ $12/month and satisfaction score ≥4/5",
+          "expectedResult": "Cost target met, validating financial model; high satisfaction indicates low churn risk.",
+          "estimatedCost": "$1,800 (agency fees, survey incentives)",
+          "status": "Suggested"
+        }
+      ]
+    }
+  },
+  "error": null
+}

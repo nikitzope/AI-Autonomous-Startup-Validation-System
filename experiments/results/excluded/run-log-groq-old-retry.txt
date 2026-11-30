@@ -1,0 +1,2 @@
+[1/1] foodtech-surplus run 1: running... 83s, status=partial, score=45, failed=[financial]
+Finished. Now run: node experiments/analyze.mjs

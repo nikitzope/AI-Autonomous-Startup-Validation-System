@@ -16,14 +16,21 @@ export function calculateScenarioProjection(
   const projections: MonthlyProjectionPoint[] = [];
   let activeCustomers = Math.max(0, assumptions.initialMonthlyCustomers);
   let cumulativeCashFlow = -Math.max(0, assumptions.initialInvestment);
+  // Cash actually available to the business: the initial investment plus every month's net result.
+  let cashOnHand = Math.max(0, assumptions.initialInvestment);
   let breakEvenMonth: number | null = null;
-  let cashDepletionMonth: number | null = null;
+  let paybackMonth: number | null = null;
+  let cashRunwayMonths: number | null = null;
 
   const netMonthlyGrowthRate =
     (assumptions.monthlyCustomerGrowthRate - assumptions.monthlyChurnRate) / 100;
 
   for (let m = 1; m <= months; m++) {
+    // Month 1: all starting customers are new. Later: gross new sign-ups from the growth rate.
+    let newCustomers = activeCustomers;
     if (m > 1) {
+      newCustomers =
+        activeCustomers * (Math.max(0, assumptions.monthlyCustomerGrowthRate) / 100);
       activeCustomers = Math.max(
         0,
         activeCustomers * (1 + netMonthlyGrowthRate)
@@ -31,7 +38,7 @@ export function calculateScenarioProjection(
     }
 
     const roundedCustomers = Math.round(activeCustomers);
-    const revenue = computeMonthlyRevenue(activeCustomers, assumptions);
+    const revenue = computeMonthlyRevenue(activeCustomers, assumptions, newCustomers);
     const variableCosts =
       activeCustomers * Math.max(0, assumptions.variableCostPerCustomer);
     const fixedCosts =
@@ -42,13 +49,19 @@ export function calculateScenarioProjection(
     const netProfit = revenue - expenses;
 
     cumulativeCashFlow += netProfit;
+    cashOnHand += netProfit;
 
-    if (breakEvenMonth === null && netProfit >= 0 && m > 0) {
+    // Operating break-even: first month in which revenue covers all monthly costs.
+    if (breakEvenMonth === null && netProfit >= 0) {
       breakEvenMonth = m;
     }
-
-    if (cashDepletionMonth === null && cumulativeCashFlow < 0 && netProfit < 0) {
-      // Track when cash goes negative if starting with initialInvestment
+    // Payback: first month in which cumulative profits have recovered the initial investment.
+    if (paybackMonth === null && cumulativeCashFlow >= 0) {
+      paybackMonth = m;
+    }
+    // Runway: first month in which the business runs out of cash.
+    if (cashRunwayMonths === null && cashOnHand <= 0) {
+      cashRunwayMonths = m;
     }
 
     projections.push({
@@ -87,30 +100,6 @@ export function calculateScenarioProjection(
       ? Math.round((m12.grossProfit / m12.revenue) * 100)
       : 0;
 
-  // Cash runway: how many months initialInvestment lasts given initial burn rate
-  const m1Burn = m1.expenses - m1.revenue;
-  let cashRunwayMonths: number | null = null;
-  if (m1Burn <= 0) {
-    cashRunwayMonths = null; // Profitable / cash-flow positive from M1
-  } else {
-    // Simulate cash remaining starting from initialInvestment
-    let cash = Math.max(0, assumptions.initialInvestment);
-    let runway = 0;
-    for (const p of projections) {
-      cash += p.netProfit;
-      runway += 1;
-      if (cash <= 0) {
-        cashRunwayMonths = runway;
-        break;
-      }
-    }
-    if (cash > 0) {
-      cashRunwayMonths = Math.round(
-        assumptions.initialInvestment / Math.max(1, m1Burn)
-      );
-    }
-  }
-
   return {
     scenario,
     assumptions,
@@ -123,32 +112,56 @@ export function calculateScenarioProjection(
     breakEvenMonth,
     breakEvenCustomers,
     cashRunwayMonths,
+    paybackMonth,
     projections,
   };
 }
 
+/** Share of Freemium users assumed to pay for the Pro tier. */
+export const FREEMIUM_PAID_SHARE = 0.25;
+
+function commissionPerCustomer(assumptions: FinancialAssumptions): number {
+  return (
+    Math.max(0, assumptions.averageOrderValue) *
+    Math.max(0, assumptions.ordersPerCustomerPerMonth) *
+    (Math.max(0, assumptions.commissionRatePercent) / 100)
+  );
+}
+
+/**
+ * Average monthly revenue from one customer.
+ * - Subscription: productPrice per month.
+ * - Marketplace Commission: commission on that customer's monthly orders.
+ * - Freemium + Pro: productPrice × FREEMIUM_PAID_SHARE (blended across free and paying users).
+ * - Hybrid: subscription (productPrice) plus marketplace commission.
+ * - One-Time: productPrice paid once, by new customers only (see computeMonthlyRevenue).
+ */
 export function computeRevenuePerCustomer(
   assumptions: FinancialAssumptions
 ): number {
-  if (assumptions.revenueModel === "Marketplace Commission") {
-    return (
-      Math.max(0, assumptions.averageOrderValue) *
-      Math.max(0, assumptions.ordersPerCustomerPerMonth) *
-      (Math.max(0, assumptions.commissionRatePercent) / 100)
-    );
+  const price = Math.max(0, assumptions.productPrice);
+  switch (assumptions.revenueModel) {
+    case "Marketplace Commission":
+      return commissionPerCustomer(assumptions);
+    case "Freemium + Pro":
+      return price * FREEMIUM_PAID_SHARE;
+    case "Hybrid":
+      return price + commissionPerCustomer(assumptions);
+    default:
+      return price;
   }
-  if (assumptions.revenueModel === "Freemium + Pro") {
-    // Assumes ~15% paid conversion blended if price is pro tier, or direct ARPU
-    return Math.max(0, assumptions.productPrice) * 0.25;
-  }
-  return Math.max(0, assumptions.productPrice);
 }
 
 export function computeMonthlyRevenue(
-  customers: number,
-  assumptions: FinancialAssumptions
+  activeCustomers: number,
+  assumptions: FinancialAssumptions,
+  newCustomers: number = activeCustomers
 ): number {
-  return customers * computeRevenuePerCustomer(assumptions);
+  if (assumptions.revenueModel === "One-Time") {
+    // A one-time purchase is paid once, so only customers acquired this month pay.
+    return newCustomers * Math.max(0, assumptions.productPrice);
+  }
+  return activeCustomers * computeRevenuePerCustomer(assumptions);
 }
 
 export function generateAllScenarios(base: FinancialAssumptions): {

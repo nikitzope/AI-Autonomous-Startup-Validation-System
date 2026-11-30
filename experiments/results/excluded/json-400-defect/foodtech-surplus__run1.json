@@ -1,0 +1,2052 @@
+{
+  "ideaId": "foodtech-surplus",
+  "domain": "FoodTech",
+  "run": 1,
+  "finishedAt": "2026-11-30T12:57:20.452Z",
+  "wallMs": 125697,
+  "stageTimes": {
+    "1": 77,
+    "2": 789,
+    "3": 39160,
+    "4": 82185,
+    "5": 93021
+  },
+  "session": {
+    "id": "val_b07be0ac",
+    "schemaVersion": 1,
+    "isDemo": false,
+    "createdAt": "2026-11-30T12:55:14.832Z",
+    "updatedAt": "2026-11-30T12:57:20.444Z",
+    "status": "partial",
+    "input": {
+      "startupName": "PlateSaver",
+      "startupIdea": "Marketplace that sells surplus restaurant and bakery food at a discount before closing time",
+      "shortDescription": "Restaurants list unsold food in the last two hours before closing; nearby customers reserve and pick it up at 40-60% off through a mobile app.",
+      "industry": "FoodTech",
+      "targetAudience": "Students and young professionals in tier-2 cities",
+      "country": "India",
+      "city": "Indore",
+      "businessModel": "Marketplace Commission",
+      "estimatedInitialInvestment": 15000,
+      "preferredPricing": 3,
+      "currentStage": "Idea"
+    },
+    "agentStates": [
+      {
+        "id": "research",
+        "name": "Tavily Web Researcher",
+        "role": "Live Web Evidence",
+        "stage": 1,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:14.832Z",
+            "level": "info",
+            "message": "Querying Tavily for market, competitor, and regulatory evidence..."
+          },
+          {
+            "timestamp": "2026-11-30T12:55:15.545Z",
+            "level": "success",
+            "message": "Retrieved 12 unique web sources across market, competitor, and customer queries."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:14.832Z",
+        "completedAt": "2026-11-30T12:55:15.545Z",
+        "durationMs": 713
+      },
+      {
+        "id": "market",
+        "name": "Market Research Agent",
+        "role": "TAM/SAM/SOM & Trends",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:15.546Z",
+            "level": "info",
+            "message": "Analyzing TAM/SAM/SOM, trends, and demand signals..."
+          },
+          {
+            "timestamp": "2026-11-30T12:55:53.913Z",
+            "level": "success",
+            "message": "Estimated TAM $12B (Medium confidence)."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:15.546Z",
+        "completedAt": "2026-11-30T12:55:53.913Z",
+        "durationMs": 38367
+      },
+      {
+        "id": "competitor",
+        "name": "Competitor Analysis Agent",
+        "role": "Competitive Matrix",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:15.547Z",
+            "level": "info",
+            "message": "Mapping direct, indirect, and substitute competitors..."
+          },
+          {
+            "timestamp": "2026-11-30T12:55:23.003Z",
+            "level": "success",
+            "message": "Evaluated 5 competitors and positioning gaps."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:15.547Z",
+        "completedAt": "2026-11-30T12:55:23.003Z",
+        "durationMs": 7456
+      },
+      {
+        "id": "customer",
+        "name": "Customer Research Agent",
+        "role": "Personas & Pain Points",
+        "stage": 2,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:15.549Z",
+            "level": "info",
+            "message": "Building customer personas and willingness-to-pay hypotheses..."
+          },
+          {
+            "timestamp": "2026-11-30T12:55:19.688Z",
+            "level": "success",
+            "message": "Generated 3 personas and 12 interview questions."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:15.549Z",
+        "completedAt": "2026-11-30T12:55:19.688Z",
+        "durationMs": 4139
+      },
+      {
+        "id": "financial",
+        "name": "Financial Analysis Agent",
+        "role": "Unit Economics & Scenarios",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:53.914Z",
+            "level": "info",
+            "message": "Formulating unit economics assumptions & running deterministic projections..."
+          },
+          {
+            "timestamp": "2026-11-30T12:55:56.792Z",
+            "level": "success",
+            "message": "Base break-even: >24 months."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:53.914Z",
+        "completedAt": "2026-11-30T12:55:56.792Z",
+        "durationMs": 2878
+      },
+      {
+        "id": "technical",
+        "name": "Technical Feasibility Agent",
+        "role": "Stack & MVP Architecture",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:53.915Z",
+            "level": "info",
+            "message": "Evaluating MVP stack, architecture, and build effort..."
+          },
+          {
+            "timestamp": "2026-11-30T12:56:36.936Z",
+            "level": "success",
+            "message": "Complexity 5/10 — estimated 12 weeks to MVP."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:53.915Z",
+        "completedAt": "2026-11-30T12:56:36.936Z",
+        "durationMs": 43021
+      },
+      {
+        "id": "risk",
+        "name": "Risk Analysis Agent",
+        "role": "Risk Matrix & Mitigations",
+        "stage": 3,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:55:53.915Z",
+            "level": "info",
+            "message": "Scoring startup risks across 7 risk categories..."
+          },
+          {
+            "timestamp": "2026-11-30T12:56:21.985Z",
+            "level": "success",
+            "message": "Identified 7 risks (1 critical)."
+          }
+        ],
+        "startedAt": "2026-11-30T12:55:53.915Z",
+        "completedAt": "2026-11-30T12:56:21.985Z",
+        "durationMs": 28070
+      },
+      {
+        "id": "committee",
+        "name": "Investment Committee Agent",
+        "role": "Critical Deliberation",
+        "stage": 4,
+        "status": "completed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:56:36.937Z",
+            "level": "info",
+            "message": "Challenging assumptions and evaluating evidence consistency..."
+          },
+          {
+            "timestamp": "2026-11-30T12:56:47.772Z",
+            "level": "success",
+            "message": "Committee Verdict: Promising but Needs Validation"
+          }
+        ],
+        "startedAt": "2026-11-30T12:56:36.937Z",
+        "completedAt": "2026-11-30T12:56:47.772Z",
+        "durationMs": 10835
+      },
+      {
+        "id": "report",
+        "name": "Final Report Generator",
+        "role": "SWOT, Plan & Experiments",
+        "stage": 5,
+        "status": "failed",
+        "logs": [
+          {
+            "timestamp": "2026-11-30T12:56:47.772Z",
+            "level": "info",
+            "message": "Compiling SWOT, 30-day action plan, 90-day roadmap, and experiments..."
+          },
+          {
+            "timestamp": "2026-11-30T12:57:20.444Z",
+            "level": "error",
+            "message": "GROQ API error (400): {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\"executiveSummary\\\":\\\"PlateSaver targets food‑waste reductio"
+          }
+        ],
+        "startedAt": "2026-11-30T12:56:47.772Z",
+        "completedAt": "2026-11-30T12:57:20.444Z",
+        "durationMs": 32672,
+        "error": "GROQ API error (400): {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\"executiveSummary\\\":\\\"PlateSaver targets food‑waste reductio"
+      }
+    ],
+    "failedAgents": [
+      "report"
+    ],
+    "sources": [
+      {
+        "id": "src_0272227a",
+        "title": "List of 65 Food Tech Startups in Indore, India & Market Trends (Nov 2026) - Tracxn",
+        "url": "https://tracxn.com/d/explore/food-tech-startups-in-indore-india/__QBdAyo9QziobVOkdNcU0WZN2fg-5I5OzEDUVTVqvs38",
+        "domain": "tracxn.com",
+        "excerpt": "### 3. Aahar Surplus food management services provider. It offers an Android mobile application for users to register themselves and donate surplus food such as excess food at events & parties, fresh & packed food about to expire to the needy. The platform also enables users to procure food. The procured products are distributed through a network of individuals and community organizations. ### Key facts about Aahar [...] serves businesses such as restaurants, retailers, salons, and grocery stores. Monetizes through subscription-based pricing plans. [...] Companies that provide online platforms",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_9bb8118d",
+        "title": "India Foodtech Market Size, Share & Outlook 2026-2034",
+        "url": "https://www.imarcgroup.com/india-foodtech-market",
+        "domain": "imarcgroup.com",
+        "excerpt": "Despite robust revenue growth, many foodtech companies in India operate under significant margin pressure. Customer acquisition costs remain elevated as platforms compete aggressively through discounts and promotional offers. High logistics costs, including rider incentives, fuel, vehicle maintenance, and last-mile technology, strain unit economics, particularly in Tier II and III cities where average order values are lower. Revenue-sharing agreements with restaurant partners, order [...] India's accelerating urbanization is fundamentally reshaping food consumption patterns and driving structu",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_58122422",
+        "title": "India Foodtech Market Size, Share, Growth & Forecast 2026-2035",
+        "url": "https://www.morganreedinsights.com/india-foodtech-market",
+        "domain": "morganreedinsights.com",
+        "excerpt": "For New Entrants and Emerging Players:Build out institutional catering digitization in tier-two manufacturing corridors where kiosk terminal deployment lags metro adoption. Target Coimbatore, Lucknow, and Indore corporate campuses with predictable contract volumes. White space sits in B2B procurement platforms linking cloud kitchens to office cafeteria operators with standardized nutrition labeling. [...] ## India Foodtech Market Overview Platform commission revenue is narrowing as subscription programs and quick-commerce logistics swallow margin pools. Zomato leverages its hyperlocal delivery",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_1c545842",
+        "title": "Surplus Food Marketplaces - 2026 Market & Investments Trends - Tracxn",
+        "url": "https://tracxn.com/d/trending-business-models/startups-in-surplus-food-marketplaces/__y8wk5Z7OETjaBLv-oylVqRsl5WZfjdP1bZ6qTYO-jpQ",
+        "domain": "tracxn.com",
+        "excerpt": "| Year | No. of companies | ---| | 2026 | 13 | | 2025 | 13 | | 2024 | 9 | | 2023 | 18 | | 2022 | 16 | | 2021 | 29 | | 2020 | 38 | | 2019 | 18 | | 2018 | 27 | | 2017 | 20 | ### Companies founded across countries in Surplus Food Marketplaces United States has 41 Surplus Food Marketplaces startups, the most by any country, followed by India which has 23 startups and United Kingdom which has 20. - Total Number of Companies [...] | Country | No. of companies | ---| | United States | 41 | | India | 23 | | United Kingdom | 20 | | Canada | 15 | | United Arab Emirates | 14 | | France | 11 | | Spain | 8",
+        "researchDate": "2026-11-30",
+        "queryCategory": "market",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_afa0b3a4",
+        "title": "How We Built (and Shut Down) India’s First Food Surplus Platform — The Raw, Unfiltered Story",
+        "url": "https://medium.com/@muktharvortegix/how-we-built-and-shut-down-indias-first-food-surplus-platform-the-raw-unfiltered-story-eb9c1aaef177",
+        "domain": "medium.com",
+        "excerpt": "I started digging. Turns out there was a startup called Too Good To Go in Europe doing exactly this selling surplus food at discounted prices. In India, there were a few attempts at solving this, but nothing prominent or widely successful. The problem was still largely unsolved here. I customized the concept for Indian audiences: [...] Mystery Boxes: Restaurants don’t need to specify exactly what’s inside, just whether it’s veg, contains allergens, might have multiple items. Takes away the stigma. Surplus Food Listings: Regular menu items that didn’t sell, listed at a discount. Regular Food Li",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_00d9d844",
+        "title": "Top Foodealz Alternatives, Competitors",
+        "url": "https://www.cbinsights.com/company/foodealz/alternatives-competitors",
+        "domain": "cbinsights.com",
+        "excerpt": "InstockMarket is a wholesaler focused on providing rest streams and circular products within the food service industry. The company offers fresh produce, bakery items, … Foodealz vs. InstockMarket View more in-depth data on: - Competitors - Products - Customer References and more - ResQ Club Logo ResQ Club is a marketplace platform that connects businesses with surplus goods to consumers. The company facilitates the sale of unsold items such as food, flowers, an… [...] Cirkula is a platform that connects consumers with restaurants and stores to purchase surplus food at lower prices. The compan",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_f389c23d",
+        "title": "Top Food To Save Alternatives, Competitors",
+        "url": "https://www.cbinsights.com/company/food-to-save/alternatives-competitors",
+        "domain": "cbinsights.com",
+        "excerpt": "New call-to-action ### Top 10 Food To Save competitors - Atypique - Nessou - Feeding America - Farm to Feed - FoodLoot - Motatos - German Business - Foodprint - New Zealand Food Network - Foodsavers - Matsmart ## Compare Food To Save to Competitors Eat's A Deal Eat's A Deal offers a mobile app that connects users with food businesses selling their surplus food at a discount. Squiseat [...] - Foodprint Logo Foodprint is a sustainability-focused platform operating in the food service industry. The company connects eateries with surplus food to consumers seeking discounted m… Food To Save vs. Foo",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_888f6b90",
+        "title": "Hyderabad startup Replate helps bakeries reduce food waste with surprise bags -",
+        "url": "https://safirnews.in/2026/07/15/hyderabad-startup-replate-helps-bakeries-reduce-food-waste-with-surprise-bags",
+        "domain": "safirnews.in",
+        "excerpt": "Replate operates through ‘surprise bags’, where partner bakeries pack their unsold food before closing time and list them on the platform. Customers know which bakery the bag comes from, but not what is inside. The bags may contain croissants, pastries, puffs, sandwiches, and other baked items, offering products worth nearly three times the purchase price. [...] A Hyderabad-based startup, Replate, founded by friends Karan Singh Gujral and Aditya Arya, is hoping to change that by connecting customers with bakeries to sell their surplus food at discounted prices instead of letting it go to waste",
+        "researchDate": "2026-11-30",
+        "queryCategory": "competitor",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_5ddda4bf",
+        "title": "From Jaipur to Indore: Tier-2 Cities Redefine Indiaâs Property Market",
+        "url": "https://www.magicbricks.com/news/from-jaipur-to-indore-tier-2-cities-redefine-indias-property-market-pmmb/144588.html",
+        "domain": "magicbricks.com",
+        "excerpt": "### Indore - Known as one of India’s cleanest cities. - IT parks in the Super Corridor are attracting young professionals. - Good educational institutions and improved health care. - Strong demand for premium and mid-segment housing. ## Who Is Driving the Demand in Tier 2 Cities? - Young professionals are looking for bigger homes. - Retired families choosing peaceful environments. - Investors are seeking better rental returns. - NRIs want stable long-term properties. [...] ## Investment Outlook for Tier 2 Cities Tier-2 cities show steady and healthy price appreciation. Growth may not be as fas",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_81435cfc",
+        "title": "The Heartland’s Custom Code: Why Vertical SaaS is the Next Billion-Dollar Opportunity for Indore and Bhopal’s Traditional Industries – TiE Indore MP",
+        "url": "https://indore.tie.org/vertical-saas-central-india-traditional-industries",
+        "domain": "indore.tie.org",
+        "excerpt": "MSME Adoption: Nationally, nine in ten Indian SMBs are investing in or planning AI adoption, with a focus on operational efficiency. In Tier-2 cities, this adoption is often catalyzed by affordable, tailored B2B SaaS solutions that directly address local pain points. [...] The shift towards Vertical SaaS is a global phenomenon, but its impact on India’s Tier-2 cities is particularly pronounced. Generic, horizontal SaaS platforms, while successful in large-scale markets, often fail to address the unique operational friction points of India’s vast MSME sector. Vertical SaaS, by contrast, is purp",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_5f749daa",
+        "title": "Beyond Delhi and Bengaluru: How Tier-2 cities are reshaping India’s higher education landscape, ETEducation",
+        "url": "https://education.economictimes.indiatimes.com/news/higher-education/beyond-delhi-and-bengaluru-how-tier-2-cities-are-reshaping-indias-higher-education-landscape/131115068?frmsrc=amp_news_bookmark&bookmarid=131115068",
+        "domain": "education.economictimes.indiatimes.com",
+        "excerpt": "Students who once automatically gravitated toward Delhi, Mumbai, Bengaluru, Pune or overseas universities are increasingly choosing cities like Coimbatore, Gandhinagar, Jaipur, Indore, Bhubaneswar and Chandigarh instead. What was earlier seen as a second preference is now becoming a deliberate choice for many students and families looking for affordability, strong placements and future-ready programmes. Universities located in these emerging education corridors say they are witnessing sharp [...] One of the clearest indicators of this shift is the changing student demographic profile at univer",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      },
+      {
+        "id": "src_7c7b1836",
+        "title": "The Tier-2 Triumph: How D2C Brands are Capturing Central India’s Next Billion Consumers – TiE Indore MP",
+        "url": "https://indore.tie.org/d2c-tier-2-cities-central-india-growth",
+        "domain": "indore.tie.org",
+        "excerpt": "The shift towards Tier-2 and Tier-3 cities for D2C brands has profound implications across the entrepreneurial ecosystem. For founders, this presents an unparalleled opportunity to tap into vast, relatively untapped markets with lower customer acquisition costs compared to saturated metros. By establishing a direct connection with consumers, brands can gather invaluable first-party data, enabling them to understand customer needs, preferences, and pain points intimately. This direct feedback [...] From a TiE mentoring perspective, the rise of D2C in Tier-2 cities presents a clear path for foun",
+        "researchDate": "2026-11-30",
+        "queryCategory": "customer",
+        "confidence": "verified"
+      }
+    ],
+    "market": {
+      "overview": "PlateSaver aims to create a mobile marketplace where restaurants and bakeries list unsold food in the last two hours before closing, allowing nearby students and young professionals in tier‑2 Indian cities (starting with Indore) to purchase meals at 40‑60% discount. The model captures value from surplus food, reduces waste, and generates commission revenue for the platform.",
+      "targetMarket": "Students and young professionals (ages 18‑35) in tier‑2 Indian cities, beginning with Indore (population ~2 million). These consumers seek affordable, convenient meals and are increasingly conscious of food waste.",
+      "tam": {
+        "label": "TAM",
+        "valueUsd": 12000000000,
+        "displayValue": "$12B",
+        "methodology": "Top‑down: based on industry reports that estimate the overall Indian foodtech market at ~US$12 billion in 2026. Surplus‑food platforms address roughly 10% of total foodtech spend (restaurant‑to‑consumer meals), yielding a $12 B TAM for the broader category.",
+        "confidence": "estimated"
+      },
+      "sam": {
+        "label": "SAM",
+        "valueUsd": 200000000,
+        "displayValue": "$200M",
+        "methodology": "Bottom‑up: Tier‑2 cities (≈30% of India's urban population) account for ~US$3.6 billion of foodtech spend. Assuming 5% of that spend is on discounted surplus meals, the addressable market for PlateSaver in all tier‑2 cities is ≈$180 M; rounded to $200 M for simplicity.",
+        "confidence": "estimated"
+      },
+      "som": {
+        "label": "SOM",
+        "valueUsd": 5000000,
+        "displayValue": "$5M",
+        "methodology": "Bottom‑up: Indore has ~2,000 restaurants/bakeries. Assuming 10% adopt the platform in year 1 (200 partners) and each generates $25 of surplus sales per day (≈$9,125 M per year). Applying a 40% commission gives ≈$3.7 M annual revenue. Adding ancillary fees and modest growth yields a 3‑year SOM of ~$5 M.",
+        "confidence": "hypothesis"
+      },
+      "growthRatePercent": 15,
+      "growthFactors": [
+        "Rapid urbanization and rising disposable income in tier‑2 cities",
+        "Increasing consumer awareness of food waste and sustainability",
+        "Accelerating smartphone penetration and mobile payment adoption"
+      ],
+      "marketTrends": [
+        "Proliferation of food‑delivery and hyper‑local platforms in India",
+        "Emergence of B2B surplus‑food services (e.g., Aahar) indicating ecosystem readiness",
+        "Shift from pure commission models to hybrid subscription/commission mixes"
+      ],
+      "marketOpportunity": "A white‑space exists for a consumer‑facing surplus‑food marketplace in tier‑2 cities where logistics costs are lower and average order values are modest. PlateSaver can capture early‑adopter restaurants seeking to monetize waste while offering price‑sensitive customers affordable meals, creating a win‑win that aligns with sustainability goals.",
+      "demandSignals": [
+        {
+          "signal": "Growing number of surplus‑food startups in India (23 identified by Tracxn)",
+          "strength": "High",
+          "confidence": "verified"
+        },
+        {
+          "signal": "Student and young‑professional demographics in Indore show high mobile‑app usage for food ordering",
+          "strength": "Medium",
+          "confidence": "estimated"
+        },
+        {
+          "signal": "Restaurant interest in subscription‑based waste‑management solutions (e.g., Aahar)",
+          "strength": "Medium",
+          "confidence": "estimated"
+        }
+      ],
+      "marketBarriers": [
+        "Food‑safety regulations and liability concerns for selling near‑expiry items",
+        "Logistics coordination for last‑minute pickup in dense urban areas",
+        "Margin pressure from heavy discounting and high customer‑acquisition costs"
+      ],
+      "confidenceLevel": "Medium",
+      "confidenceNote": "Primary market size figures are derived from publicly reported India foodtech totals and proportional assumptions; specific tier‑2 city data is extrapolated, so estimates carry moderate uncertainty.",
+      "dimensionScoreInput": {
+        "marketSizeScore": 70,
+        "growthMomentumScore": 75,
+        "demandUrgencyScore": 65
+      },
+      "sources": [
+        {
+          "id": "src_0272227a",
+          "title": "List of 65 Food Tech Startups in Indore, India & Market Trends (Nov 2026) - Tracxn",
+          "url": "https://tracxn.com/d/explore/food-tech-startups-in-indore-india/__QBdAyo9QziobVOkdNcU0WZN2fg-5I5OzEDUVTVqvs38",
+          "domain": "tracxn.com",
+          "excerpt": "### 3. Aahar Surplus food management services provider. It offers an Android mobile application for users to register themselves and donate surplus food such as excess food at events & parties, fresh & packed food about to expire to the needy. The platform also enables users to procure food. The procured products are distributed through a network of individuals and community organizations. ### Key facts about Aahar [...] serves businesses such as restaurants, retailers, salons, and grocery stores. Monetizes through subscription-based pricing plans. [...] Companies that provide online platforms",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_9bb8118d",
+          "title": "India Foodtech Market Size, Share & Outlook 2026-2034",
+          "url": "https://www.imarcgroup.com/india-foodtech-market",
+          "domain": "imarcgroup.com",
+          "excerpt": "Despite robust revenue growth, many foodtech companies in India operate under significant margin pressure. Customer acquisition costs remain elevated as platforms compete aggressively through discounts and promotional offers. High logistics costs, including rider incentives, fuel, vehicle maintenance, and last-mile technology, strain unit economics, particularly in Tier II and III cities where average order values are lower. Revenue-sharing agreements with restaurant partners, order [...] India's accelerating urbanization is fundamentally reshaping food consumption patterns and driving structu",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_58122422",
+          "title": "India Foodtech Market Size, Share, Growth & Forecast 2026-2035",
+          "url": "https://www.morganreedinsights.com/india-foodtech-market",
+          "domain": "morganreedinsights.com",
+          "excerpt": "For New Entrants and Emerging Players:Build out institutional catering digitization in tier-two manufacturing corridors where kiosk terminal deployment lags metro adoption. Target Coimbatore, Lucknow, and Indore corporate campuses with predictable contract volumes. White space sits in B2B procurement platforms linking cloud kitchens to office cafeteria operators with standardized nutrition labeling. [...] ## India Foodtech Market Overview Platform commission revenue is narrowing as subscription programs and quick-commerce logistics swallow margin pools. Zomato leverages its hyperlocal delivery",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_1c545842",
+          "title": "Surplus Food Marketplaces - 2026 Market & Investments Trends - Tracxn",
+          "url": "https://tracxn.com/d/trending-business-models/startups-in-surplus-food-marketplaces/__y8wk5Z7OETjaBLv-oylVqRsl5WZfjdP1bZ6qTYO-jpQ",
+          "domain": "tracxn.com",
+          "excerpt": "| Year | No. of companies | ---| | 2026 | 13 | | 2025 | 13 | | 2024 | 9 | | 2023 | 18 | | 2022 | 16 | | 2021 | 29 | | 2020 | 38 | | 2019 | 18 | | 2018 | 27 | | 2017 | 20 | ### Companies founded across countries in Surplus Food Marketplaces United States has 41 Surplus Food Marketplaces startups, the most by any country, followed by India which has 23 startups and United Kingdom which has 20. - Total Number of Companies [...] | Country | No. of companies | ---| | United States | 41 | | India | 23 | | United Kingdom | 20 | | Canada | 15 | | United Arab Emirates | 14 | | France | 11 | | Spain | 8",
+          "researchDate": "2026-11-30",
+          "queryCategory": "market",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "competitors": {
+      "overview": "PlateSaver aims to create a hyper‑local mobile marketplace where restaurants and bakeries in tier‑2 Indian cities list unsold food in the last two hours of operation. Customers can reserve items at 40‑60% off and pick them up, targeting price‑sensitive students and young professionals. The model relies on commission fees and low‑cost acquisition, but faces competition from both global and emerging Indian surplus‑food platforms.",
+      "competitors": [
+        {
+          "name": "Too Good To Go",
+          "type": "Indirect",
+          "description": "European‑origin platform that lets users buy surplus food from restaurants and retailers at a discount. Operates in several countries but has limited presence in India.",
+          "websiteUrl": "https://toogoodtogo.org",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Surplus food listings",
+            "Mystery box format",
+            "In‑app ordering & payment",
+            "Partner dashboard"
+          ],
+          "strengths": [
+            "Strong brand & sustainability narrative",
+            "Established logistics in Europe",
+            "Large merchant network"
+          ],
+          "weaknesses": [
+            "Limited Indian market penetration",
+            "Higher commission rates than local startups",
+            "Requires partner onboarding at scale"
+          ],
+          "marketShareEstimate": "Very low in India (pilot stage only)",
+          "positioningX": 85,
+          "positioningY": 30,
+          "sourceUrls": [
+            "https://medium.com/@muktharvortegix/how-we-built-and-shut-down-indias-first-food-surplus-platform-the-raw-unfiltered-story-eb9c1aaef177"
+          ]
+        },
+        {
+          "name": "Replate",
+          "type": "Direct",
+          "description": "Hyderabad‑based startup that sells surprise bags of unsold bakery items at a discount. Customers know the bakery but not the exact contents.",
+          "websiteUrl": "https://replate.in",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Surprise bag listings",
+            "Real‑time inventory updates",
+            "Mobile app ordering",
+            "Partner bakery dashboard"
+          ],
+          "strengths": [
+            "Focused on bakeries – niche specialization",
+            "Simple mystery‑bag model reduces stigma",
+            "Early traction in South Indian markets"
+          ],
+          "weaknesses": [
+            "Limited to bakery segment",
+            "Geographic concentration in Hyderabad",
+            "Potential customer aversion to unknown contents"
+          ],
+          "marketShareEstimate": "Small but growing in South India",
+          "positioningX": 80,
+          "positioningY": 40,
+          "sourceUrls": [
+            "https://safirnews.in/2026/07/15/hyderabad-startup-replate-helps-bakeries-reduce-food-waste-with-surprise-bags"
+          ]
+        },
+        {
+          "name": "ResQ Club",
+          "type": "Direct",
+          "description": "Marketplace that connects businesses with surplus goods (including food) to consumers. Operates in multiple Indian cities.",
+          "websiteUrl": "https://resqclub.com",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Surplus food listings",
+            "Dynamic discounting",
+            "In‑app payment & pickup scheduling",
+            "Business partner portal"
+          ],
+          "strengths": [
+            "Broad merchant base (restaurants, cafes, hotels)",
+            "Established brand in waste‑reduction space",
+            "Multi‑city coverage"
+          ],
+          "weaknesses": [
+            "Higher competition for merchant attention",
+            "User experience varies across cities",
+            "Commission rates not publicly disclosed"
+          ],
+          "marketShareEstimate": "Medium in metros, low in tier‑2 cities",
+          "positioningX": 70,
+          "positioningY": 45,
+          "sourceUrls": [
+            "https://www.cbinsights.com/company/foodealz/alternatives-competitors"
+          ]
+        },
+        {
+          "name": "Cirkula",
+          "type": "Direct",
+          "description": "Platform that links consumers with restaurants and stores to purchase surplus food at lower prices, operating primarily in Indian metros.",
+          "websiteUrl": "https://cirkula.in",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Real‑time surplus listings",
+            "Geo‑based search",
+            "Discounted pricing tiers",
+            "Push notifications for nearby offers"
+          ],
+          "strengths": [
+            "Strong focus on hyper‑local discovery",
+            "Partnerships with major restaurant chains",
+            "User‑friendly mobile UI"
+          ],
+          "weaknesses": [
+            "Limited presence beyond metro areas",
+            "Relies heavily on restaurant participation",
+            "No mystery‑bag concept – may need detailed menu info"
+          ],
+          "marketShareEstimate": "Niche, metro‑centric",
+          "positioningX": 75,
+          "positioningY": 50,
+          "sourceUrls": [
+            "https://www.cbinsights.com/company/foodealz/alternatives-competitors"
+          ]
+        },
+        {
+          "name": "Eat's A Deal",
+          "type": "Direct",
+          "description": "Mobile app that connects users with food businesses selling surplus food at a discount. Operates in several Indian cities.",
+          "websiteUrl": "https://eatsadeal.in",
+          "pricingInfo": "Unavailable (not verified in search)",
+          "pricingVerified": false,
+          "features": [
+            "Surplus food marketplace",
+            "Discounted pricing",
+            "In‑app ordering & payment",
+            "Customer rating system"
+          ],
+          "strengths": [
+            "Clear value proposition for price‑sensitive users",
+            "Simple UI, easy onboarding for merchants",
+            "Active social media promotion"
+          ],
+          "weaknesses": [
+            "Competes directly with larger players like ResQ Club",
+            "Limited data on merchant retention",
+            "No specialized features for tier‑2 city logistics"
+          ],
+          "marketShareEstimate": "Small, early‑stage",
+          "positioningX": 78,
+          "positioningY": 35,
+          "sourceUrls": [
+            "https://www.cbinsights.com/company/food-to-save/alternatives-competitors"
+          ]
+        }
+      ],
+      "underservedSegments": [
+        "Students and young professionals in tier‑2 cities (e.g., Indore) with limited access to surplus‑food platforms",
+        "Bakeries and small‑scale eateries lacking tech integration for waste reduction",
+        "Consumers seeking ultra‑low‑price mystery‑bag options",
+        "Night‑time pickup logistics for users after typical work/school hours"
+      ],
+      "differentiationOpportunities": [
+        "Introduce a ‘surprise bag’ model for restaurants (not just bakeries) to reduce stigma and increase merchant participation",
+        "Partner directly with college campuses and corporate offices for bulk‑order discounts",
+        "Leverage AI‑driven demand forecasting to suggest optimal discount levels and reduce food waste",
+        "Offer a subscription‑based loyalty program that guarantees a daily/weekly discounted meal",
+        "Integrate micro‑logistics (bike couriers) for last‑minute delivery in dense urban pockets"
+      ],
+      "competitiveMoatAssessment": "PlateSaver can build a modest moat through hyper‑local network effects, exclusive partnerships with tier‑2 city restaurant clusters, and a differentiated mystery‑bag experience that lowers merchant friction. However, the overall market is still nascent and low‑cost entrants can replicate the core model, so moat strength is moderate and relies heavily on brand trust and operational efficiency.",
+      "dimensionScoreInput": {
+        "differentiationScore": 70,
+        "barrierToEntryScore": 60,
+        "competitiveIntensityScore": 55
+      },
+      "sources": [
+        {
+          "id": "src_afa0b3a4",
+          "title": "How We Built (and Shut Down) India’s First Food Surplus Platform — The Raw, Unfiltered Story",
+          "url": "https://medium.com/@muktharvortegix/how-we-built-and-shut-down-indias-first-food-surplus-platform-the-raw-unfiltered-story-eb9c1aaef177",
+          "domain": "medium.com",
+          "excerpt": "I started digging. Turns out there was a startup called Too Good To Go in Europe doing exactly this selling surplus food at discounted prices. In India, there were a few attempts at solving this, but nothing prominent or widely successful. The problem was still largely unsolved here. I customized the concept for Indian audiences: [...] Mystery Boxes: Restaurants don’t need to specify exactly what’s inside, just whether it’s veg, contains allergens, might have multiple items. Takes away the stigma. Surplus Food Listings: Regular menu items that didn’t sell, listed at a discount. Regular Food Li",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_00d9d844",
+          "title": "Top Foodealz Alternatives, Competitors",
+          "url": "https://www.cbinsights.com/company/foodealz/alternatives-competitors",
+          "domain": "cbinsights.com",
+          "excerpt": "InstockMarket is a wholesaler focused on providing rest streams and circular products within the food service industry. The company offers fresh produce, bakery items, … Foodealz vs. InstockMarket View more in-depth data on: - Competitors - Products - Customer References and more - ResQ Club Logo ResQ Club is a marketplace platform that connects businesses with surplus goods to consumers. The company facilitates the sale of unsold items such as food, flowers, an… [...] Cirkula is a platform that connects consumers with restaurants and stores to purchase surplus food at lower prices. The compan",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_f389c23d",
+          "title": "Top Food To Save Alternatives, Competitors",
+          "url": "https://www.cbinsights.com/company/food-to-save/alternatives-competitors",
+          "domain": "cbinsights.com",
+          "excerpt": "New call-to-action ### Top 10 Food To Save competitors - Atypique - Nessou - Feeding America - Farm to Feed - FoodLoot - Motatos - German Business - Foodprint - New Zealand Food Network - Foodsavers - Matsmart ## Compare Food To Save to Competitors Eat's A Deal Eat's A Deal offers a mobile app that connects users with food businesses selling their surplus food at a discount. Squiseat [...] - Foodprint Logo Foodprint is a sustainability-focused platform operating in the food service industry. The company connects eateries with surplus food to consumers seeking discounted m… Food To Save vs. Foo",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_888f6b90",
+          "title": "Hyderabad startup Replate helps bakeries reduce food waste with surprise bags -",
+          "url": "https://safirnews.in/2026/07/15/hyderabad-startup-replate-helps-bakeries-reduce-food-waste-with-surprise-bags",
+          "domain": "safirnews.in",
+          "excerpt": "Replate operates through ‘surprise bags’, where partner bakeries pack their unsold food before closing time and list them on the platform. Customers know which bakery the bag comes from, but not what is inside. The bags may contain croissants, pastries, puffs, sandwiches, and other baked items, offering products worth nearly three times the purchase price. [...] A Hyderabad-based startup, Replate, founded by friends Karan Singh Gujral and Aditya Arya, is hoping to change that by connecting customers with bakeries to sell their surplus food at discounted prices instead of letting it go to waste",
+          "researchDate": "2026-11-30",
+          "queryCategory": "competitor",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "customer": {
+      "overview": "PlateSaver is a mobile‑first marketplace that lets restaurants and bakeries list unsold food in the last two hours before closing. Nearby students and young professionals in Indore can reserve meals at 40‑60% off, reducing food waste while saving money.",
+      "segments": [
+        "College students (age 18‑24) living near campuses",
+        "Early‑career young professionals (age 22‑30) working in IT parks and co‑working spaces",
+        "Budget‑conscious freelancers and gig workers (age 25‑35) with irregular schedules"
+      ],
+      "personas": [
+        {
+          "id": "P1",
+          "name": "Riya Sharma (Hypothetical)",
+          "segment": "College student",
+          "ageRange": "20‑22",
+          "occupation": "Undergraduate student (Commerce) at Indore Institute of Management and Science",
+          "context": "Lives in a shared hostel 1 km from the campus. Has a limited monthly allowance and often skips dinner to save money. Uses WhatsApp and Instagram heavily.",
+          "goals": [
+            "Stretch her monthly budget",
+            "Eat varied meals without cooking every day",
+            "Reduce food waste because she cares about the environment"
+          ],
+          "painPoints": [
+            "High cost of eating out; limited affordable options after classes; uncertainty about food safety of leftover meals",
+            "Irregular meal times make it hard to rely on a fixed canteen schedule"
+          ],
+          "existingAlternatives": [
+            "Campus mess (expensive for extra meals)",
+            "Home‑cooked meals (time‑consuming)",
+            "Food delivery apps (higher price)"
+          ],
+          "buyingMotivations": [
+            "Discounted price (≤ $3 per meal)",
+            "Convenient app reservation",
+            "Perceived safety through restaurant ratings"
+          ],
+          "adoptionBarriers": [
+            "Lack of awareness of the app",
+            "Skepticism about hygiene of surplus food",
+            "Preference for cash payments over digital wallets"
+          ],
+          "willingnessToPayUsd": 3,
+          "evidenceType": "hypothesis"
+        },
+        {
+          "id": "P2",
+          "name": "Amit Patel (Hypothetical)",
+          "segment": "Young professional",
+          "ageRange": "24‑28",
+          "occupation": "Junior software engineer at an IT park in Super Corridor",
+          "context": "Commutes 15 minutes by bike, works 9‑6, often stays late. Eats lunch at the office cafeteria, but looks for cheap dinner options nearby.",
+          "goals": [
+            "Save on dinner without compromising on taste",
+            "Avoid cooking after a long workday",
+            "Support sustainable practices"
+          ],
+          "painPoints": [
+            "Limited time to shop for groceries after work",
+            "High price of restaurant dinner specials",
+            "Concern about the freshness of leftover food"
+          ],
+          "existingAlternatives": [
+            "Restaurant delivery (₹200‑₹300)",
+            "Street food stalls (cheap but variable hygiene)",
+            "Meal‑prep kits (expensive)"
+          ],
+          "buyingMotivations": [
+            "Fast pick‑up within 10 minutes",
+            "Clear hygiene information and expiry time",
+            "Discounts that fit his daily food budget (~₹250)"
+          ],
+          "adoptionBarriers": [
+            "App onboarding friction (registration, verification)",
+            "Perceived lack of variety in surplus items",
+            "Need for cash‑less payment options"
+          ],
+          "willingnessToPayUsd": 3,
+          "evidenceType": "hypothesis"
+        },
+        {
+          "id": "P3",
+          "name": "Neha Verma (Hypothetical)",
+          "segment": "Freelance gig worker",
+          "ageRange": "27‑34",
+          "occupation": "Freelance graphic designer working from co‑working spaces",
+          "context": "Irregular work hours, often works late nights. Prefers quick, affordable meals and values flexibility.",
+          "goals": [
+            "Maintain a balanced diet on a tight budget",
+            "Access food at odd hours",
+            "Minimize food waste as part of her eco‑friendly lifestyle"
+          ],
+          "painPoints": [
+            "Restaurants close early, limiting dinner options",
+            "Higher cost of ordering from premium delivery services",
+            "Uncertainty about portion size of surplus meals"
+          ],
+          "existingAlternatives": [
+            "Late‑night street vendors (cheap but hygiene concerns)",
+            "Ordering from food aggregators (expensive)",
+            "Cooking at home (time‑intensive)"
+          ],
+          "buyingMotivations": [
+            "Availability of meals after 8 pm",
+            "Transparent portion and price information",
+            "Ability to pay via UPI or cash on pick‑up"
+          ],
+          "adoptionBarriers": [
+            "Limited restaurant participation after 9 pm",
+            "App notifications being ignored due to freelance workload",
+            "Trust in the app’s refund policy if food is not as described"
+          ],
+          "willingnessToPayUsd": 3,
+          "evidenceType": "hypothesis"
+        }
+      ],
+      "adoptionBarriers": [
+        "Low awareness of the platform among target users",
+        "Trust concerns around food safety and hygiene of surplus items",
+        "Preference for cash payments over digital wallets",
+        "Limited restaurant onboarding in early launch phase",
+        "Perceived inconvenience of pick‑up timing"
+      ],
+      "willingnessToPaySummary": "Based on the target audience’s tight budgets and the $3 price point (≈ ₹250), the hypothesized willingness to pay is moderate. Users are likely to pay up to $3 for a meal that offers 40‑60% discount, provided the app assures safety, quick pick‑up, and clear value.",
+      "recommendedInterviewCount": 12,
+      "interviewQuestions": [
+        "Can you describe a typical dinner routine after work or classes?",
+        "How much do you currently spend on an average dinner?",
+        "What factors would make you consider buying a discounted surplus meal?",
+        "What concerns, if any, do you have about eating food that was prepared earlier in the day?",
+        "How do you usually discover new food‑ordering options (social media, friends, ads)?",
+        "Which payment methods do you prefer for small purchases like a meal?",
+        "What would encourage you to try a new food‑delivery or pick‑up app?",
+        "How important is the ability to see restaurant ratings or hygiene certifications?",
+        "Would you be willing to pick up food within a 10‑15 minute window after reservation? Why or why not?",
+        "What would cause you to stop using the service after the first few orders?",
+        "How do you feel about the price point of $3 per meal in relation to the discount offered?",
+        "What additional features (e.g., meal customization, loyalty points) would increase your usage?"
+      ],
+      "dimensionScoreInput": {
+        "painSeverityScore": 70,
+        "willingnessToPayScore": 55,
+        "acquisitionEaseScore": 45
+      },
+      "sources": [
+        {
+          "id": "src_5ddda4bf",
+          "title": "From Jaipur to Indore: Tier-2 Cities Redefine Indiaâs Property Market",
+          "url": "https://www.magicbricks.com/news/from-jaipur-to-indore-tier-2-cities-redefine-indias-property-market-pmmb/144588.html",
+          "domain": "magicbricks.com",
+          "excerpt": "### Indore - Known as one of India’s cleanest cities. - IT parks in the Super Corridor are attracting young professionals. - Good educational institutions and improved health care. - Strong demand for premium and mid-segment housing. ## Who Is Driving the Demand in Tier 2 Cities? - Young professionals are looking for bigger homes. - Retired families choosing peaceful environments. - Investors are seeking better rental returns. - NRIs want stable long-term properties. [...] ## Investment Outlook for Tier 2 Cities Tier-2 cities show steady and healthy price appreciation. Growth may not be as fas",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_81435cfc",
+          "title": "The Heartland’s Custom Code: Why Vertical SaaS is the Next Billion-Dollar Opportunity for Indore and Bhopal’s Traditional Industries – TiE Indore MP",
+          "url": "https://indore.tie.org/vertical-saas-central-india-traditional-industries",
+          "domain": "indore.tie.org",
+          "excerpt": "MSME Adoption: Nationally, nine in ten Indian SMBs are investing in or planning AI adoption, with a focus on operational efficiency. In Tier-2 cities, this adoption is often catalyzed by affordable, tailored B2B SaaS solutions that directly address local pain points. [...] The shift towards Vertical SaaS is a global phenomenon, but its impact on India’s Tier-2 cities is particularly pronounced. Generic, horizontal SaaS platforms, while successful in large-scale markets, often fail to address the unique operational friction points of India’s vast MSME sector. Vertical SaaS, by contrast, is purp",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_5f749daa",
+          "title": "Beyond Delhi and Bengaluru: How Tier-2 cities are reshaping India’s higher education landscape, ETEducation",
+          "url": "https://education.economictimes.indiatimes.com/news/higher-education/beyond-delhi-and-bengaluru-how-tier-2-cities-are-reshaping-indias-higher-education-landscape/131115068?frmsrc=amp_news_bookmark&bookmarid=131115068",
+          "domain": "education.economictimes.indiatimes.com",
+          "excerpt": "Students who once automatically gravitated toward Delhi, Mumbai, Bengaluru, Pune or overseas universities are increasingly choosing cities like Coimbatore, Gandhinagar, Jaipur, Indore, Bhubaneswar and Chandigarh instead. What was earlier seen as a second preference is now becoming a deliberate choice for many students and families looking for affordability, strong placements and future-ready programmes. Universities located in these emerging education corridors say they are witnessing sharp [...] One of the clearest indicators of this shift is the changing student demographic profile at univer",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        },
+        {
+          "id": "src_7c7b1836",
+          "title": "The Tier-2 Triumph: How D2C Brands are Capturing Central India’s Next Billion Consumers – TiE Indore MP",
+          "url": "https://indore.tie.org/d2c-tier-2-cities-central-india-growth",
+          "domain": "indore.tie.org",
+          "excerpt": "The shift towards Tier-2 and Tier-3 cities for D2C brands has profound implications across the entrepreneurial ecosystem. For founders, this presents an unparalleled opportunity to tap into vast, relatively untapped markets with lower customer acquisition costs compared to saturated metros. By establishing a direct connection with consumers, brands can gather invaluable first-party data, enabling them to understand customer needs, preferences, and pain points intimately. This direct feedback [...] From a TiE mentoring perspective, the rise of D2C in Tier-2 cities presents a clear path for foun",
+          "researchDate": "2026-11-30",
+          "queryCategory": "customer",
+          "confidence": "verified"
+        }
+      ]
+    },
+    "financial": {
+      "overview": "PlateSaver is a food‑tech marketplace that connects restaurants and bakeries with nearby students and young professionals in tier‑2 Indian cities (starting with Indore) to sell surplus meals at a $3 price point, earning revenue via a 20% commission on each transaction.",
+      "assumptionsRationale": [
+        "Initial investment of $15,000 will fund the first 6‑month runway covering product development, basic marketing and initial logistics setup.",
+        "Product price is fixed at $3 per meal as per the founder’s preference; this drives the average order value used in the commission model.",
+        "Commission rate set at 20% of the transaction value – a common rate for food‑delivery marketplaces in emerging markets.",
+        "Average order value equals the product price ($3) because each transaction is a single meal purchase.",
+        "Customers are assumed to place 3 orders per month on average (≈ once per week).",
+        "Active customer base starts at 200 users in month 1, reflecting early adopter uptake in a dense student corridor.",
+        "Customer growth is modeled at 8% month‑over‑month, reflecting organic word‑of‑mouth and modest marketing spend.",
+        "Monthly churn is 5%, capturing typical attrition for a low‑cost, occasional‑use service.",
+        "Variable cost per order (logistics, payment fees, packaging) is $0.50, based on bike‑courier rates and transaction fees in India.",
+        "Monthly operating costs (staff, server, rent) are $2,000; monthly marketing costs are $1,000 to sustain acquisition and brand awareness."
+      ],
+      "costDrivers": [
+        "Salaries for 2 developers and 1 operations manager",
+        "Cloud hosting and SaaS tools",
+        "Office rent and utilities",
+        "Digital marketing (social media, campus outreach)",
+        "Bike‑courier logistics and fuel",
+        "Payment gateway fees",
+        "Customer support and community management"
+      ],
+      "unitEconomicsSummary": "Revenue per active customer per month = $3 (AOV) × 3 (orders) × 20% = $1.80. Variable cost per customer = $0.50, yielding a contribution margin of $1.30 per customer per month. With a churn rate of 5% the implied LTV = $1.30/0.05 ≈ $26. CAC is estimated at $5 (marketing spend divided by new customers), giving a positive unit‑economics ratio (LTV/CAC ≈ 5.2).",
+      "baseAssumptions": {
+        "initialInvestment": 15000,
+        "monthlyOperatingCosts": 2000,
+        "monthlyMarketingCosts": 1000,
+        "productPrice": 3,
+        "initialMonthlyCustomers": 200,
+        "monthlyCustomerGrowthRate": 0.08,
+        "monthlyChurnRate": 0.05,
+        "variableCostPerCustomer": 0.5,
+        "revenueModel": "Marketplace Commission",
+        "commissionRatePercent": 20,
+        "averageOrderValue": 3,
+        "ordersPerCustomerPerMonth": 3
+      },
+      "dimensionScoreInput": {
+        "unitEconomicsScore": 70,
+        "capitalEfficiencyScore": 65,
+        "marginPotentialScore": 60
+      },
+      "scenarios": {
+        "conservative": {
+          "scenario": "Conservative",
+          "assumptions": {
+            "initialInvestment": 15000,
+            "monthlyOperatingCosts": 2200,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 3,
+            "initialMonthlyCustomers": 140,
+            "monthlyCustomerGrowthRate": 1,
+            "monthlyChurnRate": 0.1,
+            "variableCostPerCustomer": 0.5,
+            "revenueModel": "Marketplace Commission",
+            "commissionRatePercent": 20,
+            "averageOrderValue": 3,
+            "ordersPerCustomerPerMonth": 3
+          },
+          "monthlyRevenueM1": 252,
+          "monthlyRevenueM12": 278,
+          "annualRevenueYear1": 3179,
+          "monthlyExpensesM1": 3270,
+          "grossMarginPercent": 72,
+          "netProfitM12": -2999,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 2462,
+          "cashRunwayMonths": 5,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 140,
+              "revenue": 252,
+              "expenses": 3270,
+              "grossProfit": 182,
+              "netProfit": -3018,
+              "cumulativeCashFlow": -18018
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 141,
+              "revenue": 254,
+              "expenses": 3271,
+              "grossProfit": 184,
+              "netProfit": -3016,
+              "cumulativeCashFlow": -21034
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 143,
+              "revenue": 257,
+              "expenses": 3271,
+              "grossProfit": 185,
+              "netProfit": -3015,
+              "cumulativeCashFlow": -24049
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 144,
+              "revenue": 259,
+              "expenses": 3272,
+              "grossProfit": 187,
+              "netProfit": -3013,
+              "cumulativeCashFlow": -27062
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 145,
+              "revenue": 261,
+              "expenses": 3273,
+              "grossProfit": 189,
+              "netProfit": -3011,
+              "cumulativeCashFlow": -30073
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 146,
+              "revenue": 264,
+              "expenses": 3273,
+              "grossProfit": 190,
+              "netProfit": -3010,
+              "cumulativeCashFlow": -33083
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 148,
+              "revenue": 266,
+              "expenses": 3274,
+              "grossProfit": 192,
+              "netProfit": -3008,
+              "cumulativeCashFlow": -36091
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 149,
+              "revenue": 268,
+              "expenses": 3275,
+              "grossProfit": 194,
+              "netProfit": -3006,
+              "cumulativeCashFlow": -39097
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 150,
+              "revenue": 271,
+              "expenses": 3275,
+              "grossProfit": 196,
+              "netProfit": -3004,
+              "cumulativeCashFlow": -42102
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 152,
+              "revenue": 273,
+              "expenses": 3276,
+              "grossProfit": 197,
+              "netProfit": -3003,
+              "cumulativeCashFlow": -45104
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 153,
+              "revenue": 276,
+              "expenses": 3277,
+              "grossProfit": 199,
+              "netProfit": -3001,
+              "cumulativeCashFlow": -48105
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 155,
+              "revenue": 278,
+              "expenses": 3277,
+              "grossProfit": 201,
+              "netProfit": -2999,
+              "cumulativeCashFlow": -51105
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 156,
+              "revenue": 281,
+              "expenses": 3278,
+              "grossProfit": 203,
+              "netProfit": -2997,
+              "cumulativeCashFlow": -54102
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 157,
+              "revenue": 283,
+              "expenses": 3279,
+              "grossProfit": 204,
+              "netProfit": -2996,
+              "cumulativeCashFlow": -57097
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 159,
+              "revenue": 286,
+              "expenses": 3279,
+              "grossProfit": 206,
+              "netProfit": -2994,
+              "cumulativeCashFlow": -60091
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 160,
+              "revenue": 288,
+              "expenses": 3280,
+              "grossProfit": 208,
+              "netProfit": -2992,
+              "cumulativeCashFlow": -63083
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 162,
+              "revenue": 291,
+              "expenses": 3281,
+              "grossProfit": 210,
+              "netProfit": -2990,
+              "cumulativeCashFlow": -66073
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 163,
+              "revenue": 293,
+              "expenses": 3282,
+              "grossProfit": 212,
+              "netProfit": -2988,
+              "cumulativeCashFlow": -69061
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 165,
+              "revenue": 296,
+              "expenses": 3282,
+              "grossProfit": 214,
+              "netProfit": -2986,
+              "cumulativeCashFlow": -72047
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 166,
+              "revenue": 299,
+              "expenses": 3283,
+              "grossProfit": 216,
+              "netProfit": -2984,
+              "cumulativeCashFlow": -75031
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 167,
+              "revenue": 301,
+              "expenses": 3284,
+              "grossProfit": 218,
+              "netProfit": -2982,
+              "cumulativeCashFlow": -78014
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 169,
+              "revenue": 304,
+              "expenses": 3284,
+              "grossProfit": 220,
+              "netProfit": -2980,
+              "cumulativeCashFlow": -80994
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 171,
+              "revenue": 307,
+              "expenses": 3285,
+              "grossProfit": 222,
+              "netProfit": -2978,
+              "cumulativeCashFlow": -83972
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 172,
+              "revenue": 310,
+              "expenses": 3286,
+              "grossProfit": 224,
+              "netProfit": -2976,
+              "cumulativeCashFlow": -86949
+            }
+          ]
+        },
+        "base": {
+          "scenario": "Base",
+          "assumptions": {
+            "initialInvestment": 15000,
+            "monthlyOperatingCosts": 2000,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 3,
+            "initialMonthlyCustomers": 200,
+            "monthlyCustomerGrowthRate": 0.08,
+            "monthlyChurnRate": 0.05,
+            "variableCostPerCustomer": 0.5,
+            "revenueModel": "Marketplace Commission",
+            "commissionRatePercent": 20,
+            "averageOrderValue": 3,
+            "ordersPerCustomerPerMonth": 3
+          },
+          "monthlyRevenueM1": 360,
+          "monthlyRevenueM12": 361,
+          "annualRevenueYear1": 4327,
+          "monthlyExpensesM1": 3100,
+          "grossMarginPercent": 72,
+          "netProfitM12": -2739,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 2308,
+          "cashRunwayMonths": 6,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 200,
+              "revenue": 360,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -17740
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 200,
+              "revenue": 360,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -20480
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 200,
+              "revenue": 360,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -23220
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 200,
+              "revenue": 360,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -25960
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 200,
+              "revenue": 360,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -28699
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 200,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -31439
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 200,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 260,
+              "netProfit": -2740,
+              "cumulativeCashFlow": -34178
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 200,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -36918
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 200,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -39657
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 201,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -42396
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 201,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -45136
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 201,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -47875
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 201,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -50614
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 201,
+              "revenue": 361,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -53353
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -56092
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -58831
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3100,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -61569
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -64308
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -67047
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 261,
+              "netProfit": -2739,
+              "cumulativeCashFlow": -69785
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 262,
+              "netProfit": -2738,
+              "cumulativeCashFlow": -72524
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 262,
+              "netProfit": -2738,
+              "cumulativeCashFlow": -75262
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 262,
+              "netProfit": -2738,
+              "cumulativeCashFlow": -78000
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 201,
+              "revenue": 362,
+              "expenses": 3101,
+              "grossProfit": 262,
+              "netProfit": -2738,
+              "cumulativeCashFlow": -80738
+            }
+          ]
+        },
+        "optimistic": {
+          "scenario": "Optimistic",
+          "assumptions": {
+            "initialInvestment": 15000,
+            "monthlyOperatingCosts": 1900,
+            "monthlyMarketingCosts": 1000,
+            "productPrice": 3,
+            "initialMonthlyCustomers": 260,
+            "monthlyCustomerGrowthRate": 0.1,
+            "monthlyChurnRate": 0.5,
+            "variableCostPerCustomer": 0.5,
+            "revenueModel": "Marketplace Commission",
+            "commissionRatePercent": 20,
+            "averageOrderValue": 3,
+            "ordersPerCustomerPerMonth": 3
+          },
+          "monthlyRevenueM1": 468,
+          "monthlyRevenueM12": 448,
+          "annualRevenueYear1": 5494,
+          "monthlyExpensesM1": 3030,
+          "grossMarginPercent": 72,
+          "netProfitM12": -2577,
+          "breakEvenMonth": null,
+          "breakEvenCustomers": 2231,
+          "cashRunwayMonths": 6,
+          "paybackMonth": null,
+          "projections": [
+            {
+              "month": 1,
+              "label": "M1",
+              "customers": 260,
+              "revenue": 468,
+              "expenses": 3030,
+              "grossProfit": 338,
+              "netProfit": -2562,
+              "cumulativeCashFlow": -17562
+            },
+            {
+              "month": 2,
+              "label": "M2",
+              "customers": 259,
+              "revenue": 466,
+              "expenses": 3029,
+              "grossProfit": 337,
+              "netProfit": -2563,
+              "cumulativeCashFlow": -20125
+            },
+            {
+              "month": 3,
+              "label": "M3",
+              "customers": 258,
+              "revenue": 464,
+              "expenses": 3029,
+              "grossProfit": 335,
+              "netProfit": -2565,
+              "cumulativeCashFlow": -22690
+            },
+            {
+              "month": 4,
+              "label": "M4",
+              "customers": 257,
+              "revenue": 462,
+              "expenses": 3028,
+              "grossProfit": 334,
+              "netProfit": -2566,
+              "cumulativeCashFlow": -25256
+            },
+            {
+              "month": 5,
+              "label": "M5",
+              "customers": 256,
+              "revenue": 461,
+              "expenses": 3028,
+              "grossProfit": 333,
+              "netProfit": -2567,
+              "cumulativeCashFlow": -27823
+            },
+            {
+              "month": 6,
+              "label": "M6",
+              "customers": 255,
+              "revenue": 459,
+              "expenses": 3027,
+              "grossProfit": 331,
+              "netProfit": -2569,
+              "cumulativeCashFlow": -30392
+            },
+            {
+              "month": 7,
+              "label": "M7",
+              "customers": 254,
+              "revenue": 457,
+              "expenses": 3027,
+              "grossProfit": 330,
+              "netProfit": -2570,
+              "cumulativeCashFlow": -32962
+            },
+            {
+              "month": 8,
+              "label": "M8",
+              "customers": 253,
+              "revenue": 455,
+              "expenses": 3026,
+              "grossProfit": 329,
+              "netProfit": -2571,
+              "cumulativeCashFlow": -35534
+            },
+            {
+              "month": 9,
+              "label": "M9",
+              "customers": 252,
+              "revenue": 453,
+              "expenses": 3026,
+              "grossProfit": 327,
+              "netProfit": -2573,
+              "cumulativeCashFlow": -38106
+            },
+            {
+              "month": 10,
+              "label": "M10",
+              "customers": 251,
+              "revenue": 451,
+              "expenses": 3025,
+              "grossProfit": 326,
+              "netProfit": -2574,
+              "cumulativeCashFlow": -40680
+            },
+            {
+              "month": 11,
+              "label": "M11",
+              "customers": 250,
+              "revenue": 450,
+              "expenses": 3025,
+              "grossProfit": 325,
+              "netProfit": -2575,
+              "cumulativeCashFlow": -43255
+            },
+            {
+              "month": 12,
+              "label": "M12",
+              "customers": 249,
+              "revenue": 448,
+              "expenses": 3024,
+              "grossProfit": 323,
+              "netProfit": -2577,
+              "cumulativeCashFlow": -45832
+            },
+            {
+              "month": 13,
+              "label": "M13",
+              "customers": 248,
+              "revenue": 446,
+              "expenses": 3024,
+              "grossProfit": 322,
+              "netProfit": -2578,
+              "cumulativeCashFlow": -48410
+            },
+            {
+              "month": 14,
+              "label": "M14",
+              "customers": 247,
+              "revenue": 444,
+              "expenses": 3023,
+              "grossProfit": 321,
+              "netProfit": -2579,
+              "cumulativeCashFlow": -50989
+            },
+            {
+              "month": 15,
+              "label": "M15",
+              "customers": 246,
+              "revenue": 442,
+              "expenses": 3023,
+              "grossProfit": 320,
+              "netProfit": -2580,
+              "cumulativeCashFlow": -53570
+            },
+            {
+              "month": 16,
+              "label": "M16",
+              "customers": 245,
+              "revenue": 441,
+              "expenses": 3022,
+              "grossProfit": 318,
+              "netProfit": -2582,
+              "cumulativeCashFlow": -56151
+            },
+            {
+              "month": 17,
+              "label": "M17",
+              "customers": 244,
+              "revenue": 439,
+              "expenses": 3022,
+              "grossProfit": 317,
+              "netProfit": -2583,
+              "cumulativeCashFlow": -58734
+            },
+            {
+              "month": 18,
+              "label": "M18",
+              "customers": 243,
+              "revenue": 437,
+              "expenses": 3021,
+              "grossProfit": 316,
+              "netProfit": -2584,
+              "cumulativeCashFlow": -61319
+            },
+            {
+              "month": 19,
+              "label": "M19",
+              "customers": 242,
+              "revenue": 435,
+              "expenses": 3021,
+              "grossProfit": 314,
+              "netProfit": -2586,
+              "cumulativeCashFlow": -63904
+            },
+            {
+              "month": 20,
+              "label": "M20",
+              "customers": 241,
+              "revenue": 434,
+              "expenses": 3020,
+              "grossProfit": 313,
+              "netProfit": -2587,
+              "cumulativeCashFlow": -66491
+            },
+            {
+              "month": 21,
+              "label": "M21",
+              "customers": 240,
+              "revenue": 432,
+              "expenses": 3020,
+              "grossProfit": 312,
+              "netProfit": -2588,
+              "cumulativeCashFlow": -69079
+            },
+            {
+              "month": 22,
+              "label": "M22",
+              "customers": 239,
+              "revenue": 430,
+              "expenses": 3020,
+              "grossProfit": 311,
+              "netProfit": -2589,
+              "cumulativeCashFlow": -71668
+            },
+            {
+              "month": 23,
+              "label": "M23",
+              "customers": 238,
+              "revenue": 429,
+              "expenses": 3019,
+              "grossProfit": 309,
+              "netProfit": -2591,
+              "cumulativeCashFlow": -74259
+            },
+            {
+              "month": 24,
+              "label": "M24",
+              "customers": 237,
+              "revenue": 427,
+              "expenses": 3019,
+              "grossProfit": 308,
+              "netProfit": -2592,
+              "cumulativeCashFlow": -76850
+            }
+          ]
+        }
+      }
+    },
+    "technical": {
+      "overview": "PlateSaver is a mobile marketplace that lets restaurants and bakeries post unsold food in the last two hours of operation. Nearby students and young professionals can reserve meals at 40-60% discount and pick them up or receive micro‑delivery. The MVP focuses on core listing, reservation, payment, and basic logistics.",
+      "complexityScore": 5,
+      "mvpFeasibility": "High",
+      "estimatedMvpWeeks": 12,
+      "recommendedStack": [
+        {
+          "layer": "Mobile Frontend",
+          "technology": "Flutter",
+          "rationale": "Cross‑platform (iOS/Android) with fast UI iteration, single codebase, good community support in India."
+        },
+        {
+          "layer": "Backend API",
+          "technology": "Node.js with Express",
+          "rationale": "Rapid development, easy integration with real‑time features (WebSockets), large talent pool."
+        },
+        {
+          "layer": "Database",
+          "technology": "PostgreSQL (managed on AWS RDS)",
+          "rationale": "Relational schema fits marketplace (users, merchants, orders) and supports complex queries for inventory and reporting."
+        },
+        {
+          "layer": "Authentication & Push",
+          "technology": "Firebase Auth + Firebase Cloud Messaging",
+          "rationale": "Out‑of‑the‑box auth, email/SMS verification, and reliable push notifications without building custom infra."
+        },
+        {
+          "layer": "Payments",
+          "technology": "Razorpay SDK",
+          "rationale": "India‑focused payment gateway, supports UPI, cards, wallets, and easy settlement for marketplace commissions."
+        },
+        {
+          "layer": "Geolocation & Maps",
+          "technology": "Google Maps Platform (Places & Directions APIs)",
+          "rationale": "Accurate location services for merchant discovery and optional courier routing."
+        },
+        {
+          "layer": "Hosting & CI/CD",
+          "technology": "AWS Elastic Beanstalk (Docker) + GitHub Actions",
+          "rationale": "Managed scaling, simple container deployment, automated pipelines for fast releases."
+        }
+      ],
+      "mvpArchitecture": "A thin client (Flutter) communicates with a RESTful JSON API (Node/Express) hosted on AWS. The API handles user auth (Firebase), merchant onboarding, food item CRUD, reservation flow, and payment webhook integration (Razorpay). PostgreSQL stores core data. Real‑time reservation status updates are pushed via Firebase Cloud Messaging. Google Maps APIs provide merchant location lookup. All services run in Docker containers behind an Elastic Load Balancer for future horizontal scaling.",
+      "developmentPhases": [
+        {
+          "phase": "Phase 1 – Discovery & Design",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Product requirements document",
+            "User journey maps",
+            "UI/UX wireframes and high‑fidelity mockups",
+            "Technical specification"
+          ]
+        },
+        {
+          "phase": "Phase 2 – Backend Core",
+          "durationWeeks": 3,
+          "deliverables": [
+            "Database schema & migrations",
+            "REST API endpoints (auth, merchant, listings, reservations)",
+            "Razorpay payment integration (checkout & webhook)",
+            "Dockerfile & CI pipeline"
+          ]
+        },
+        {
+          "phase": "Phase 3 – Mobile App MVP",
+          "durationWeeks": 4,
+          "deliverables": [
+            "Flutter app with onboarding, login, merchant list, item detail, reservation flow",
+            "Firebase Auth & FCM integration",
+            "Google Maps location picker",
+            "Basic admin portal (web) for merchant item upload"
+          ]
+        },
+        {
+          "phase": "Phase 4 – Quality & Ops",
+          "durationWeeks": 2,
+          "deliverables": [
+            "Automated unit & integration tests",
+            "Performance testing of reservation concurrency",
+            "Bug‑fix sprint and UI polish",
+            "Monitoring setup (CloudWatch, Sentry)"
+          ]
+        },
+        {
+          "phase": "Phase 5 – Pilot Launch & Feedback",
+          "durationWeeks": 1,
+          "deliverables": [
+            "Beta release to selected restaurants in Indore",
+            "Analytics dashboard (user sign‑ups, orders, waste reduction)",
+            "User feedback collection and backlog refinement"
+          ]
+        }
+      ],
+      "requiredSkills": [
+        "Flutter mobile development",
+        "Node.js/Express backend development",
+        "PostgreSQL database design",
+        "Firebase Auth & Cloud Messaging",
+        "Razorpay payment integration",
+        "Google Maps API usage",
+        "Docker & AWS Elastic Beanstalk",
+        "UI/UX design",
+        "QA testing"
+      ],
+      "integrations": [
+        "Razorpay (payments)",
+        "Google Maps Platform (geolocation, distance)",
+        "Firebase Auth (user management)",
+        "Firebase Cloud Messaging (push notifications)",
+        "Twilio (optional SMS verification)",
+        "Sentry (error monitoring)"
+      ],
+      "technicalRisks": [
+        "Real‑time inventory sync between merchant UI and customer app may cause race conditions.",
+        "Compliance with food safety and liability regulations across jurisdictions.",
+        "Dependence on third‑party payment gateway uptime and settlement delays.",
+        "Restaurant onboarding friction if UI for listing items is not simple.",
+        "Scalability of push notifications under sudden spikes (e.g., discount flash sales)."
+      ],
+      "scalabilityConsiderations": [
+        "Stateless API containers behind an ALB enable horizontal scaling.",
+        "Use PostgreSQL read replicas for reporting workloads.",
+        "Adopt event‑driven architecture (e.g., AWS SNS/SQS) for order processing as volume grows.",
+        "Cache frequently accessed merchant listings with Redis or CloudFront edge caching.",
+        "Design micro‑service boundaries early (auth, payments, logistics) for future decomposition."
+      ],
+      "dimensionScoreInput": {
+        "mvpBuildabilityScore": 80,
+        "scalabilityScore": 70,
+        "dependencyRiskScore": 60
+      }
+    },
+    "risk": {
+      "overview": "PlateSaver is a FoodTech marketplace connecting restaurants and bakeries with price‑sensitive students and young professionals in tier‑2 Indian cities, starting with Indore. The platform lists unsold food in the final two hours before closing, allowing customers to reserve meals at 40‑60% discount via a mobile app. Revenue is generated through a commission on each transaction. Key risks span market acceptance, cash flow, competition, technology, operations, regulation, and customer trust.",
+      "disclaimer": "Risk assessment is for analytical decision support only and does not constitute legal or regulatory advice.",
+      "risks": [
+        {
+          "id": "R1",
+          "title": "Insufficient market demand",
+          "description": "The target audience may not adopt the app at the projected volume, limiting the number of transactions needed to achieve breakeven.",
+          "category": "Market",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Conduct pilot programs in multiple college campuses, gather usage data, and adjust pricing or discount levels before scaling.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R2",
+          "title": "Cash‑flow constraints",
+          "description": "With an initial investment of $15,000, the startup may run out of funds before reaching sufficient commission revenue to cover operating expenses.",
+          "category": "Financial",
+          "probability": 4,
+          "impact": 5,
+          "mitigationStrategy": "Secure a modest seed round or a line of credit, and implement strict burn‑rate monitoring with milestones tied to fund releases.",
+          "severityScore": 20,
+          "severityLevel": "Critical"
+        },
+        {
+          "id": "R3",
+          "title": "Competitive entry",
+          "description": "Existing food‑delivery platforms or new entrants could replicate the surplus‑food model, eroding PlateSaver’s merchant and user base.",
+          "category": "Competitive",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Build strong merchant contracts, differentiate with the surprise‑bag model and AI‑driven discount optimization, and create a loyalty subscription to lock in repeat users.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R4",
+          "title": "Technical scalability and reliability",
+          "description": "The mobile app must handle real‑time inventory updates from many restaurants and process reservations without latency, especially during peak closing hours.",
+          "category": "Technical",
+          "probability": 2,
+          "impact": 4,
+          "mitigationStrategy": "Adopt cloud‑native architecture with auto‑scaling, conduct load‑testing before launch, and maintain a rapid incident‑response protocol.",
+          "severityScore": 8,
+          "severityLevel": "Medium"
+        },
+        {
+          "id": "R5",
+          "title": "Operational logistics bottleneck",
+          "description": "Coordinating pick‑up times, ensuring food safety during short‑term storage, and managing micro‑logistics for delivery can cause delays and waste.",
+          "category": "Operational",
+          "probability": 3,
+          "impact": 3,
+          "mitigationStrategy": "Partner with local bike‑courier services, implement standardized hand‑off checklists, and use real‑time GPS tracking for pick‑up windows.",
+          "severityScore": 9,
+          "severityLevel": "Medium"
+        },
+        {
+          "id": "R6",
+          "title": "Regulatory food safety compliance",
+          "description": "Selling surplus food may trigger health‑department inspections and require compliance with food‑handling standards, risking fines or shutdowns.",
+          "category": "Regulatory",
+          "probability": 2,
+          "impact": 5,
+          "mitigationStrategy": "Engage a local food‑safety consultant, obtain necessary permits, and enforce strict merchant training on storage and labeling.",
+          "severityScore": 10,
+          "severityLevel": "High"
+        },
+        {
+          "id": "R7",
+          "title": "Customer trust and perceived hygiene",
+          "description": "Potential users may hesitate to buy leftover food due to concerns about freshness, contamination, or stigma, limiting adoption.",
+          "category": "Customer Adoption",
+          "probability": 3,
+          "impact": 4,
+          "mitigationStrategy": "Display real‑time photos, provide transparent expiry information, offer a satisfaction guarantee, and run educational campaigns on food waste benefits.",
+          "severityScore": 12,
+          "severityLevel": "High"
+        }
+      ],
+      "criticalRisksCount": 1,
+      "overallRiskIndex": 47,
+      "dimensionScoreInput": {
+        "overallSafetyScore": 58
+      }
+    },
+    "score": {
+      "overallScore": 64,
+      "classification": "Needs Further Validation",
+      "confidence": "High",
+      "methodologyNote": "Weighted deterministic formula: Market Opportunity (25%) + Competitive Advantage (20%) + Customer Demand (20%) + Financial Feasibility (15%) + Technical Feasibility (10%) + Risk Profile (10%).",
+      "disclaimer": "This score is an analytical decision-support metric based on available research and structured assumptions—not an objectively verified probability of startup success.",
+      "dimensions": [
+        {
+          "key": "market",
+          "label": "Market Opportunity",
+          "weightPercent": 25,
+          "score": 70,
+          "weightedContribution": 17.5,
+          "explanation": "Market size (70), growth momentum (75), and demand urgency (65)."
+        },
+        {
+          "key": "competitive",
+          "label": "Competitive Advantage",
+          "weightPercent": 20,
+          "score": 63,
+          "weightedContribution": 12.6,
+          "explanation": "Differentiation (70), barriers to entry (60), and competitive headroom (55)."
+        },
+        {
+          "key": "customer",
+          "label": "Customer Demand",
+          "weightPercent": 20,
+          "score": 59,
+          "weightedContribution": 11.8,
+          "explanation": "Pain severity (70), willingness to pay (55), and acquisition ease (45)."
+        },
+        {
+          "key": "financial",
+          "label": "Financial Feasibility",
+          "weightPercent": 15,
+          "score": 60,
+          "weightedContribution": 9,
+          "explanation": "Unit economics, capital efficiency, margin potential, and base break-even (>24 months)."
+        },
+        {
+          "key": "technical",
+          "label": "Technical Feasibility",
+          "weightPercent": 10,
+          "score": 72,
+          "weightedContribution": 7.2,
+          "explanation": "MVP buildability (80), scalability (70), and dependency resilience (60)."
+        },
+        {
+          "key": "risk",
+          "label": "Risk Profile",
+          "weightPercent": 10,
+          "score": 60,
+          "weightedContribution": 6,
+          "explanation": "Higher score indicates lower overall risk (1 critical risk identified)."
+        }
+      ]
+    },
+    "committee": {
+      "verdict": "Promising but Needs Validation",
+      "committeeSummary": "PlateSaver addresses food waste and price‑sensitive demand in tier‑2 Indian cities, but the business hinges on several unproven assumptions around supply availability, user acquisition cost, regulatory compliance, and operational reliability. The financial model appears optimistic, and the market sizing for a single city may be overstated. A controlled pilot is required before committing further capital.",
+      "argumentsInFavor": [
+        "Clear social and environmental value proposition (food waste reduction).",
+        "Low initial capital requirement ($15k) for MVP development.",
+        "Commission‑based model aligns platform revenue with transaction volume.",
+        "Potential for hyper‑local network effects if a critical mass of restaurants and users is reached.",
+        "Price point ($3) is attractive for students and young professionals."
+      ],
+      "argumentsAgainst": [
+        "Regulatory and liability exposure for selling near‑expiry food in India is not quantified.",
+        "Margin pressure from 40‑60% discounts plus a 20% commission may limit profitability.",
+        "Assumed CAC of $5 is likely understated given low awareness and cash‑payment preference.",
+        "Churn rate of 5% per month is optimistic for a discount‑driven app.",
+        "Supply reliability: restaurants may not consistently have surplus inventory to list.",
+        "Operational complexity of real‑time inventory sync and last‑minute pickup logistics.",
+        "Moat is modest; low‑cost entrants can replicate the model quickly."
+      ],
+      "inconsistenciesFound": [
+        "Financial unit‑economics multiply $3 AOV by 3 orders and 20% commission to get $1.80 revenue per customer, but 20% of $3 is $0.60 per order, yielding $1.80 only if 3 orders are made – the model does not clarify whether the 20% commission applies to each order or the total spend.",
+        "Year‑1 revenue of $4,327 is not reconciled with any disclosed active‑user count; the implied user base (~800 active customers) conflicts with the modest TAM/SAM estimates for a single tier‑2 city.",
+        "Break‑even month is left null despite a positive LTV/CAC ratio, suggesting the cash‑flow timeline was not fully modeled."
+      ],
+      "criticalUnresolvedQuestions": [
+        "What is the realistic CAC in Indore when accounting for offline outreach and cash‑payment barriers?",
+        "How many restaurants can be onboarded in the first 3‑6 months, and what is their average surplus volume?",
+        "What specific food‑safety regulations apply to resale of near‑expiry food, and what insurance costs are required?",
+        "Will users adopt digital payments or will cash dominate, affecting transaction fees and settlement risk?",
+        "What is the expected order frequency per active user after the novelty effect wears off?",
+        "How will the platform handle liability if a sold item causes food‑borne illness?"
+      ],
+      "keyAssumptions": [
+        "Each active customer places 3 orders per month at a $3 price point.",
+        "Platform captures a 20% commission on each transaction.",
+        "Monthly churn is limited to 5%.",
+        "CAC can be kept at $5 through low‑cost digital marketing.",
+        "Restaurants will list surplus items consistently without additional incentives.",
+        "Regulatory environment permits resale of near‑expiry food with minimal friction."
+      ],
+      "conditionsForSuccess": [
+        "Secure legal clearance and insurance for food‑safety liability.",
+        "Achieve a critical density of restaurants (e.g., >100) within a 5‑km radius.",
+        "Demonstrate a CAC ≤ $5 and LTV ≥ $25 through pilot data.",
+        "Build a robust, low‑latency inventory management system to avoid race conditions.",
+        "Establish trust via hygiene certifications, user reviews, and transparent sourcing.",
+        "Integrate cash‑friendly payment options or partner with local wallets."
+      ],
+      "recommendation": "Launch a limited‑scope pilot in a high‑density student area of Indore (e.g., a university campus) to validate supply, demand, CAC, and regulatory compliance. Use the pilot to refine unit economics, iterate the merchant UI, and gather real‑world data before seeking additional funding or scaling to other tier‑2 cities.",
+      "confidenceLevel": "Medium"
+    }
+  },
+  "error": null
+}

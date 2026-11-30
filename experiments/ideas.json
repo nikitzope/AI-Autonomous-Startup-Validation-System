@@ -1,0 +1,206 @@
+[
+  {
+    "id": "foodtech-surplus",
+    "domain": "FoodTech",
+    "input": {
+      "startupName": "PlateSaver",
+      "startupIdea": "Marketplace that sells surplus restaurant and bakery food at a discount before closing time",
+      "shortDescription": "Restaurants list unsold food in the last two hours before closing; nearby customers reserve and pick it up at 40-60% off through a mobile app.",
+      "industry": "FoodTech",
+      "targetAudience": "Students and young professionals in tier-2 cities",
+      "country": "India",
+      "city": "Indore",
+      "businessModel": "Marketplace Commission",
+      "estimatedInitialInvestment": 15000,
+      "preferredPricing": 3,
+      "currentStage": "Idea"
+    }
+  },
+  {
+    "id": "edtech-vernacular",
+    "domain": "EdTech",
+    "input": {
+      "startupName": "BhashaMaths",
+      "startupIdea": "Vernacular-language adaptive maths practice app for government school students in grades 6-10",
+      "shortDescription": "An Android app with Hindi and Marathi voice explanations that adapts question difficulty to each student and works offline on low-end phones.",
+      "industry": "EdTech",
+      "targetAudience": "Parents of government school students in rural and semi-urban India",
+      "country": "India",
+      "city": "",
+      "businessModel": "Freemium + Pro",
+      "estimatedInitialInvestment": 20000,
+      "preferredPricing": 2,
+      "currentStage": "Prototype"
+    }
+  },
+  {
+    "id": "fintech-kirana-credit",
+    "domain": "FinTech",
+    "input": {
+      "startupName": "KhataPlus",
+      "startupIdea": "Digital credit ledger with automated UPI payment reminders for kirana stores",
+      "shortDescription": "Kirana owners record customer credit in an app; the system sends WhatsApp reminders with UPI payment links and shows a dashboard of outstanding dues.",
+      "industry": "FinTech",
+      "targetAudience": "Small neighbourhood grocery store owners",
+      "country": "India",
+      "city": "Bhopal",
+      "businessModel": "Subscription",
+      "estimatedInitialInvestment": 25000,
+      "preferredPricing": 4,
+      "currentStage": "Idea"
+    }
+  },
+  {
+    "id": "healthtech-elder",
+    "domain": "HealthTech",
+    "input": {
+      "startupName": "SaathiCare",
+      "startupIdea": "Remote elder-care monitoring service for parents living alone while children work in other cities",
+      "shortDescription": "A wearable fall-detection band plus weekly nurse visits and a family app showing medication adherence and vital signs, sold as a monthly plan.",
+      "industry": "HealthTech",
+      "targetAudience": "Working professionals whose elderly parents live in tier-2 cities",
+      "country": "India",
+      "city": "Pune",
+      "businessModel": "Subscription",
+      "estimatedInitialInvestment": 60000,
+      "preferredPricing": 25,
+      "currentStage": "Research"
+    }
+  },
+  {
+    "id": "agritech-soil",
+    "domain": "AgriTech",
+    "input": {
+      "startupName": "MittiScan",
+      "startupIdea": "Low-cost portable soil testing kit with an app that gives fertiliser recommendations to small farmers",
+      "shortDescription": "Farmers or village agents test soil with a handheld sensor; the app recommends crop-specific fertiliser doses in the local language to cut input costs.",
+      "industry": "AgriTech",
+      "targetAudience": "Smallholder farmers and Farmer Producer Organisations",
+      "country": "India",
+      "city": "",
+      "businessModel": "Hybrid",
+      "estimatedInitialInvestment": 40000,
+      "preferredPricing": 6,
+      "currentStage": "Prototype"
+    }
+  },
+  {
+    "id": "saas-clinic",
+    "domain": "SaaS",
+    "input": {
+      "startupName": "ClinicDesk",
+      "startupIdea": "Appointment, billing and WhatsApp reminder software for small single-doctor clinics",
+      "shortDescription": "A simple cloud tool for small clinics to manage appointments, digital prescriptions, billing and automated WhatsApp reminders that reduce no-shows.",
+      "industry": "SaaS",
+      "targetAudience": "Independent doctors and small clinics in tier-2 and tier-3 cities",
+      "country": "India",
+      "city": "Jaipur",
+      "businessModel": "Subscription",
+      "estimatedInitialInvestment": 18000,
+      "preferredPricing": 15,
+      "currentStage": "MVP"
+    }
+  },
+  {
+    "id": "mobility-ev-battery",
+    "domain": "Mobility",
+    "input": {
+      "startupName": "SwapKaro",
+      "startupIdea": "Battery swapping stations for electric rickshaws in tier-2 cities",
+      "shortDescription": "A network of swapping kiosks where e-rickshaw drivers exchange a depleted battery for a charged one in two minutes, paying per swap.",
+      "industry": "Mobility / CleanTech",
+      "targetAudience": "E-rickshaw drivers and fleet owners",
+      "country": "India",
+      "city": "Lucknow",
+      "businessModel": "Subscription",
+      "estimatedInitialInvestment": 150000,
+      "preferredPricing": 30,
+      "currentStage": "Idea"
+    }
+  },
+  {
+    "id": "d2c-millet-snacks",
+    "domain": "D2C / FMCG",
+    "input": {
+      "startupName": "MilletMunch",
+      "startupIdea": "Healthy millet-based packaged snacks sold direct to consumers online",
+      "shortDescription": "Ready-to-eat millet chips and bars with no palm oil, sold through our own website, quick-commerce apps and office snack subscriptions.",
+      "industry": "D2C Food",
+      "targetAudience": "Health-conscious urban millennials",
+      "country": "India",
+      "city": "Bengaluru",
+      "businessModel": "One-Time",
+      "estimatedInitialInvestment": 30000,
+      "preferredPricing": 3,
+      "currentStage": "Prototype"
+    }
+  },
+  {
+    "id": "hrtech-blue-collar",
+    "domain": "HRTech",
+    "input": {
+      "startupName": "KaamSetu",
+      "startupIdea": "Voice-based job matching platform for blue-collar workers and small businesses",
+      "shortDescription": "Workers create a profile by speaking in their language on a phone call; small businesses post jobs and get verified candidate shortlists within a day.",
+      "industry": "HRTech",
+      "targetAudience": "Blue-collar workers and small business employers",
+      "country": "India",
+      "city": "Indore",
+      "businessModel": "Marketplace Commission",
+      "estimatedInitialInvestment": 25000,
+      "preferredPricing": 5,
+      "currentStage": "Idea"
+    }
+  },
+  {
+    "id": "proptech-student-housing",
+    "domain": "PropTech",
+    "input": {
+      "startupName": "NestNear",
+      "startupIdea": "Verified PG and hostel listing platform for students moving to coaching hubs",
+      "shortDescription": "Physically verified PG listings with photos, food ratings and safety checks near coaching institutes, with online booking and deposit protection.",
+      "industry": "PropTech",
+      "targetAudience": "Students relocating to Kota, Indore and Pune for coaching",
+      "country": "India",
+      "city": "Kota",
+      "businessModel": "Marketplace Commission",
+      "estimatedInitialInvestment": 20000,
+      "preferredPricing": 10,
+      "currentStage": "Idea"
+    }
+  },
+  {
+    "id": "cleantech-ewaste",
+    "domain": "CleanTech",
+    "input": {
+      "startupName": "ReCircuit",
+      "startupIdea": "Doorstep e-waste pickup and certified recycling service for households and offices",
+      "shortDescription": "Users schedule pickup of old phones, laptops and appliances through an app, receive a small payment, and get a recycling certificate for compliance.",
+      "industry": "CleanTech",
+      "targetAudience": "Urban households and small offices",
+      "country": "India",
+      "city": "Hyderabad",
+      "businessModel": "Hybrid",
+      "estimatedInitialInvestment": 35000,
+      "preferredPricing": 8,
+      "currentStage": "Research"
+    }
+  },
+  {
+    "id": "weak-generic-social",
+    "domain": "Consumer Social (deliberately weak)",
+    "input": {
+      "startupName": "FriendHub",
+      "startupIdea": "A new general-purpose social media app for everyone to share photos and chat",
+      "shortDescription": "A social network where anyone can post photos, follow friends and chat, similar to existing apps but with a cleaner design.",
+      "industry": "Social Media",
+      "targetAudience": "Everyone",
+      "country": "India",
+      "city": "",
+      "businessModel": "Freemium + Pro",
+      "estimatedInitialInvestment": 5000,
+      "preferredPricing": 1,
+      "currentStage": "Idea"
+    }
+  }
+]
